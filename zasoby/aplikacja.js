@@ -178,7 +178,7 @@
     const t = taliaDzis(kolejnoscFiszek()); const um = FISZ.filter((k) => stan.fiszki[k.id]?.pud >= 3).length;
     main.innerHTML = `<h1>Fiszki</h1><p class="wstep">Odpowiedz z pamięci, dopiero potem odwróć fiszkę. To, co umiesz, wraca coraz rzadziej.</p>
       ${!FISZ.length ? pusto('Fiszki pojawią się po dodaniu treści.') : t.razem.length ? `<p><a class="przycisk glowny duzy" href="#/fiszki/start">Zacznij: ${fiszek(t.razem.length)}</a></p>` : pusto('Na dziś fiszki są zrobione. Możesz poćwiczyć wybrany temat poniżej.')}
-      <dl class="liczby"><div><dt>Zapamiętane</dt><dd>${um}</dd></div><div><dt>W trakcie nauki</dt><dd>${Object.keys(stan.fiszki).length - um}</dd></div><div><dt>Nowe</dt><dd>${FISZ.filter((k) => !stan.fiszki[k.id]).length}</dd></div></dl>
+      <dl class="liczby"><div><dt>Zapamiętane</dt><dd>${um}</dd></div><div><dt>W trakcie nauki</dt><dd>${FISZ.filter((k) => stan.fiszki[k.id]).length - um}</dd></div><div><dt>Nowe</dt><dd>${FISZ.filter((k) => !stan.fiszki[k.id]).length}</dd></div></dl>
       <section><h2>Wybierz dział lub temat</h2>${I.dzialy.map((d) => [d, FISZ.filter((k) => k.dzial === d.id)]).filter(([, l]) => l.length).map(([d, l]) => { const um2 = l.filter((k) => stan.fiszki[k.id]?.pud >= 3).length; const tm = [...new Set([...d.tematy, ...l.map((k) => k.temat)])].filter((t) => l.some((k) => k.temat === t)); return `<details class="dz talie"${d.id === dz ? ' open' : ''}><summary><span>${esc(d.nazwa)}</span>${pasek(um2, l.length, `Zapamiętane: ${um2} z ${l.length}`)}<span>${um2} z ${l.length}</span></summary><ul class="wiersze"><li><button class="lacze" data-talia="${d.id}"><b>Cały dział</b></button><span>${fiszek(l.length)}</span></li>${tm.map((t) => `<li><button class="lacze" data-talia="${d.id}" data-temat="${esc(t)}">${esc(t || 'Bez tematu')}</button><span>${fiszek(l.filter((k) => k.temat === t).length)}</span></li>`).join('')}</ul></details>`; }).join('')}<p class="drobne">Jednorazowo dostaniesz najwyżej 20 fiszek, najpierw te, które znasz najsłabiej.</p></section>`;
     main.querySelectorAll('[data-talia]').forEach((b) => { b.onclick = () => fiszkiSesja(porcja(FISZ.filter((k) => k.dzial === b.dataset.talia && (b.dataset.temat == null || k.temat === b.dataset.temat)))); });
   }
@@ -225,17 +225,29 @@
     const q = dostepne().filter((x) => x.lekcja === id && !x.stare).length; const fl = FISZ.filter((k) => k.lekcja === id);
     main.innerHTML = `<p class="okruchy"><a href="#/kurs">Kurs</a> / <a href="#/kurs/${l.dzial}">${esc(nazwaDz(l.dzial))}</a></p><h1>${esc(l.tytul)}</h1>
       <p class="wstep">${l.min} min czytania${l.stan ? `. Stan prawny: ${esc(/^\d{4}-\d\d-\d\d$/.test(l.stan) ? dataPl(l.stan) : l.stan)}` : ''}</p>
-      ${l.spis.length > 2 ? `<details class="spis"><summary>Spis treści</summary><ol>${l.spis.map((s) => `<li><button class="lacze" data-skok="${s.id}">${esc(s.tytul)}</button></li>`).join('')}</ol></details>` : ''}
+      ${l.spis.length > 2 ? `<details class="spis" id="spis"><summary>Spis treści</summary><ol>${l.spis.map((s) => `<li><button class="lacze" data-skok="${s.id}">${esc(s.tytul)}</button></li>`).join('')}</ol></details>` : ''}
       <article class="tekst">${c.html}</article>
+      ${l.spis.length > 2 ? '<button class="do-spisu bez-druku" data-spis hidden>Spis treści</button>' : ''}
       <div class="koniec-lekcji"><button id="zrobione" class="${stan.lekcje[id] ? '' : 'glowny'}">${stan.lekcje[id] ? 'Cofnij oznaczenie „przerobiona”' : 'Oznacz jako przerobioną'}</button>
       ${q ? `<button data-lekcja="${id}">Sprawdź się: ${pytan(Math.min(q, 20))}</button>` : ''}${fl.length ? `<button id="flek">Fiszki z tego tematu: ${fl.length}</button>` : ''}</div>
       ${c.zrodla.length ? `<details class="zrodla"><summary>Źródła (${c.zrodla.length})</summary><ul>${c.zrodla.map((z) => `<li>${z}</li>`).join('')}</ul></details>` : ''}
       <nav class="obok" aria-label="Sąsiednie lekcje">${pop ? `<a href="#/kurs/${pop.id}"><small>Poprzednia</small>${esc(pop.tytul)}</a>` : '<span></span>'}${nas ? `<a href="#/kurs/${nas.id}"><small>Następna</small>${esc(nas.tytul)}</a>` : ''}</nav>`;
     $('#zrobione').onclick = () => { if (stan.lekcje[id]) delete stan.lekcje[id]; else stan.lekcje[id] = dzis(); zapisz(); const y = scrollY; lekcja(id).then(() => scrollTo(0, y)); };
+    rozwijanie(); const ds = $('.do-spisu'); if (ds) { new IntersectionObserver(([w]) => { ds.hidden = w.isIntersecting || w.boundingClientRect.top > 0; }).observe($('#spis')); }
     if (fl.length) $('#flek').onclick = () => fiszkiSesja(porcja(fl));
     if (kotwica) skok(kotwica);
   }
-  const skok = (id) => { const x = document.getElementById(id); if (x) { x.scrollIntoView(); x.tabIndex = -1; x.focus({ preventScroll: true }); } };
+  const skok = (id) => { const x = document.getElementById(id); if (!x) return; for (let d = x.closest('details'); d; d = d.parentElement.closest('details')) d.open = true; x.scrollIntoView(); const f = x.matches('details') ? $('summary', x) : x; if (f === x) x.tabIndex = -1; f.focus({ preventScroll: true }); };
+  // Zwijane części: przycisk do rozwinięcia wszystkich pod nagłówkiem, a do druku wszystko otwarte.
+  function rozwijanie() {
+    main.querySelectorAll('.tekst h2').forEach((h) => {
+      const l = []; for (let x = h.nextElementSibling; x && x.tagName !== 'H2'; x = x.nextElementSibling) if (x.matches('details.zwin')) l.push(x);
+      if (l.length < 2) return;
+      const b = document.createElement('button'); b.className = 'lacze bez-druku rozwin'; b.textContent = 'Rozwiń wszystkie'; h.after(b);
+      b.onclick = () => { const o = l.some((d) => !d.open); l.forEach((d) => { d.open = o; }); b.textContent = o ? 'Zwiń wszystkie' : 'Rozwiń wszystkie'; };
+    });
+  }
+  addEventListener('beforeprint', () => main.querySelectorAll('details.zwin').forEach((d) => { d.open = true; }));
 
   /* ---------- Kompendium i wzory ---------- */
   const wybor = (h, l) => (l.length ? `<ul class="wiersze wybor-dz">${l.map(([d, o]) => `<li><a href="#/${h}/${d.id}">${esc(d.nazwa)}</a><span>${o}</span></li>`).join('')}<li><a href="#/${h}/wszystkie">Wszystkie działy na jednej stronie</a><span>do druku</span></li></ul>` : pusto('Pojawi się po dodaniu lekcji.'));
@@ -514,6 +526,7 @@
     const od = e.target.closest('a[href^="#/"]'); if (od && od.getAttribute('href') === location.hash) { e.preventDefault(); rysuj().then(() => scrollTo(0, 0)); return; }
     const b = e.target.closest('button'); if (!b) return; const x = b.dataset;
     if (x.skok) skok(x.skok);
+    if ('spis' in x) { $('#spis').open = true; skok('spis'); }
     if ('dzis' in x) zacznijDzis(Math.max(5, stan.cel - (stan.dni[dzis()] || 0)));
     if ('wiecej' in x) zacznijDzis(10);
     if ('quiz' in x) zacznij(L.losujEgzamin(dostepne().filter((q) => !q.poza), 10, E.rozklad ?? {}).map((q) => q.id), 'Szybki quiz');
