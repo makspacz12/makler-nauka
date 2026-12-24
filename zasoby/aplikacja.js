@@ -51,7 +51,10 @@
 
   /* ---------- Pomocnicze ---------- */
   const wczytane = {};
-  const skrypt = (n) => (D[n] ? Promise.resolve(D[n]) : (wczytane[n] ??= new Promise((ok, zle) => {
+  // Gdy w czasie wczytywania ktoś przejdzie na inny ekran, stary ekran ma się już nie narysować.
+  const STARY = new Error('Ekran zmieniony'); let numer = 0;
+  const skrypt = async (n) => { const nr = numer; const w = await plik(n); if (nr !== numer) throw STARY; return w; };
+  const plik = (n) => (D[n] ? Promise.resolve(D[n]) : (wczytane[n] ??= new Promise((ok, zle) => {
     const s = document.createElement('script'); s.src = `dane/${encodeURIComponent(n)}.js?v=${document.body.dataset.v}`;
     s.onload = () => ok(D[n]); s.onerror = () => { delete wczytane[n]; zle(new Error(`Nie udało się wczytać pliku ${n}`)); };
     document.head.append(s);
@@ -531,7 +534,6 @@
   });
 
   /* ---------- Adresy ---------- */
-  let numer = 0;
   async function rysuj() {
     const nr = ++numer; clearInterval(zegar);
     const cz = location.hash.replace(/^#\/?/, '').split('/').map((x) => { try { return decodeURIComponent(x); } catch { return x; } }); const [w, a, b, c] = cz;
@@ -541,8 +543,8 @@
       else if (w === 'kompendium') await kompendium(a); else if (w === 'wzory') await wzory(a); else if (w === 'cwicz') cwicz(); else if (w === 'prawda-falsz') prawdaFalsz(); else if (w === 'fiszki') fiszki(a, b); else if (w === 'trening') trening(); else if (w === 'zadania') trening('obliczenia');
       else if (w === 'sesja') sesja(); else if (w === 'powtorka') powtorka(); else if (w === 'egzamin') egzamin(a, b); else if (w === 'plan') plan(); else if (w === 'postep') postep();
       else if (w === 'o-egzaminie') oEgzaminie(a); else if (w === 'szukaj') await szukaj(a ?? ''); else brak();
-    } catch (e) { console.error(e); main.innerHTML = `<h1>Coś poszło nie tak</h1><p>${esc(e.message)}. Odśwież stronę.</p>`; }
-    if (nr !== numer) return rysuj();
+    } catch (e) { if (e === STARY) return; console.error(e); main.innerHTML = `<h1>Coś poszło nie tak</h1><p>${esc(e.message)}. Odśwież stronę.</p>`; }
+    if (nr !== numer) return;
     document.title = `${$('h1', main)?.textContent ?? ''} · ${I.konf.nazwa}`;
   }
   addEventListener('hashchange', async () => { if (location.hash === '#tresc') return; await rysuj(); if (!location.hash.includes('/~')) { scrollTo(0, 0); if (!main.contains(document.activeElement)) main.focus({ preventScroll: true }); } });
