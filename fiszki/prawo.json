@@ -1,0 +1,2890 @@
+[
+ {
+  "id": "f-prawo-001",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Od kiedy człowiek ma **zdolność prawną**?",
+  "tyl": "Od urodzenia.",
+  "zrodlo": "KC, księga pierwsza"
+ },
+ {
+  "id": "f-prawo-002",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Kto ma **ograniczoną** zdolność do czynności prawnych?",
+  "tyl": "Osoby od ukończenia 13 lat do pełnoletności i ubezwłasnowolnieni częściowo.",
+  "zrodlo": "KC, księga pierwsza"
+ },
+ {
+  "id": "f-prawo-003",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Dziecko w wieku 12 lat zawiera umowę, która nie jest drobną sprawą życia codziennego. Jaki skutek?",
+  "tyl": "Umowa jest **nieważna**. Do ukończenia 13 lat nie ma zdolności do czynności prawnych.",
+  "zrodlo": "KC, księga pierwsza"
+ },
+ {
+  "id": "f-prawo-004",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Osoba z ograniczoną zdolnością zawiera **umowę** bez wymaganej zgody. Jaki skutek?",
+  "tyl": "Umowa czeka na **potwierdzenie** przez przedstawiciela ustawowego. Nie jest od razu nieważna.",
+  "zrodlo": "KC, księga pierwsza"
+ },
+ {
+  "id": "f-prawo-005",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Co jest **siedzibą** osoby prawnej, gdy ustawa i statut milczą?",
+  "tyl": "**Miejscowość**, w której działa organ zarządzający.",
+  "zrodlo": "art. 41 KC"
+ },
+ {
+  "id": "f-prawo-006",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Kogo ustanawia sąd, gdy osoba prawna nie ma organu?",
+  "tyl": "**Kuratora**.",
+  "zrodlo": "art. 42 KC"
+ },
+ {
+  "id": "f-prawo-007",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Jakie skutki wywołuje czynność prawna oprócz tych, które w niej wyrażono?",
+  "tyl": "Wynikające z **ustawy, zasad współżycia społecznego i ustalonych zwyczajów**.",
+  "zrodlo": "art. 56 KC"
+ },
+ {
+  "id": "f-prawo-008",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Kiedy oświadczenie woli jest złożone innej osobie?",
+  "tyl": "Gdy doszło do niej tak, że **mogła** się z nim zapoznać. Nie musi go przeczytać.",
+  "zrodlo": "art. 61 KC"
+ },
+ {
+  "id": "f-prawo-009",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Ile czasu jest na uchylenie się od oświadczenia złożonego pod wpływem **błędu**?",
+  "tyl": "**Rok od wykrycia** błędu, na piśmie.",
+  "zrodlo": "KC, księga pierwsza"
+ },
+ {
+  "id": "f-prawo-010",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Ile czasu jest na uchylenie się od oświadczenia złożonego pod wpływem **groźby**?",
+  "tyl": "**Rok od ustania obawy**, na piśmie.",
+  "zrodlo": "art. 87 KC"
+ },
+ {
+  "id": "f-prawo-011",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Czynność pozorna: ważna czy nieważna?",
+  "tyl": "**Nieważna**. Ukrytą pod nią czynność ocenia się osobno.",
+  "zrodlo": "art. 83 KC"
+ },
+ {
+  "id": "f-prawo-012",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Czym **warunek** różni się od **terminu**?",
+  "tyl": "Warunek to zdarzenie przyszłe i **niepewne**, termin jest **pewny**.",
+  "zrodlo": "KC, księga pierwsza"
+ },
+ {
+  "id": "f-prawo-013",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Jaki podpis zrównuje formę elektroniczną z pisemną?",
+  "tyl": "**Kwalifikowany podpis elektroniczny**.",
+  "zrodlo": "KC, księga pierwsza"
+ },
+ {
+  "id": "f-prawo-014",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Reklama, cennik, ogłoszenie: oferta czy zaproszenie?",
+  "tyl": "W razie wątpliwości **zaproszenie** do zawarcia umowy.",
+  "zrodlo": "art. 71 KC"
+ },
+ {
+  "id": "f-prawo-015",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Co obejmuje pełnomocnictwo **ogólne**?",
+  "tyl": "Tylko czynności **zwykłego zarządu**. Wymaga formy pisemnej pod rygorem nieważności.",
+  "zrodlo": "KC, księga pierwsza"
+ },
+ {
+  "id": "f-prawo-016",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Czy osoba z ograniczoną zdolnością do czynności prawnych może być pełnomocnikiem?",
+  "tyl": "**Tak**.",
+  "zrodlo": "art. 100 KC"
+ },
+ {
+  "id": "f-prawo-017",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Kto może udzielić **prokury**?",
+  "tyl": "Tylko **przedsiębiorca** podlegający wpisowi do CEIDG albo rejestru przedsiębiorców KRS.",
+  "zrodlo": "art. 109¹ i nast. KC"
+ },
+ {
+  "id": "f-prawo-018",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Kto może być **prokurentem**?",
+  "tyl": "Tylko **osoba fizyczna** z **pełną** zdolnością do czynności prawnych.",
+  "zrodlo": "art. 109¹ i nast. KC"
+ },
+ {
+  "id": "f-prawo-019",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Jakich czynności prokura **nie** obejmuje?",
+  "tyl": "Zbycia przedsiębiorstwa, oddania go do czasowego korzystania oraz zbywania i obciążania nieruchomości.",
+  "zrodlo": "art. 109¹ i nast. KC"
+ },
+ {
+  "id": "f-prawo-020",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Czy prokurę można przenieść na inną osobę?",
+  "tyl": "**Nie**. Prokurent może jednak ustanowić pełnomocnika do poszczególnej czynności lub rodzaju czynności.",
+  "zrodlo": "art. 109¹ i nast. KC"
+ },
+ {
+  "id": "f-prawo-021",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Przedsiębiorca traci zdolność do czynności prawnych. Co z prokurą?",
+  "tyl": "**Nie wygasa**.",
+  "zrodlo": "art. 109¹ i nast. KC"
+ },
+ {
+  "id": "f-prawo-022",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Jakie ograniczenie prokury działa wobec osób trzecich?",
+  "tyl": "Tylko do spraw wpisanych do rejestru **oddziału** (prokura oddziałowa).",
+  "zrodlo": "art. 109¹ i nast. KC"
+ },
+ {
+  "id": "f-prawo-023",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Ogólny termin **przedawnienia** roszczeń majątkowych?",
+  "tyl": "**6 lat**.",
+  "zrodlo": "KC, księga pierwsza"
+ },
+ {
+  "id": "f-prawo-024",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Termin przedawnienia świadczeń **okresowych** i roszczeń związanych z **działalnością gospodarczą**?",
+  "tyl": "**3 lata**.",
+  "zrodlo": "KC, księga pierwsza"
+ },
+ {
+  "id": "f-prawo-025",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Którego dnia kończy się termin przedawnienia, gdy wynosi co najmniej 2 lata?",
+  "tyl": "**Ostatniego dnia roku kalendarzowego**.",
+  "zrodlo": "KC, księga pierwsza"
+ },
+ {
+  "id": "f-prawo-026",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Czy umową można skrócić lub wydłużyć termin przedawnienia?",
+  "tyl": "**Nie**.",
+  "zrodlo": "art. 119 KC"
+ },
+ {
+  "id": "f-prawo-027",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "O ile stopa **odsetek ustawowych** (kapitałowych) przewyższa stopę referencyjną NBP?",
+  "tyl": "O **3,5** punktu procentowego.",
+  "zrodlo": "KC, księga trzecia"
+ },
+ {
+  "id": "f-prawo-028",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "O ile stopa **odsetek ustawowych za opóźnienie** przewyższa stopę referencyjną NBP?",
+  "tyl": "O **5,5** punktu procentowego.",
+  "zrodlo": "KC, księga trzecia"
+ },
+ {
+  "id": "f-prawo-029",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Ile wynoszą odsetki **maksymalne**?",
+  "tyl": "**Dwukrotność** odpowiednich odsetek ustawowych.",
+  "zrodlo": "KC, księga trzecia"
+ },
+ {
+  "id": "f-prawo-030",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Z czego może wynikać **solidarność** dłużników?",
+  "tyl": "Z **ustawy** lub **czynności prawnej**. Nie domniemywa się jej.",
+  "zrodlo": "art. 369 KC"
+ },
+ {
+  "id": "f-prawo-031",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Czym **zwłoka** różni się od **opóźnienia**?",
+  "tyl": "Zwłoka to opóźnienie, za które dłużnik **odpowiada**.",
+  "zrodlo": "KC, księga trzecia"
+ },
+ {
+  "id": "f-prawo-032",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Dla jakich zobowiązań można zastrzec **karę umowną**?",
+  "tyl": "Tylko dla **niepieniężnych**.",
+  "zrodlo": "KC, księga trzecia"
+ },
+ {
+  "id": "f-prawo-033",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Umowy nie wykonała strona, która **otrzymała** zadatek. Ile oddaje?",
+  "tyl": "**Podwójną** kwotę zadatku.",
+  "zrodlo": "KC, księga trzecia"
+ },
+ {
+  "id": "f-prawo-034",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Cesja wierzytelności: czy potrzebna jest zgoda dłużnika?",
+  "tyl": "**Nie**, chyba że zakazuje jej umowa lub ustawa.",
+  "zrodlo": "KC, księga trzecia"
+ },
+ {
+  "id": "f-prawo-035",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Przejęcie długu: czyja zgoda jest potrzebna?",
+  "tyl": "**Wierzyciela**, gdy umowę zawierają dłużnik i przejmujący.",
+  "zrodlo": "KC, księga trzecia"
+ },
+ {
+  "id": "f-prawo-036",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Co to jest **nowacja** (odnowienie)?",
+  "tyl": "Strony umarzają dawny dług i tworzą w jego miejsce **nowy**.",
+  "zrodlo": "art. 506 KC"
+ },
+ {
+  "id": "f-prawo-037",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "W czyim imieniu i na czyj rachunek działa **komisant**?",
+  "tyl": "W imieniu **własnym**, na rachunek **komitenta**.",
+  "zrodlo": "art. 765 KC"
+ },
+ {
+  "id": "f-prawo-038",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Komisant uzyskał cenę lepszą od wyznaczonej. Komu należy się nadwyżka?",
+  "tyl": "**Komitentowi**.",
+  "zrodlo": "KC, komis"
+ },
+ {
+  "id": "f-prawo-039",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Czego dotyczy umowa **zlecenia**?",
+  "tyl": "Dokonania określonej **czynności prawnej**.",
+  "zrodlo": "art. 734 KC"
+ },
+ {
+  "id": "f-prawo-040",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Ile najdłużej trwa umowny zakaz konkurencji **agenta** po zakończeniu umowy?",
+  "tyl": "**2 lata**.",
+  "zrodlo": "KC, umowa agencyjna"
+ },
+ {
+  "id": "f-prawo-041",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Po jakim czasie przedawniają się roszczenia z umowy **składu**?",
+  "tyl": "Po **roku**.",
+  "zrodlo": "KC, umowa składu"
+ },
+ {
+  "id": "f-prawo-042",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Jak przenosi się prawa z dokumentu **na zlecenie**, np. z weksla?",
+  "tyl": "Przez **indos** i wydanie dokumentu.",
+  "zrodlo": "KC, papiery wartościowe"
+ },
+ {
+  "id": "f-prawo-043",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Jak przenosi się prawa z dokumentu **imiennego**?",
+  "tyl": "Przez **przelew** i wydanie dokumentu.",
+  "zrodlo": "KC, papiery wartościowe"
+ },
+ {
+  "id": "f-prawo-044",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Które spółki handlowe są **kapitałowe**?",
+  "tyl": "Z ograniczoną odpowiedzialnością, prosta spółka akcyjna i akcyjna.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-045",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Czy spółka cywilna jest spółką handlową?",
+  "tyl": "**Nie**. Reguluje ją Kodeks cywilny.",
+  "zrodlo": "KSH, KC"
+ },
+ {
+  "id": "f-prawo-046",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Minimalny kapitał zakładowy **spółki akcyjnej**?",
+  "tyl": "**100 000 zł**.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-047",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Minimalny kapitał zakładowy **spółki z o.o.**?",
+  "tyl": "**5 000 zł**.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-048",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Minimalny kapitał zakładowy **spółki komandytowo-akcyjnej**?",
+  "tyl": "**50 000 zł**.",
+  "zrodlo": "art. 126 KSH"
+ },
+ {
+  "id": "f-prawo-049",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Minimalny kapitał akcyjny **prostej spółki akcyjnej**?",
+  "tyl": "**1 zł**.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-050",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Najniższa wartość nominalna **akcji** w spółce akcyjnej?",
+  "tyl": "**1 grosz**.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-051",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "W której spółce kapitałowej wkładem może być praca lub usługi?",
+  "tyl": "W **prostej spółce akcyjnej**.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-052",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Kto **nie może** samodzielnie założyć spółki akcyjnej?",
+  "tyl": "**Jednoosobowa spółka z o.o.**",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-053",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Od ilu procent głosów, udziałów lub akcji spółka jest **powiązana**?",
+  "tyl": "Od **20%**.",
+  "zrodlo": "art. 4 KSH"
+ },
+ {
+  "id": "f-prawo-054",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Co to jest **bezwzględna większość**?",
+  "tyl": "Więcej niż połowa głosów **oddanych**. Głosy wstrzymujące się też są oddane.",
+  "zrodlo": "art. 4 KSH"
+ },
+ {
+  "id": "f-prawo-055",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Ile głosów najwyżej może dawać akcja uprzywilejowana co do głosu?",
+  "tyl": "**2 głosy**. Nie dotyczy to spółki publicznej, gdzie nie można tworzyć takich nowych akcji.",
+  "zrodlo": "art. 351-352 KSH"
+ },
+ {
+  "id": "f-prawo-056",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "O ile wyższą dywidendę może dawać akcja uprzywilejowana?",
+  "tyl": "Najwyżej **o połowę** wyższą niż akcja zwykła. Limit może nie dotyczyć akcji niemej.",
+  "zrodlo": "art. 353 KSH"
+ },
+ {
+  "id": "f-prawo-057",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "W jakim przedziale spółka publiczna wyznacza **dzień dywidendy**?",
+  "tyl": "Od **5 dni** do **3 miesięcy** od uchwały.",
+  "zrodlo": "art. 348 KSH"
+ },
+ {
+  "id": "f-prawo-058",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Ile najwyżej może wynieść **zaliczka na dywidendę**?",
+  "tyl": "**Połowę** zysku od końca poprzedniego roku obrotowego, z ustawowymi korektami.",
+  "zrodlo": "art. 349 KSH"
+ },
+ {
+  "id": "f-prawo-059",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Kto prowadzi **rejestr akcjonariuszy**?",
+  "tyl": "Podmiot uprawniony do prowadzenia rachunków papierów wartościowych, np. dom maklerski. Nie sąd ani notariusz.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-060",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Dla kogo jawny jest rejestr akcjonariuszy?",
+  "tyl": "Dla **spółki i każdego akcjonariusza**.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-061",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Na jak długo najwyżej walne może upoważnić zarząd do **skupu akcji własnych**?",
+  "tyl": "Na **5 lat**.",
+  "zrodlo": "art. 362 KSH"
+ },
+ {
+  "id": "f-prawo-062",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Czy spółka może głosować z akcji własnych?",
+  "tyl": "**Nie**. Nie wykonuje z nich praw udziałowych.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-063",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Ile osób liczy najmniej **rada nadzorcza** spółki akcyjnej, a ile publicznej?",
+  "tyl": "**3**, a w spółce publicznej **5**.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-064",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Najdłuższa kadencja członka zarządu i rady nadzorczej w spółce akcyjnej?",
+  "tyl": "**5 lat**.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-065",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Na jak długo rada nadzorcza może oddelegować swojego członka do zarządu?",
+  "tyl": "Najwyżej na **3 miesiące**.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-066",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Kto **powołuje** prokurenta w spółce akcyjnej, a kto może go **odwołać**?",
+  "tyl": "Powołują **wszyscy** członkowie zarządu, odwołać może **każdy** z nich.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-067",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Do kiedy musi odbyć się **zwyczajne walne zgromadzenie**?",
+  "tyl": "W ciągu **6 miesięcy** od końca roku obrotowego.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-068",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Na ile dni przed terminem ogłasza się walne zgromadzenie **spółki publicznej**?",
+  "tyl": "**26 dni**.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-069",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Ile dni przed walnym spółki publicznej przypada **dzień rejestracji uczestnictwa**?",
+  "tyl": "**16 dni** kalendarzowych.",
+  "zrodlo": "art. 406¹ KSH"
+ },
+ {
+  "id": "f-prawo-070",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Akcje sprzedano po dniu rejestracji, a przed walnym. Kto głosuje?",
+  "tyl": "**Sprzedający**, bo był akcjonariuszem w dniu rejestracji.",
+  "zrodlo": "art. 406¹-406⁴ KSH"
+ },
+ {
+  "id": "f-prawo-071",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Jaka część kapitału może żądać **zwołania** nadzwyczajnego walnego?",
+  "tyl": "**1/20** (5%).",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-072",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Jaka część kapitału lub głosów może **samodzielnie zwołać** nadzwyczajne walne?",
+  "tyl": "Co najmniej **połowa**.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-073",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Na ile dni przed walnym spółki **publicznej** można żądać dopisania sprawy do porządku obrad?",
+  "tyl": "Na **21 dni**. W niepublicznej na 14 dni.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-074",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Jaka część kapitału może żądać wyboru rady nadzorczej **grupami**?",
+  "tyl": "Co najmniej **1/5**.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-075",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Jaka większość zmienia **statut** spółki akcyjnej?",
+  "tyl": "**3/4** głosów.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-076",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Jaka większość pozbawia akcjonariuszy **prawa poboru**?",
+  "tyl": "**4/5** głosów.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-077",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Jaka większość jest potrzebna do **istotnej zmiany przedmiotu działalności**?",
+  "tyl": "**2/3** głosów, z wykupem akcji niezgadzających się.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-078",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Kiedy walne zgromadzenie jest ważne pod względem liczby akcji?",
+  "tyl": "**Bez względu na liczbę** reprezentowanych akcji, chyba że ustawa lub statut stanowią inaczej.",
+  "zrodlo": "art. 408 KSH"
+ },
+ {
+  "id": "f-prawo-079",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Ile osób musi zażądać **tajnego** głosowania na walnym?",
+  "tyl": "Wystarczy **jedna** z obecnych.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-080",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Uchwała sprzeczna ze **statutem** i godząca w interes spółki: jakie powództwo?",
+  "tyl": "O **uchylenie** uchwały.",
+  "zrodlo": "art. 422 KSH"
+ },
+ {
+  "id": "f-prawo-081",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Uchwała walnego sprzeczna z **ustawą**: jakie powództwo?",
+  "tyl": "O **stwierdzenie nieważności**.",
+  "zrodlo": "art. 425 KSH"
+ },
+ {
+  "id": "f-prawo-082",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Terminy powództwa o **uchylenie** uchwały w spółce publicznej?",
+  "tyl": "**Miesiąc** od wiadomości, najpóźniej **3 miesiące** od uchwały.",
+  "zrodlo": "art. 424 KSH"
+ },
+ {
+  "id": "f-prawo-083",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Terminy powództwa o **stwierdzenie nieważności** uchwały w spółce publicznej?",
+  "tyl": "**30 dni** od ogłoszenia, najpóźniej **rok** od uchwały.",
+  "zrodlo": "art. 425 KSH"
+ },
+ {
+  "id": "f-prawo-084",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Jaki procent zysku trafia na **kapitał zapasowy** i do jakiego poziomu?",
+  "tyl": "Co najmniej **8%**, aż kapitał ten osiągnie **1/3** kapitału zakładowego.",
+  "zrodlo": "art. 396 KSH"
+ },
+ {
+  "id": "f-prawo-085",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Jaka część dotychczasowego kapitału musi być wpłacona przed zwykłym podwyższeniem?",
+  "tyl": "Co najmniej **9/10**.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-086",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Kapitał **docelowy**: na jak długo i do jakiej wysokości?",
+  "tyl": "Na najwyżej **3 lata**, do **3/4** kapitału zakładowego.",
+  "zrodlo": "art. 444 KSH"
+ },
+ {
+  "id": "f-prawo-087",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Kapitał **warunkowy**: jaki jest limit?",
+  "tyl": "**Dwukrotność** kapitału zakładowego.",
+  "zrodlo": "art. 448 KSH"
+ },
+ {
+  "id": "f-prawo-088",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Subskrypcja **zamknięta**: do kogo jest skierowana?",
+  "tyl": "Wyłącznie do **akcjonariuszy z prawem poboru**.",
+  "zrodlo": "art. 431 KSH"
+ },
+ {
+  "id": "f-prawo-089",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Ile czasu mają wierzyciele na zgłoszenie roszczeń przy **obniżeniu kapitału**?",
+  "tyl": "**3 miesiące** od ogłoszenia.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-090",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Po jakim czasie najwcześniej dzieli się majątek spółki akcyjnej w **likwidacji**?",
+  "tyl": "Po **roku** od ostatniego ogłoszenia wzywającego wierzycieli.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-091",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Członek zarządu: od jakiego udziału w konkurencyjnej spółce kapitałowej obejmuje go zakaz konkurencji?",
+  "tyl": "Od **10%** udziałów lub akcji.",
+  "zrodlo": "art. 380 KSH"
+ },
+ {
+  "id": "f-prawo-092",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "Do czyich obligacji **nie** stosuje się ustawy o obligacjach?",
+  "tyl": "Do obligacji **Skarbu Państwa** i **NBP**.",
+  "zrodlo": "art. 3 ustawy o obligacjach"
+ },
+ {
+  "id": "f-prawo-093",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "Po ilu latach przedawniają się roszczenia z obligacji, także o odsetki?",
+  "tyl": "Po **10 latach**.",
+  "zrodlo": "art. 14 ustawy o obligacjach"
+ },
+ {
+  "id": "f-prawo-094",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "Czy do oprocentowania obligacji stosuje się przepisy o odsetkach maksymalnych?",
+  "tyl": "**Nie**.",
+  "zrodlo": "art. 12 ustawy o obligacjach"
+ },
+ {
+  "id": "f-prawo-095",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "Kto **musi** podać cel emisji obligacji?",
+  "tyl": "**Samorząd**. Inni emitenci mogą.",
+  "zrodlo": "art. 32 ustawy o obligacjach"
+ },
+ {
+  "id": "f-prawo-096",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "Najniższa wartość nominalna obligacji dla **detalicznej osoby fizycznej**?",
+  "tyl": "**40 000 euro**. Próg nie działa, gdy obligacje są lub mają być na rynku regulowanym albo w ASO.",
+  "zrodlo": "art. 8a ustawy o obligacjach"
+ },
+ {
+  "id": "f-prawo-097",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "Jaki nominał ma co najmniej obligacja **kapitałowa**?",
+  "tyl": "**400 000 zł**. Kupują ją tylko klienci profesjonalni.",
+  "zrodlo": "art. 27a i nast. ustawy o obligacjach"
+ },
+ {
+  "id": "f-prawo-098",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "Kto może wyemitować obligacje **kapitałowe**?",
+  "tyl": "Bank krajowy, dom maklerski, krajowy zakład ubezpieczeń i krajowy zakład reasekuracji.",
+  "zrodlo": "art. 27b ustawy o obligacjach"
+ },
+ {
+  "id": "f-prawo-099",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "Obligacja **zamienna** a obligacja **z prawem pierwszeństwa**: co dzieje się z długiem?",
+  "tyl": "Zamienna **znika** po zamianie na akcje. Przy prawie pierwszeństwa obligacja **zostaje**.",
+  "zrodlo": "art. 19-20 ustawy o obligacjach"
+ },
+ {
+  "id": "f-prawo-100",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "Co daje obligacja **partycypacyjna**?",
+  "tyl": "Udział w **zysku** emitenta.",
+  "zrodlo": "art. 18 ustawy o obligacjach"
+ },
+ {
+  "id": "f-prawo-101",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "Jakie **kworum** ma zgromadzenie obligatariuszy?",
+  "tyl": "Co najmniej **połowa** skorygowanej łącznej wartości nominalnej.",
+  "zrodlo": "ustawa o obligacjach"
+ },
+ {
+  "id": "f-prawo-102",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "Jaka część wartości nominalnej może żądać zwołania zgromadzenia obligatariuszy?",
+  "tyl": "**1/10**.",
+  "zrodlo": "ustawa o obligacjach"
+ },
+ {
+  "id": "f-prawo-103",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "Na ile dni przed terminem ogłasza się zgromadzenie obligatariuszy?",
+  "tyl": "Na co najmniej **21 dni**.",
+  "zrodlo": "ustawa o obligacjach"
+ },
+ {
+  "id": "f-prawo-104",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "Jaka większość zmienia postanowienia kwalifikowane, gdy obligacje **nie są** notowane?",
+  "tyl": "**3/4** głosów.",
+  "zrodlo": "ustawa o obligacjach"
+ },
+ {
+  "id": "f-prawo-105",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "Jaka większość zmienia postanowienia kwalifikowane, gdy obligacje są na rynku regulowanym lub w ASO?",
+  "tyl": "**Zgoda wszystkich obecnych**.",
+  "zrodlo": "ustawa o obligacjach"
+ },
+ {
+  "id": "f-prawo-106",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "Jaka większość **obniża wartość nominalną** obligacji?",
+  "tyl": "**Zgoda wszystkich obecnych**, zawsze.",
+  "zrodlo": "ustawa o obligacjach"
+ },
+ {
+  "id": "f-prawo-107",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "Emitent milczy po uchwale zgromadzenia obligatariuszy. Co to oznacza?",
+  "tyl": "**Brak zgody**. Na zgodę ma 7 dni.",
+  "zrodlo": "art. 67 ustawy o obligacjach"
+ },
+ {
+  "id": "f-prawo-108",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "W jakim celu emitent może nabywać **własne obligacje**?",
+  "tyl": "Tylko w celu **umorzenia**.",
+  "zrodlo": "art. 76 ustawy o obligacjach"
+ },
+ {
+  "id": "f-prawo-109",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "Po ilu dniach niezawinionego opóźnienia obligatariusz może żądać natychmiastowego wykupu?",
+  "tyl": "Po co najmniej **3 dniach**, chyba że warunki skracają ten okres.",
+  "zrodlo": "ustawa o obligacjach"
+ },
+ {
+  "id": "f-prawo-110",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "Ile najwyżej trwają zapisy na obligacje w **ofercie publicznej**?",
+  "tyl": "**3 miesiące**.",
+  "zrodlo": "ustawa o obligacjach"
+ },
+ {
+  "id": "f-prawo-111",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "przod": "W ile czasu przydziela się obligacje po zapisach w ofercie publicznej?",
+  "tyl": "W **2 tygodnie**.",
+  "zrodlo": "ustawa o obligacjach"
+ },
+ {
+  "id": "f-prawo-112",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "przod": "Jak długo ważny jest **prospekt**?",
+  "tyl": "**12 miesięcy** od zatwierdzenia, o ile jest uzupełniany suplementami.",
+  "zrodlo": "art. 12 rozporządzenia 2017/1129"
+ },
+ {
+  "id": "f-prawo-113",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "przod": "Kto zatwierdza prospekt i czy ocenia opłacalność inwestycji?",
+  "tyl": "**KNF**. Sprawdza kompletność, spójność i zrozumiałość, **nie** opłacalność.",
+  "zrodlo": "rozporządzenie 2017/1129"
+ },
+ {
+  "id": "f-prawo-114",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "przod": "Oferta do ilu osób w państwie członkowskim zwalnia z prospektu?",
+  "tyl": "Do **mniej niż 150** osób, bez inwestorów kwalifikowanych. Równe 150 już nie zwalnia.",
+  "zrodlo": "art. 1 ust. 4 rozporządzenia 2017/1129"
+ },
+ {
+  "id": "f-prawo-115",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "przod": "Od jakiego jednostkowego nominału oferta jest zwolniona z prospektu?",
+  "tyl": "Od **100 000 euro**.",
+  "zrodlo": "art. 1 ust. 4 rozporządzenia 2017/1129"
+ },
+ {
+  "id": "f-prawo-116",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "przod": "Jaki udział papierów tożsamych z notowanymi pozwala uniknąć prospektu?",
+  "tyl": "**Mniej niż 30%** w ciągu 12 miesięcy. Stare testy podają 20%.",
+  "zrodlo": "art. 1 rozporządzenia 2017/1129"
+ },
+ {
+  "id": "f-prawo-117",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "przod": "Przy jakiej wartości oferty wystarcza **memorandum informacyjne**?",
+  "tyl": "Od **1 mln** do mniej niż **5 mln euro**. _Może się zmienić przed egzaminem: ustawa z 18.12.2026 podnosi granicę do 12 mln euro._",
+  "zrodlo": "art. 37b ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-118",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "przod": "Czy KNF zatwierdza memorandum informacyjne?",
+  "tyl": "**Nie**.",
+  "zrodlo": "ustawa o ofercie"
+ },
+ {
+  "id": "f-prawo-119",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "przod": "W ile dni KNF zatwierdza **suplement** do prospektu?",
+  "tyl": "Najwyżej w **5 dni roboczych**.",
+  "zrodlo": "art. 23 rozporządzenia 2017/1129"
+ },
+ {
+  "id": "f-prawo-120",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "przod": "Ile dni na wycofanie zapisu po **suplemencie do prospektu**?",
+  "tyl": "**3 dni robocze**. Przy memorandum 2 dni robocze.",
+  "zrodlo": "art. 23 rozporządzenia 2017/1129"
+ },
+ {
+  "id": "f-prawo-121",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "przod": "Na jak długo KNF może wstrzymać lub przerwać ofertę publiczną?",
+  "tyl": "Na najwyżej **10 dni roboczych**.",
+  "zrodlo": "art. 16 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-122",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "przod": "Termin publikacji raportu **kwartalnego** emitenta?",
+  "tyl": "**60 dni** od końca kwartału.",
+  "zrodlo": "rozporządzenie MF z 6.06.2025"
+ },
+ {
+  "id": "f-prawo-123",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "przod": "Termin publikacji raportu **półrocznego** emitenta?",
+  "tyl": "**3 miesiące** od końca półrocza.",
+  "zrodlo": "rozporządzenie MF z 6.06.2025"
+ },
+ {
+  "id": "f-prawo-124",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "przod": "Termin publikacji raportu **rocznego** emitenta?",
+  "tyl": "**4 miesiące** od końca roku obrotowego.",
+  "zrodlo": "rozporządzenie MF z 6.06.2025"
+ },
+ {
+  "id": "f-prawo-125",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "przod": "Jaka większość i jakie kworum są potrzebne, by wycofać akcje z obrotu na rynku regulowanym?",
+  "tyl": "**9/10** głosów przy obecności co najmniej **połowy** kapitału zakładowego.",
+  "zrodlo": "art. 91 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-126",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "przod": "Co akcjonariusz musi ogłosić przed uchwałą o wycofaniu akcji z obrotu?",
+  "tyl": "**Wezwanie** na wszystkie pozostałe akcje.",
+  "zrodlo": "art. 91 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-127",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "przod": "Komu emitent z rynku regulowanego przekazuje informacje?",
+  "tyl": "Równocześnie **KNF, spółce prowadzącej rynek i opinii publicznej**.",
+  "zrodlo": "art. 56 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-128",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "przod": "Wymień progi głosów, przy których trzeba zawiadomić o stanie posiadania.",
+  "tyl": "**5, 10, 15, 20, 25, 33, 33⅓, 50, 75 i 90%**.",
+  "zrodlo": "art. 69 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-129",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "przod": "Kogo akcjonariusz zawiadamia o przekroczeniu progu?",
+  "tyl": "**KNF i spółkę**. Giełdy nie.",
+  "zrodlo": "art. 69 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-130",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "przod": "Zwykły termin zawiadomienia o przekroczeniu progu?",
+  "tyl": "**4 dni robocze** od dnia, gdy można się było o tym dowiedzieć.",
+  "zrodlo": "art. 69 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-131",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "przod": "Termin zawiadomienia, gdy próg przekroczono transakcją na rynku regulowanym lub w ASO?",
+  "tyl": "**6 dni sesyjnych** od dnia zawarcia transakcji.",
+  "zrodlo": "art. 69 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-132",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "przod": "Udział ponad 10% na rynku oficjalnych notowań: jaka zmiana wymaga zawiadomienia?",
+  "tyl": "O co najmniej **2%** głosów. _Może się zmienić przed egzaminem: ustawa z 18.12.2026 wprowadza jedną regułę, 5% przy udziale ponad 30%._",
+  "zrodlo": "art. 69 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-133",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "przod": "Udział ponad 33%: jaka zmiana wymaga zawiadomienia?",
+  "tyl": "O co najmniej **1%** głosów. _Może się zmienić przed egzaminem: ustawa z 18.12.2026 wprowadza jedną regułę, 5% przy udziale ponad 30%._",
+  "zrodlo": "art. 69 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-134",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "przod": "Po przekroczeniu jakiego progu trzeba ogłosić **wezwanie**?",
+  "tyl": "**50%** ogólnej liczby głosów. Równe 50% nie wystarcza. Stare testy podają 33% i 66%.",
+  "zrodlo": "art. 73 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-135",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "przod": "Ile czasu jest na ogłoszenie wezwania obowiązkowego i na jakie akcje?",
+  "tyl": "**3 miesiące**, na **wszystkie pozostałe** akcje.",
+  "zrodlo": "art. 73 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-136",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "przod": "Akcje notowane wyłącznie na NewConnect. Czy przekroczenie 50% wymaga wezwania?",
+  "tyl": "**Nie**.",
+  "zrodlo": "art. 75 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-137",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "przod": "Jakie zabezpieczenie trzeba ustanowić przed ogłoszeniem wezwania?",
+  "tyl": "Co najmniej **100%** wartości akcji objętych wezwaniem.",
+  "zrodlo": "art. 77 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-138",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "przod": "Na ile dni przed ogłoszeniem wezwania zawiadamia się KNF?",
+  "tyl": "Na co najmniej **17 dni roboczych**.",
+  "zrodlo": "ustawa o ofercie"
+ },
+ {
+  "id": "f-prawo-139",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "przod": "Ile dni ma zarząd spółki na stanowisko w sprawie wezwania?",
+  "tyl": "**14 dni** od ogłoszenia.",
+  "zrodlo": "art. 80 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-140",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "przod": "Z jakich trzech wartości wybiera się najwyższą, ustalając cenę minimalną w wezwaniu?",
+  "tyl": "Średnia z **3 miesięcy**, średnia z **6 miesięcy**, najwyższa cena zapłacona przez wzywającego w **12 miesięcy**.",
+  "zrodlo": "art. 79 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-141",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "przod": "Od jakiego progu głosów można żądać **przymusowego wykupu** akcji spółki publicznej?",
+  "tyl": "Od **95%**. Ma się na to 3 miesiące od osiągnięcia progu.",
+  "zrodlo": "art. 82 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-142",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "przod": "Kto żąda przymusowego **odkupu**?",
+  "tyl": "Akcjonariusz **mniejszościowy**, gdy ktoś ma co najmniej 95% głosów.",
+  "zrodlo": "art. 83 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-143",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "przod": "Od ilu procent głosów można wnosić o **rewidenta do spraw szczególnych**?",
+  "tyl": "Od **5%**.",
+  "zrodlo": "art. 84 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-144",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "przod": "Nie ogłoszono wezwania po przekroczeniu 50%. Z jakich akcji nie można głosować?",
+  "tyl": "Z **żadnej** akcji spółki.",
+  "zrodlo": "art. 89 ustawy o ofercie"
+ },
+ {
+  "id": "f-prawo-145",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "przod": "Co oznacza **obrót zorganizowany**?",
+  "tyl": "Obrót na **rynku regulowanym albo w ASO** w Polsce. OTF się nie mieści.",
+  "zrodlo": "ustawa o obrocie"
+ },
+ {
+  "id": "f-prawo-146",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "przod": "Czego nie można notować na **OTF**?",
+  "tyl": "**Akcji**.",
+  "zrodlo": "ustawa o obrocie"
+ },
+ {
+  "id": "f-prawo-147",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "przod": "Czym OTF różni się od rynku regulowanego i ASO przy kojarzeniu zleceń?",
+  "tyl": "Operator OTF działa z pewną **uznaniowością**.",
+  "zrodlo": "ustawa o obrocie"
+ },
+ {
+  "id": "f-prawo-148",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "przod": "Kto uchwala **regulamin** rynku regulowanego według ustawy?",
+  "tyl": "**Rada nadzorcza** spółki prowadzącej rynek, na wniosek zarządu. Zmiany wymagają zgody KNF.",
+  "zrodlo": "art. 28-29 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-149",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "przod": "Zobowiązania ilu firm inwestycyjnych dołącza się do wniosku o zezwolenie na rynek regulowany?",
+  "tyl": "Co najmniej **6**.",
+  "zrodlo": "art. 25 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-150",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "przod": "Kiedy powstają prawa ze **zdematerializowanych** papierów wartościowych?",
+  "tyl": "Z chwilą **zapisania na rachunku papierów wartościowych**.",
+  "zrodlo": "art. 7 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-151",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "przod": "Kiedy przechodzi własność akcji kupionych na sesji?",
+  "tyl": "Z chwilą **zapisu na rachunku**, a nie zawarcia transakcji.",
+  "zrodlo": "art. 7 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-152",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "przod": "Od kiedy papiery nie mają formy dokumentu?",
+  "tyl": "Od chwili **zarejestrowania w depozycie** na podstawie umowy z KDPW.",
+  "zrodlo": "art. 5 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-153",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "przod": "Kto wystawia **świadectwo depozytowe** i co dzieje się z papierami?",
+  "tyl": "Podmiot prowadzący rachunek. Papiery są **blokowane** na czas ważności świadectwa.",
+  "zrodlo": "art. 9-11 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-154",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "przod": "Czy rachunek **zbiorczy** jest rachunkiem papierów wartościowych?",
+  "tyl": "**Nie**. Zapisane na nim papiery należą do innych osób.",
+  "zrodlo": "art. 8a ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-155",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "przod": "Od jakiego poziomu zgłasza się **krótką pozycję netto** w akcjach do KNF?",
+  "tyl": "Od **0,1%** kapitału i przy każdych kolejnych 0,1%. Stare materiały podają 0,2%.",
+  "zrodlo": "rozporządzenie 236/2012"
+ },
+ {
+  "id": "f-prawo-156",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "przod": "Od jakiego poziomu krótką pozycję netto podaje się **publicznie**?",
+  "tyl": "Od **0,5%** kapitału i przy każdych kolejnych 0,1%.",
+  "zrodlo": "rozporządzenie 236/2012"
+ },
+ {
+  "id": "f-prawo-157",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "przod": "Do której godziny zgłasza się krótką pozycję netto?",
+  "tyl": "Do **15:30** następnego dnia sesyjnego.",
+  "zrodlo": "rozporządzenie 236/2012"
+ },
+ {
+  "id": "f-prawo-158",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "przod": "Na jak długo KNF może zażądać wstrzymania dopuszczenia do obrotu?",
+  "tyl": "Na najwyżej **10 dni**.",
+  "zrodlo": "art. 20 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-159",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "przod": "Czy minimalny krok notowania (tick size) dotyczy obligacji?",
+  "tyl": "**Nie**. Dotyczy m.in. akcji, kwitów depozytowych i ETF.",
+  "zrodlo": "art. 49 MiFID II"
+ },
+ {
+  "id": "f-prawo-160",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Czy prowadzenie rachunków papierów wartościowych to usługa główna czy dodatkowa?",
+  "tyl": "**Dodatkowa** (art. 69 ust. 4).",
+  "zrodlo": "art. 69 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-161",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "**Zarządzanie portfelem** a **doradztwo inwestycyjne**: kto decyduje?",
+  "tyl": "Przy zarządzaniu **firma**, przy doradztwie **klient**.",
+  "zrodlo": "art. 69 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-162",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Rekomendacja dla szerokiego kręgu odbiorców: czy to doradztwo inwestycyjne?",
+  "tyl": "**Nie**. To analiza o charakterze ogólnym.",
+  "zrodlo": "ustawa o obrocie"
+ },
+ {
+  "id": "f-prawo-163",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Kapitał założycielski domu maklerskiego, który handluje na **własny rachunek**, gwarantuje emisję lub prowadzi OTF?",
+  "tyl": "**750 000 euro**.",
+  "zrodlo": "art. 98 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-164",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Najniższy próg kapitału założycielskiego domu maklerskiego?",
+  "tyl": "**75 000 euro**, gdy nie przechowuje aktywów klientów.",
+  "zrodlo": "art. 98 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-165",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Przy jakich progach nabywca akcji **domu maklerskiego** zawiadamia KNF?",
+  "tyl": "**10%, 20%, 1/3 i 50%**.",
+  "zrodlo": "art. 106 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-166",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Po jakim czasie bezczynności od otrzymania zezwolenia KNF może je cofnąć?",
+  "tyl": "Po **12 miesiącach** bez rozpoczęcia działalności.",
+  "zrodlo": "art. 89 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-167",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Dla ilu firm inwestycyjnych może pracować **agent**?",
+  "tyl": "Dla **jednej**.",
+  "zrodlo": "art. 79 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-168",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Czy agent firmy inwestycyjnej może przyjmować pieniądze od klientów?",
+  "tyl": "**Nie**.",
+  "zrodlo": "art. 79 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-169",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Kto odpowiada za szkodę wyrządzoną klientowi przez agenta?",
+  "tyl": "Firma inwestycyjna **solidarnie** z agentem.",
+  "zrodlo": "art. 79 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-170",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Kiedy agent może zacząć działać?",
+  "tyl": "Po **wpisie do rejestru** agentów prowadzonego przez KNF.",
+  "zrodlo": "art. 79 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-171",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "W jakim czasie od zdania egzaminu składa się wniosek o wpis na **listę maklerów**?",
+  "tyl": "W ciągu **3 miesięcy**.",
+  "zrodlo": "ustawa o obrocie"
+ },
+ {
+  "id": "f-prawo-172",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Na jak długo KNF może **zawiesić** uprawnienia maklera jako sankcję?",
+  "tyl": "Na **3 miesiące do 2 lat**.",
+  "zrodlo": "art. 130 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-173",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Po ilu latach skreślony makler może wrócić na listę?",
+  "tyl": "Najwcześniej po **10 latach**, chyba że KNF skróci termin.",
+  "zrodlo": "art. 130 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-174",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Ilu doradców inwestycyjnych zatrudnia firma zarządzająca portfelami?",
+  "tyl": "Co najmniej **2**.",
+  "zrodlo": "art. 83 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-175",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "**System rekompensat**: jaka część środków jest chroniona?",
+  "tyl": "**100%** do 3 000 euro i **90%** nadwyżki, przy limicie środków 22 000 euro.",
+  "zrodlo": "ustawa o obrocie"
+ },
+ {
+  "id": "f-prawo-176",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Ile wynosi **najwyższa wypłata** z systemu rekompensat?",
+  "tyl": "**20 100 euro**. Kwota 22 000 euro to limit środków, a nie wypłaty.",
+  "zrodlo": "ustawa o obrocie"
+ },
+ {
+  "id": "f-prawo-177",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Przed czym **nie** chroni system rekompensat?",
+  "tyl": "Przed stratą na inwestycji. Chroni przy niewypłacalności firmy.",
+  "zrodlo": "ustawa o obrocie"
+ },
+ {
+  "id": "f-prawo-178",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "**Klub inwestora**: ilu członków i jaki limit wpłat?",
+  "tyl": "Od **3 do 20** osób fizycznych, najwyżej **20 000 zł** rocznie od osoby.",
+  "zrodlo": "art. 124 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-179",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Czy tajemnica zawodowa wiąże po odejściu z pracy?",
+  "tyl": "**Tak**.",
+  "zrodlo": "ustawa o obrocie"
+ },
+ {
+  "id": "f-prawo-180",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Kara za działalność maklerską **bez zezwolenia**?",
+  "tyl": "Grzywna do **5 mln zł**, więzienie do **5 lat** lub obie kary.",
+  "zrodlo": "art. 178 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-181",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Kiedy przedsiębiorca jest klientem **profesjonalnym** z mocy prawa?",
+  "tyl": "Gdy spełnia **dwa z trzech**: suma bilansowa 20 mln euro, przychody 40 mln euro, kapitał własny 2 mln euro.",
+  "zrodlo": "ustawa o obrocie"
+ },
+ {
+  "id": "f-prawo-182",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Czy firma może z własnej inicjatywy przenieść klienta profesjonalnego do detalicznych?",
+  "tyl": "**Tak**. Zawsze można dać więcej ochrony.",
+  "zrodlo": "ustawa o obrocie"
+ },
+ {
+  "id": "f-prawo-183",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Przy jakich usługach bada się także **sytuację finansową i cele** klienta?",
+  "tyl": "Przy **zarządzaniu portfelem i doradztwie** (art. 83g).",
+  "zrodlo": "art. 83g ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-184",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "O co pyta się klienta przed **wykonaniem zlecenia** (art. 83h)?",
+  "tyl": "Tylko o **wiedzę i doświadczenie**.",
+  "zrodlo": "art. 83h ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-185",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Klient nie podał danych do testu, a chce **porady inwestycyjnej**. Co robi firma?",
+  "tyl": "**Nie może** wydać rekomendacji.",
+  "zrodlo": "art. 83g ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-186",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Test z art. 83h wypadł negatywnie. Czy można wykonać zlecenie?",
+  "tyl": "**Tak**, po ostrzeżeniu klienta.",
+  "zrodlo": "art. 83h ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-187",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Co decyduje o najlepszym wyniku dla klienta **detalicznego**?",
+  "tyl": "Łącznie **cena instrumentu i koszty** wykonania.",
+  "zrodlo": "ustawa o obrocie"
+ },
+ {
+  "id": "f-prawo-188",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Przy jakich usługach obowiązuje zakaz przyjmowania zachęt od osób trzecich?",
+  "tyl": "Przy **niezależnym doradztwie** i **zarządzaniu portfelem**.",
+  "zrodlo": "art. 83d ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-189",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Jak długo przechowuje się nagrania rozmów o zleceniach?",
+  "tyl": "**5 lat**, na żądanie KNF do 7 lat.",
+  "zrodlo": "rozporządzenie 2017/565"
+ },
+ {
+  "id": "f-prawo-190",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Czy ujawnienie klientowi konfliktu interesów wystarcza zamiast zapobiegania?",
+  "tyl": "**Nie**. Ujawnienie to środek **ostateczny**.",
+  "zrodlo": "rozporządzenie 2017/565"
+ },
+ {
+  "id": "f-prawo-191",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadużycia na rynku (MAR)",
+  "przod": "Wymień cztery cechy **informacji poufnej**.",
+  "tyl": "Precyzyjna, niepubliczna, dotyczy emitenta lub instrumentu, miałaby znaczący wpływ na cenę.",
+  "zrodlo": "art. 7 MAR"
+ },
+ {
+  "id": "f-prawo-192",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadużycia na rynku (MAR)",
+  "przod": "Czy anulowanie własnego zlecenia na podstawie informacji poufnej jest dozwolone?",
+  "tyl": "**Nie**. To też wykorzystywanie informacji poufnej.",
+  "zrodlo": "art. 8 MAR"
+ },
+ {
+  "id": "f-prawo-193",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadużycia na rynku (MAR)",
+  "przod": "Co to jest **wash trade**?",
+  "tyl": "Transakcja z samym sobą lub w porozumieniu, bez rzeczywistej zmiany właściciela.",
+  "zrodlo": "art. 12 MAR"
+ },
+ {
+  "id": "f-prawo-194",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadużycia na rynku (MAR)",
+  "przod": "Co to jest **spoofing**?",
+  "tyl": "Składanie dużych zleceń bez zamiaru realizacji, aby zmylić innych.",
+  "zrodlo": "art. 12 MAR"
+ },
+ {
+  "id": "f-prawo-195",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadużycia na rynku (MAR)",
+  "przod": "Jak długo emitent trzyma informacje poufne na swojej stronie?",
+  "tyl": "Co najmniej **5 lat**.",
+  "zrodlo": "art. 17 MAR"
+ },
+ {
+  "id": "f-prawo-196",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadużycia na rynku (MAR)",
+  "przod": "Czy emitent publikuje **etapy pośrednie** procesu rozciągniętego w czasie?",
+  "tyl": "**Nie**, od 5 czerwca 2026 r. Publikuje zdarzenie końcowe.",
+  "zrodlo": "art. 17 MAR"
+ },
+ {
+  "id": "f-prawo-197",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadużycia na rynku (MAR)",
+  "przod": "Trzy warunki **opóźnienia** publikacji informacji poufnej?",
+  "tyl": "Uzasadniony interes emitenta, brak sprzeczności z ostatnim komunikatem w tej sprawie, zapewniona poufność.",
+  "zrodlo": "art. 17 MAR"
+ },
+ {
+  "id": "f-prawo-198",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadużycia na rynku (MAR)",
+  "przod": "Kogo zawiadamia o swojej transakcji osoba pełniąca **obowiązki zarządcze**?",
+  "tyl": "**Emitenta i KNF**.",
+  "zrodlo": "art. 19 MAR"
+ },
+ {
+  "id": "f-prawo-199",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadużycia na rynku (MAR)",
+  "przod": "Termin zawiadomienia o transakcji osoby zarządzającej?",
+  "tyl": "**3 dni robocze**.",
+  "zrodlo": "art. 19 MAR"
+ },
+ {
+  "id": "f-prawo-200",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadużycia na rynku (MAR)",
+  "przod": "Od jakiej łącznej kwoty rocznie zawiadamia się o transakcjach osób zarządzających?",
+  "tyl": "Od **20 000 euro**, bez odejmowania sprzedaży od kupna.",
+  "zrodlo": "art. 19 MAR"
+ },
+ {
+  "id": "f-prawo-201",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadużycia na rynku (MAR)",
+  "przod": "Jak długi jest **okres zamknięty**?",
+  "tyl": "**30 dni kalendarzowych** przed raportem śródrocznym lub rocznym.",
+  "zrodlo": "art. 19 MAR"
+ },
+ {
+  "id": "f-prawo-202",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadużycia na rynku (MAR)",
+  "przod": "Jak długo przechowuje się **listy osób** z dostępem do informacji poufnych?",
+  "tyl": "Co najmniej **5 lat**.",
+  "zrodlo": "art. 18 MAR"
+ },
+ {
+  "id": "f-prawo-203",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadużycia na rynku (MAR)",
+  "przod": "Kara za **manipulację** i za **wykorzystanie** informacji poufnej?",
+  "tyl": "Grzywna do **5 mln zł**, więzienie od 3 miesięcy do **5 lat**. Możliwe obie kary.",
+  "zrodlo": "art. 181 i 183 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-204",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadużycia na rynku (MAR)",
+  "przod": "Kara za **ujawnienie** informacji poufnej?",
+  "tyl": "Grzywna do **2 mln zł**, więzienie do **4 lat** lub obie kary.",
+  "zrodlo": "art. 180 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-205",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "przod": "Ile osób liczy skład KNF i jak się dzieli?",
+  "tyl": "**13**: Przewodniczący, 3 zastępców i 9 członków, w tym 3 z głosem doradczym.",
+  "zrodlo": "art. 5 ustawy o nadzorze nad rynkiem finansowym"
+ },
+ {
+  "id": "f-prawo-206",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "przod": "Kto powołuje **Przewodniczącego KNF** i na jak długo?",
+  "tyl": "**Prezes Rady Ministrów**, na **5 lat**.",
+  "zrodlo": "ustawa o nadzorze nad rynkiem finansowym"
+ },
+ {
+  "id": "f-prawo-207",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "przod": "Kto nadzoruje działalność Urzędu KNF?",
+  "tyl": "**Prezes Rady Ministrów**.",
+  "zrodlo": "ustawa o nadzorze nad rynkiem finansowym"
+ },
+ {
+  "id": "f-prawo-208",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "przod": "Jak KNF podejmuje uchwały?",
+  "tyl": "**Zwykłą większością**, w głosowaniu jawnym, przy co najmniej **5 osobach**, w tym Przewodniczącym lub zastępcy.",
+  "zrodlo": "art. 11 ustawy o nadzorze nad rynkiem finansowym"
+ },
+ {
+  "id": "f-prawo-209",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "przod": "Kto ma w sprawach **cywilnych** uprawnienia prokuratora: Komisja czy Przewodniczący?",
+  "tyl": "**Przewodniczący**.",
+  "zrodlo": "art. 6 ustawy o nadzorze nad rynkiem finansowym"
+ },
+ {
+  "id": "f-prawo-210",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "przod": "Jakie uprawnienia ma Przewodniczący KNF w sprawach **karnych**?",
+  "tyl": "**Pokrzywdzonego**, na swój wniosek.",
+  "zrodlo": "art. 6 ustawy o nadzorze nad rynkiem finansowym"
+ },
+ {
+  "id": "f-prawo-211",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "przod": "Ile najdłużej trwa **kontrola** KNF na rynku kapitałowym?",
+  "tyl": "**12 miesięcy**.",
+  "zrodlo": "ustawa o nadzorze nad rynkiem kapitałowym"
+ },
+ {
+  "id": "f-prawo-212",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "przod": "Ile najdłużej trwa **wizyta nadzorcza**?",
+  "tyl": "**2 miesiące**.",
+  "zrodlo": "art. 37a ustawy o nadzorze nad rynkiem kapitałowym"
+ },
+ {
+  "id": "f-prawo-213",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "przod": "Ile najdłużej trwa **postępowanie wyjaśniające** KNF?",
+  "tyl": "**12 miesięcy**.",
+  "zrodlo": "ustawa o nadzorze nad rynkiem finansowym"
+ },
+ {
+  "id": "f-prawo-214",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "przod": "W ile dni KNF doręcza **protokół** kontroli?",
+  "tyl": "W **30 dni** od przekazania informacji o zakończeniu kontroli.",
+  "zrodlo": "ustawa o nadzorze nad rynkiem kapitałowym"
+ },
+ {
+  "id": "f-prawo-215",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "przod": "Ile dni jest na **zastrzeżenia** do protokołu kontroli?",
+  "tyl": "**14 dni**.",
+  "zrodlo": "ustawa o nadzorze nad rynkiem kapitałowym"
+ },
+ {
+  "id": "f-prawo-216",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "przod": "Na ile może zablokować rachunek **Przewodniczący KNF**?",
+  "tyl": "Na najwyżej **96 godzin**.",
+  "zrodlo": "ustawa o nadzorze nad rynkiem kapitałowym"
+ },
+ {
+  "id": "f-prawo-217",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "przod": "Na ile może zablokować rachunek **prokurator**?",
+  "tyl": "Na najwyżej **6 miesięcy**. Prokurator Krajowy może przedłużyć o kolejne 6.",
+  "zrodlo": "ustawa o nadzorze nad rynkiem kapitałowym"
+ },
+ {
+  "id": "f-prawo-218",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "przod": "Kto odpowiada za szkodę z **bezprawnej** blokady rachunku?",
+  "tyl": "**Skarb Państwa**.",
+  "zrodlo": "ustawa o nadzorze nad rynkiem kapitałowym"
+ },
+ {
+  "id": "f-prawo-219",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Kiedy fundusz inwestycyjny nabywa **osobowość prawną**?",
+  "tyl": "Z chwilą **wpisu do rejestru** funduszy.",
+  "zrodlo": "ustawa o funduszach"
+ },
+ {
+  "id": "f-prawo-220",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Kto prowadzi **rejestr** funduszy inwestycyjnych?",
+  "tyl": "**Sąd Okręgowy w Warszawie**.",
+  "zrodlo": "ustawa o funduszach"
+ },
+ {
+  "id": "f-prawo-221",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "W jakiej formie prawnej może działać **TFI**?",
+  "tyl": "Wyłącznie jako **spółka akcyjna** z siedzibą w Polsce.",
+  "zrodlo": "art. 38 ustawy o funduszach"
+ },
+ {
+  "id": "f-prawo-222",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Kapitał początkowy TFI?",
+  "tyl": "**125 000 euro**, a gdy zarządza też portfelami klientów, **730 000 euro**.",
+  "zrodlo": "art. 49 ustawy o funduszach"
+ },
+ {
+  "id": "f-prawo-223",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Ile najmniej wpłat trzeba zebrać, żeby utworzyć fundusz na podstawie zezwolenia?",
+  "tyl": "**4 mln zł**.",
+  "zrodlo": "art. 15 ustawy o funduszach"
+ },
+ {
+  "id": "f-prawo-224",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Poniżej jakich aktywów netto FIO ulega **rozwiązaniu**?",
+  "tyl": "Poniżej **2 mln zł**. Spadek poniżej 2,5 mln zł trzeba ogłosić.",
+  "zrodlo": "art. 246 i 92 ustawy o funduszach"
+ },
+ {
+  "id": "f-prawo-225",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Kto może być depozytariuszem **FIO**?",
+  "tyl": "Bank krajowy lub oddział instytucji kredytowej ze 100 mln zł albo **KDPW**. Firma inwestycyjna tylko dla FIZ.",
+  "zrodlo": "art. 71 ustawy o funduszach"
+ },
+ {
+  "id": "f-prawo-226",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Kto jest zwykle **likwidatorem** funduszu?",
+  "tyl": "**Depozytariusz**.",
+  "zrodlo": "art. 248 ustawy o funduszach"
+ },
+ {
+  "id": "f-prawo-227",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Kto zatwierdza roczne sprawozdanie **FIO**?",
+  "tyl": "**Walne zgromadzenie towarzystwa**.",
+  "zrodlo": "art. 37 ustawy o funduszach"
+ },
+ {
+  "id": "f-prawo-228",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Czy **rada inwestorów** jest organem zwykłego FIO?",
+  "tyl": "**Nie**. Występuje w FIZ, a w SFIO opcjonalnie.",
+  "zrodlo": "ustawa o funduszach"
+ },
+ {
+  "id": "f-prawo-229",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Które fundusze są **alternatywnymi** funduszami inwestycyjnymi?",
+  "tyl": "**SFIO, FIZ** i alternatywna spółka inwestycyjna. FIO nie.",
+  "zrodlo": "ustawa o funduszach"
+ },
+ {
+  "id": "f-prawo-230",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Czy **jednostka uczestnictwa** jest papierem wartościowym?",
+  "tyl": "**Nie**. Jest instrumentem finansowym.",
+  "zrodlo": "ustawa o funduszach"
+ },
+ {
+  "id": "f-prawo-231",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Czy jednostkę uczestnictwa można sprzedać innej osobie, odziedziczyć, zastawić?",
+  "tyl": "Sprzedać **nie**. Odziedziczyć i zastawić **tak**.",
+  "zrodlo": "art. 82-83 ustawy o funduszach"
+ },
+ {
+  "id": "f-prawo-232",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Czy **certyfikat inwestycyjny** jest papierem wartościowym?",
+  "tyl": "**Tak**.",
+  "zrodlo": "ustawa o funduszach"
+ },
+ {
+  "id": "f-prawo-233",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Jak często FIO zbywa i odkupuje jednostki?",
+  "tyl": "Nie rzadziej niż raz na **7 dni**.",
+  "zrodlo": "ustawa o funduszach"
+ },
+ {
+  "id": "f-prawo-234",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Na jak długo FIO może sam zawiesić odkupywanie, a na jak długo za zgodą KNF?",
+  "tyl": "Na **2 tygodnie**, a za zgodą KNF do **2 miesięcy**.",
+  "zrodlo": "art. 89 ustawy o funduszach"
+ },
+ {
+  "id": "f-prawo-235",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Reguła **5/10/40** w FIO: co oznacza?",
+  "tyl": "Papiery jednego podmiotu do 5% aktywów, w statucie do 10%, o ile suma lokat powyżej 5% nie przekracza 40%.",
+  "zrodlo": "ustawa o funduszach"
+ },
+ {
+  "id": "f-prawo-236",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Limit FIO na papiery Skarbu Państwa lub NBP?",
+  "tyl": "**35%** aktywów. Statut może limit wyłączyć: wtedy co najmniej 6 emisji, żadna ponad 30%.",
+  "zrodlo": "ustawa o funduszach"
+ },
+ {
+  "id": "f-prawo-237",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Ile kredytu może zaciągnąć FIO, a ile FIZ?",
+  "tyl": "FIO do **10%**, FIZ do **75%** aktywów netto.",
+  "zrodlo": "ustawa o funduszach"
+ },
+ {
+  "id": "f-prawo-238",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Jak często wycenia się aktywa **FIZ**?",
+  "tyl": "Co najmniej raz na **3 miesiące**.",
+  "zrodlo": "ustawa o funduszach"
+ },
+ {
+  "id": "f-prawo-239",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Transakcja FIO narusza limit inwestycyjny. Czy jest ważna?",
+  "tyl": "**Tak**. Fundusz musi niezwłocznie dostosować portfel.",
+  "zrodlo": "art. 106 ustawy o funduszach"
+ },
+ {
+  "id": "f-prawo-240",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Czy **subfundusz** ma osobowość prawną?",
+  "tyl": "**Nie**.",
+  "zrodlo": "art. 159 ustawy o funduszach"
+ },
+ {
+  "id": "f-prawo-241",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Jaka część aktywów FIO **powiązanego** trafia do funduszu podstawowego?",
+  "tyl": "Co najmniej **85%**.",
+  "zrodlo": "ustawa o funduszach"
+ },
+ {
+  "id": "f-prawo-242",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Jaka część aktywów **funduszu aktywów niepublicznych** jest poza papierami notowanymi?",
+  "tyl": "Co najmniej **80%**.",
+  "zrodlo": "ustawa o funduszach"
+ },
+ {
+  "id": "f-prawo-243",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Jaka większość certyfikatów **rozwiązuje** FIZ?",
+  "tyl": "**2/3 ogólnej liczby** certyfikatów, a nie obecnych.",
+  "zrodlo": "art. 144 ustawy o funduszach"
+ },
+ {
+  "id": "f-prawo-244",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "**Jednostka uczestnictwa**: papier wartościowy czy tylko instrument finansowy?",
+  "tyl": "Tylko **instrument finansowy**. Papierem jest certyfikat inwestycyjny.",
+  "zrodlo": "art. 2 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-245",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "**CFD**: papier wartościowy czy tylko instrument finansowy?",
+  "tyl": "Tylko **instrument finansowy**.",
+  "zrodlo": "art. 2 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-246",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "**Uprawnienie do emisji**: czym jest według ustawy?",
+  "tyl": "**Instrumentem finansowym**, ale nie papierem wartościowym ani towarem giełdowym.",
+  "zrodlo": "art. 2 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-247",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "Czy **udział w spółce z o.o.** jest instrumentem finansowym?",
+  "tyl": "**Nie**.",
+  "zrodlo": "art. 2 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-248",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "Czy **weksel lub czek** jako środek płatniczy jest instrumentem finansowym?",
+  "tyl": "**Nie**.",
+  "zrodlo": "art. 2 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-249",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "Dlaczego **opcja giełdowa** nie jest papierem wartościowym?",
+  "tyl": "Bo **nie powstaje w wyniku emisji**.",
+  "zrodlo": "art. 2 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-250",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "Kiedy powstaje, a kiedy wygasa **prawo do akcji (PDA)**?",
+  "tyl": "Powstaje z **przydziałem** akcji. Wygasa z zarejestrowaniem akcji w depozycie albo prawomocną odmową wpisu.",
+  "zrodlo": "ustawa o obrocie. Może się zmienić przed egzaminem (druk 3298)"
+ },
+ {
+  "id": "f-prawo-251",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "Kto może emitować **listy zastawne**?",
+  "tyl": "Wyłącznie **bank hipoteczny**.",
+  "zrodlo": "ustawa o listach zastawnych i bankach hipotecznych"
+ },
+ {
+  "id": "f-prawo-252",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "List zastawny **hipoteczny** a **publiczny**: co jest podstawą?",
+  "tyl": "Hipoteczny: wierzytelności z **hipoteką**. Publiczny: kredyty z udziałem lub gwarancją **podmiotów publicznych**.",
+  "zrodlo": "ustawa o listach zastawnych i bankach hipotecznych"
+ },
+ {
+  "id": "f-prawo-253",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "Jakie jest minimalne zabezpieczenie **listów zastawnych** w obrocie?",
+  "tyl": "**105%** ich wartości, w tym same wierzytelności podstawowe **85%**.",
+  "zrodlo": "ustawa o listach zastawnych i bankach hipotecznych"
+ },
+ {
+  "id": "f-prawo-254",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "Do ilu funduszy własnych może sięgać wartość listów zastawnych w obrocie?",
+  "tyl": "Do **40-krotności** funduszy własnych banku.",
+  "zrodlo": "ustawa o listach zastawnych i bankach hipotecznych"
+ },
+ {
+  "id": "f-prawo-255",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "Jaką część wartości nieruchomości można refinansować z **listów zastawnych**?",
+  "tyl": "**60%**, a przy mieszkaniowych **80%**.",
+  "zrodlo": "ustawa o listach zastawnych i bankach hipotecznych"
+ },
+ {
+  "id": "f-prawo-256",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "**Bon skarbowy**: jaki termin i jak jest sprzedawany?",
+  "tyl": "Do **roku**, **z dyskontem**. Obligacja skarbowa ma termin ponad rok.",
+  "zrodlo": "ustawa o finansach publicznych"
+ },
+ {
+  "id": "f-prawo-257",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "Kto emituje **skarbowe papiery wartościowe**?",
+  "tyl": "**Minister Finansów** w imieniu Skarbu Państwa.",
+  "zrodlo": "ustawa o finansach publicznych"
+ },
+ {
+  "id": "f-prawo-258",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "Ile dni wcześniej bank zawiadamia KNF o emisji **bankowych papierów wartościowych**?",
+  "tyl": "**30 dni**.",
+  "zrodlo": "art. 89–91 Prawa bankowego"
+ },
+ {
+  "id": "f-prawo-259",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "Czy bank może dać kredyt na zakup **własnych** bankowych papierów wartościowych?",
+  "tyl": "**Nie**.",
+  "zrodlo": "art. 89–91 Prawa bankowego"
+ },
+ {
+  "id": "f-prawo-260",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "**Indos** a **awal**?",
+  "tyl": "Indos **przenosi** weksel, awal to **poręczenie** wekslowe.",
+  "zrodlo": "Prawo wekslowe"
+ },
+ {
+  "id": "f-prawo-261",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "Weksel **własny** a **trasowany**: kto ma zapłacić?",
+  "tyl": "Własny: sam **wystawca**. Trasowany: **trasat** na polecenie wystawcy.",
+  "zrodlo": "Prawo wekslowe"
+ },
+ {
+  "id": "f-prawo-262",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "Kiedy płatny jest **czek**?",
+  "tyl": "Zawsze **za okazaniem**.",
+  "zrodlo": "Prawo czekowe"
+ },
+ {
+  "id": "f-prawo-263",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "Kiedy umowa sprzedaży przenosi **zdematerializowany** papier na nabywcę?",
+  "tyl": "Z chwilą **zapisu na rachunku nabywcy**, a nie zawarcia transakcji.",
+  "zrodlo": "art. 7 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-264",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "**Rachunek zbiorczy**: czy jego posiadacz jest uprawniony z papierów?",
+  "tyl": "**Nie**. Zapisane są tam papiery innych osób.",
+  "zrodlo": "art. 8a ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-265",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "Czy firma zagraniczna **bez oddziału** w Polsce może prowadzić rachunki papierów wartościowych?",
+  "tyl": "**Nie**.",
+  "zrodlo": "art. 4 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-266",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "Kiedy dokonuje się zapisu na **rachunku derywatów**?",
+  "tyl": "Po **rozliczeniu** transakcji, bez czekania na rozrachunek.",
+  "zrodlo": "art. 4a ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-267",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "Czy **świadectwo depozytowe** uprawnia do udziału w walnym zgromadzeniu?",
+  "tyl": "**Nie**. Do tego służy osobne imienne zaświadczenie.",
+  "zrodlo": "art. 9 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-268",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "Kiedy te same papiery mogą być w **kilku świadectwach** depozytowych?",
+  "tyl": "Gdy **cel** każdego świadectwa jest **inny**.",
+  "zrodlo": "art. 9–12 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-269",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "przod": "Czy świadectwo depozytowe podaje **podstawę prawną** wystawienia lub cenę rynkową?",
+  "tyl": "**Nie**. Podaje m.in. wartość nominalną, cel i termin ważności.",
+  "zrodlo": "art. 9–12 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-270",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Giełdy towarowe",
+  "przod": "Kto wydaje zezwolenie na prowadzenie **giełdy towarowej**?",
+  "tyl": "**Minister właściwy do spraw gospodarki**, po opinii KNF.",
+  "zrodlo": "ustawa o giełdach towarowych"
+ },
+ {
+  "id": "f-prawo-271",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Giełdy towarowe",
+  "przod": "Kto wydaje zezwolenie **towarowemu domowi maklerskiemu** i w jakim terminie?",
+  "tyl": "**KNF**, w **2 miesiące** od wniosku.",
+  "zrodlo": "ustawa o giełdach towarowych"
+ },
+ {
+  "id": "f-prawo-272",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Giełdy towarowe",
+  "przod": "Jaką formę prawną ma **giełda towarowa**, a jaką **towarowy dom maklerski**?",
+  "tyl": "Giełda: tylko **spółka akcyjna**. Dom: **spółka akcyjna lub z o.o.**",
+  "zrodlo": "ustawa o giełdach towarowych"
+ },
+ {
+  "id": "f-prawo-273",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Giełdy towarowe",
+  "przod": "Kto uchwala **regulamin giełdy towarowej**?",
+  "tyl": "**Rada nadzorcza** spółki. Zmiany wymagają zgody KNF.",
+  "zrodlo": "ustawa o giełdach towarowych"
+ },
+ {
+  "id": "f-prawo-274",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Giełdy towarowe",
+  "przod": "W czyim imieniu działa **towarowy dom maklerski**?",
+  "tyl": "W imieniu **własnym**, na rachunek **klienta**.",
+  "zrodlo": "ustawa o giełdach towarowych"
+ },
+ {
+  "id": "f-prawo-275",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Giełdy towarowe",
+  "przod": "Czy transakcja na giełdzie towarowej jest **grą lub zakładem**?",
+  "tyl": "**Nie**, nawet gdy strony chcą tylko rozliczyć różnicę cen.",
+  "zrodlo": "art. 10 ustawy o giełdach towarowych"
+ },
+ {
+  "id": "f-prawo-276",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Giełdy towarowe",
+  "przod": "Jaka forma obowiązuje dla umowy z **towarowym domem maklerskim**?",
+  "tyl": "**Pisemna pod rygorem nieważności**.",
+  "zrodlo": "ustawa o giełdach towarowych"
+ },
+ {
+  "id": "f-prawo-277",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Giełdy towarowe",
+  "przod": "Kara za prowadzenie **giełdy towarowej bez zezwolenia**?",
+  "tyl": "Grzywna, ograniczenie wolności lub więzienie do **2 lat**.",
+  "zrodlo": "ustawa o giełdach towarowych"
+ },
+ {
+  "id": "f-prawo-278",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Giełdy towarowe",
+  "przod": "Kara za ujawnienie **tajemnicy zawodowej** na rynku towarowym?",
+  "tyl": "Więzienie do **3 lat**.",
+  "zrodlo": "ustawa o giełdach towarowych"
+ },
+ {
+  "id": "f-prawo-279",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "**Rozliczenie** a **rozrachunek**: co się dzieje?",
+  "tyl": "Rozliczenie **ustala wysokość** świadczeń. Rozrachunek **przenosi** papiery i pieniądze na kontach.",
+  "zrodlo": "ustawa o obrocie"
+ },
+ {
+  "id": "f-prawo-280",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "Zasada **DvP** w rozrachunku?",
+  "tyl": "Papiery wydaje się tylko **w zamian za zapłatę**.",
+  "zrodlo": "KDPW"
+ },
+ {
+  "id": "f-prawo-281",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "Ile głosów najwyżej może wykonywać jeden **akcjonariusz KDPW**?",
+  "tyl": "**40%** ogólnej liczby, łącznie z podmiotami z grupy.",
+  "zrodlo": "ustawa o obrocie"
+ },
+ {
+  "id": "f-prawo-282",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "Kto uchwala, a kto zatwierdza **Regulamin KDPW**?",
+  "tyl": "Uchwala **rada nadzorcza** na wniosek zarządu, zatwierdza **KNF**.",
+  "zrodlo": "ustawa o obrocie"
+ },
+ {
+  "id": "f-prawo-283",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "Jakie progi nabycia akcji **KDPW** zgłasza się KNF?",
+  "tyl": "**10, 20, 33 i 50%**. KNF ma 3 miesiące na sprzeciw.",
+  "zrodlo": "ustawa o obrocie"
+ },
+ {
+  "id": "f-prawo-284",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "Ile czasu ma KDPW na zawarcie **umowy o uczestnictwo**?",
+  "tyl": "**2 tygodnie**. Rada nadzorcza na odwołanie od odmowy też ma 2 tygodnie.",
+  "zrodlo": "art. 51–53 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-285",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "Czy **konto depozytowe** w KDPW pokazuje właściciela końcowego?",
+  "tyl": "**Nie**. Właściciela pokazuje rachunek w domu maklerskim.",
+  "zrodlo": "ustawa o obrocie"
+ },
+ {
+  "id": "f-prawo-286",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "Co to jest **asymilacja** w KDPW?",
+  "tyl": "Nadanie **jednego kodu** papierom różnych emisji o tych samych prawach i statusie.",
+  "zrodlo": "art. 55 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-287",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "Co to jest **redukcja** w depozycie po uchyleniu podwyższenia kapitału?",
+  "tyl": "Zmniejszenie **wartości nominalnej wszystkich** akcji z danym kodem, a gdy to niemożliwe, ich liczby.",
+  "zrodlo": "art. 56 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-288",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "Kto może być **agentem emisji**?",
+  "tyl": "Firma inwestycyjna lub bank uprawniony do prowadzenia **rachunków papierów**, albo bank powierniczy.",
+  "zrodlo": "art. 7a ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-289",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "Kiedy emitent zawiera umowę z **agentem emisji**?",
+  "tyl": "**Przed** rozpoczęciem proponowania nabycia.",
+  "zrodlo": "art. 7a ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-290",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "Na czym polega **nowacja rozliczeniowa**?",
+  "tyl": "Dawne prawa **wygasają**, a KDPW_CCP staje się stroną wobec sprzedającego i kupującego.",
+  "zrodlo": "art. 45h ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-291",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "Czy **KDPW_CCP** prowadzi depozyt papierów wartościowych?",
+  "tyl": "**Nie**. Prowadzi go KDPW.",
+  "zrodlo": "ustawa o obrocie"
+ },
+ {
+  "id": "f-prawo-292",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "Z czego **najpierw** pokrywa się stratę po niewypłacalnym uczestniku KDPW_CCP?",
+  "tyl": "Z **jego własnych depozytów**, potem z jego wpłaty do funduszu.",
+  "zrodlo": "EMIR"
+ },
+ {
+  "id": "f-prawo-293",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "Kto płaci wcześniej: **kapitał KDPW_CCP** czy pozostali uczestnicy?",
+  "tyl": "Najpierw wydzielony **kapitał KDPW_CCP**.",
+  "zrodlo": "EMIR"
+ },
+ {
+  "id": "f-prawo-294",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "Kto prowadzi **system rekompensat**?",
+  "tyl": "**KDPW**.",
+  "zrodlo": "art. 133 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-295",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "Ile wypłaca **system rekompensat**?",
+  "tyl": "**100%** do 3 000 euro i **90%** nadwyżki, licząc środki do 22 000 euro.",
+  "zrodlo": "art. 133–146 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-296",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "Najwyższa możliwa wypłata z **systemu rekompensat**?",
+  "tyl": "**20 100 euro**.",
+  "zrodlo": "art. 133–146 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-297",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "Czy **system rekompensat** chroni przed spadkiem kursów?",
+  "tyl": "**Nie**. Chroni przy upadku domu maklerskiego.",
+  "zrodlo": "art. 133–146 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-298",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Jaka stawka **PIT** obowiązuje od zysku ze sprzedaży akcji?",
+  "tyl": "**19%** dochodu, czyli przychodu minus koszty.",
+  "zrodlo": "art. 30b ustawy o PIT"
+ },
+ {
+  "id": "f-prawo-299",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Które zeznanie składa się od **zysków ze sprzedaży** papierów i do kiedy?",
+  "tyl": "**PIT-38**, od 15 lutego do **30 kwietnia**.",
+  "zrodlo": "art. 30b ustawy o PIT"
+ },
+ {
+  "id": "f-prawo-300",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Czy stratę na akcjach można odjąć od **dywidendy**?",
+  "tyl": "**Nie**.",
+  "zrodlo": "art. 30a ustawy o PIT"
+ },
+ {
+  "id": "f-prawo-301",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Czy stratę na akcjach można odjąć od zysku z **kontraktów terminowych**?",
+  "tyl": "**Tak**, to ten sam rodzaj dochodu.",
+  "zrodlo": "art. 30b ustawy o PIT"
+ },
+ {
+  "id": "f-prawo-302",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Przez ile lat i po ile odlicza się **stratę** kapitałową?",
+  "tyl": "Przez **5 lat**, najwyżej **50%** rocznie, albo jednorazowo do **5 mln zł**.",
+  "zrodlo": "ustawa o PIT"
+ },
+ {
+  "id": "f-prawo-303",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Kiedy **cena zakupu akcji** staje się kosztem podatkowym?",
+  "tyl": "W chwili **sprzedaży**, a nie zakupu.",
+  "zrodlo": "ustawa o PIT"
+ },
+ {
+  "id": "f-prawo-304",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Metoda **FIFO** w PIT: wspólnie dla wszystkich rachunków czy osobno?",
+  "tyl": "**Osobno dla każdego rachunku**.",
+  "zrodlo": "ustawa o PIT"
+ },
+ {
+  "id": "f-prawo-305",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Który dokument wysyła **dom maklerski** klientowi i urzędowi do rozliczenia zysków?",
+  "tyl": "**PIT-8C**.",
+  "zrodlo": "ustawa o PIT"
+ },
+ {
+  "id": "f-prawo-306",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Po jakim kursie przelicza się w PIT kwoty w **walucie obcej**?",
+  "tyl": "Po średnim kursie NBP z **ostatniego dnia roboczego przed** przychodem lub kosztem.",
+  "zrodlo": "ustawa o PIT"
+ },
+ {
+  "id": "f-prawo-307",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Ile wynosi **danina solidarnościowa** i od jakiej kwoty?",
+  "tyl": "**4%** nadwyżki dochodów ponad **1 mln zł**.",
+  "zrodlo": "ustawa o PIT"
+ },
+ {
+  "id": "f-prawo-308",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Roczne limity wpłat na **IKE** i **IKZE**?",
+  "tyl": "IKE: **3-krotność** przeciętnego prognozowanego wynagrodzenia. IKZE: **1,2**, a przy działalności **1,8**.",
+  "zrodlo": "ustawa o IKE i IKZE"
+ },
+ {
+  "id": "f-prawo-309",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Od jakiego wieku wypłaca się na korzystnych zasadach **IKE**, a od jakiego **IKZE**?",
+  "tyl": "IKE: **60 lat** (lub 55 i prawo do emerytury). IKZE: **65 lat**.",
+  "zrodlo": "ustawa o IKE i IKZE"
+ },
+ {
+  "id": "f-prawo-310",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Jaki podatek płaci się przy wypłacie z **IKZE** po spełnieniu warunków?",
+  "tyl": "**10%** ryczałtu.",
+  "zrodlo": "ustawa o IKE i IKZE"
+ },
+ {
+  "id": "f-prawo-311",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "**OKI**: od czego płaci się podatek?",
+  "tyl": "Od **średniej wartości aktywów** ponad kwotę zwolnioną, a nie od zysku.",
+  "zrodlo": "ustawa o OKI, od 1.01.2027"
+ },
+ {
+  "id": "f-prawo-312",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "**OKI**: jaka jest kwota zwolniona?",
+  "tyl": "Łącznie **100 000 zł**, w tym najwyżej **25 000 zł** dla środków na rachunku i obligacji oszczędnościowych.",
+  "zrodlo": "ustawa o OKI, od 1.01.2027"
+ },
+ {
+  "id": "f-prawo-313",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "**OKI**: jaka stawka obowiązuje w 2027 r.?",
+  "tyl": "**0,85%**, czyli 19% stopy referencyjnej NBP z 31 października.",
+  "zrodlo": "ustawa o OKI, od 1.01.2027"
+ },
+ {
+  "id": "f-prawo-314",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Kiedy spółka jest zwolniona z CIT od **dywidendy**?",
+  "tyl": "M.in. gdy ma co najmniej **10%** kapitału nieprzerwanie przez **2 lata**.",
+  "zrodlo": "ustawa o CIT"
+ },
+ {
+  "id": "f-prawo-315",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Stawka **PCC** od sprzedaży akcji poza rynkiem i kto płaci?",
+  "tyl": "**1%**, płaci **kupujący**.",
+  "zrodlo": "ustawa o PCC"
+ },
+ {
+  "id": "f-prawo-316",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Czy sprzedaż akcji **za pośrednictwem firmy inwestycyjnej** podlega PCC?",
+  "tyl": "Jest **zwolniona**.",
+  "zrodlo": "ustawa o PCC"
+ },
+ {
+  "id": "f-prawo-317",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Czy o statusie **rezydenta** dewizowego decyduje obywatelstwo?",
+  "tyl": "**Nie**. Decyduje miejsce zamieszkania lub siedziba.",
+  "zrodlo": "Prawo dewizowe"
+ },
+ {
+  "id": "f-prawo-318",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Kto wydaje **indywidualne** zezwolenie dewizowe, a kto **ogólne**?",
+  "tyl": "Indywidualne: **Prezes NBP**. Ogólne: **minister** w rozporządzeniu.",
+  "zrodlo": "Prawo dewizowe"
+ },
+ {
+  "id": "f-prawo-319",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Czy kraj **OECD** spoza Unii jest dewizowym „krajem trzecim”?",
+  "tyl": "**Nie**. Państwa EOG i OECD traktuje się jak Unię.",
+  "zrodlo": "Prawo dewizowe"
+ },
+ {
+  "id": "f-prawo-320",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "przod": "Od jakiej kwoty przekaz za granicę musi iść przez **uprawniony bank** lub instytucję płatniczą?",
+  "tyl": "**Ponad 15 000 euro**.",
+  "zrodlo": "Prawo dewizowe"
+ },
+ {
+  "id": "f-prawo-321",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Komercjalizacja i prywatyzacja",
+  "przod": "**Komercjalizacja** a **prywatyzacja**: co się zmienia?",
+  "tyl": "Komercjalizacja zmienia **formę prawną**, prywatyzacja **właściciela**.",
+  "zrodlo": "ustawa o komercjalizacji"
+ },
+ {
+  "id": "f-prawo-322",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Komercjalizacja i prywatyzacja",
+  "przod": "Kto jest właścicielem spółki zaraz po **komercjalizacji**?",
+  "tyl": "**Skarb Państwa**.",
+  "zrodlo": "ustawa o komercjalizacji"
+ },
+ {
+  "id": "f-prawo-323",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Komercjalizacja i prywatyzacja",
+  "przod": "Kto decyduje o **komercjalizacji** przedsiębiorstwa państwowego?",
+  "tyl": "**Organ założycielski**.",
+  "zrodlo": "ustawa o komercjalizacji"
+ },
+ {
+  "id": "f-prawo-324",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Komercjalizacja i prywatyzacja",
+  "przod": "Co dzieje się z umowami i długami przedsiębiorstwa po **komercjalizacji**?",
+  "tyl": "Przechodzą na spółkę, która wstępuje we **wszystkie stosunki prawne**.",
+  "zrodlo": "ustawa o komercjalizacji"
+ },
+ {
+  "id": "f-prawo-325",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Komercjalizacja i prywatyzacja",
+  "przod": "Ile akcji mogą nieodpłatnie dostać **uprawnieni pracownicy**?",
+  "tyl": "Do **15%** akcji objętych przez Skarb Państwa w dniu wpisu spółki.",
+  "zrodlo": "ustawa o komercjalizacji"
+ },
+ {
+  "id": "f-prawo-326",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Komercjalizacja i prywatyzacja",
+  "przod": "Ile czasu mają pracownicy na **oświadczenie** o zamiarze nabycia akcji?",
+  "tyl": "**6 miesięcy** od wpisu spółki do rejestru.",
+  "zrodlo": "ustawa o komercjalizacji"
+ },
+ {
+  "id": "f-prawo-327",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Komercjalizacja i prywatyzacja",
+  "przod": "Jak długo nie wolno sprzedać **akcji pracowniczych**?",
+  "tyl": "**2 lata**, a członkowie zarządu **3 lata**, od zbycia pierwszych akcji przez Skarb Państwa.",
+  "zrodlo": "ustawa o komercjalizacji"
+ },
+ {
+  "id": "f-prawo-328",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Komercjalizacja i prywatyzacja",
+  "przod": "Czyjej zgody co do zasady wymaga zbycie **akcji Skarbu Państwa**?",
+  "tyl": "**Rady Ministrów**.",
+  "zrodlo": "ustawa o zasadach zarządzania mieniem państwowym"
+ },
+ {
+  "id": "f-prawo-329",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "**Posłaniec** a **pełnomocnik**: czyją wolę wyraża?",
+  "tyl": "Pełnomocnik **własną**, posłaniec tylko **przenosi cudze** oświadczenie.",
+  "zrodlo": "Kodeks cywilny"
+ },
+ {
+  "id": "f-prawo-330",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "**Zastępca pośredni**: w czyim imieniu i na czyj rachunek działa?",
+  "tyl": "W imieniu **własnym**, na **cudzy rachunek**.",
+  "zrodlo": "Kodeks cywilny"
+ },
+ {
+  "id": "f-prawo-331",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Posłaniec **zniekształcił** oświadczenie. Jakie są skutki?",
+  "tyl": "Takie jak przy **błędzie**.",
+  "zrodlo": "art. 85 KC"
+ },
+ {
+  "id": "f-prawo-332",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Komu dłużnik może zapłacić przy **solidarności wierzycieli**?",
+  "tyl": "**Dowolnemu** z nich. Po pozwie jednego powinien zapłacić właśnie jemu.",
+  "zrodlo": "art. 367 KC"
+ },
+ {
+  "id": "f-prawo-333",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Gdzie publikuje się **ogłoszenia spółki**, gdy ustawa nie mówi inaczej?",
+  "tyl": "W **Monitorze Sądowym i Gospodarczym**.",
+  "zrodlo": "art. 5 KSH"
+ },
+ {
+  "id": "f-prawo-334",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "Co zastąpiło **księgę akcyjną**?",
+  "tyl": "**Rejestr akcjonariuszy**.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-335",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "przod": "**Zwykła** większość: czy liczą się głosy wstrzymujące się?",
+  "tyl": "**Nie**. Wystarczy więcej głosów „za” niż „przeciw”.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-prawo-336",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Kiedy jednostka organizacyjna uzyskuje **osobowość prawną**?",
+  "tyl": "Z chwilą **wpisu do właściwego rejestru**, chyba że przepis szczególny mówi inaczej.",
+  "zrodlo": "art. 37 KC"
+ },
+ {
+  "id": "f-prawo-337",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Jak odpowiada **nabywca przedsiębiorstwa** za jego długi?",
+  "tyl": "**Solidarnie** ze zbywcą, do **wartości nabytego przedsiębiorstwa**.",
+  "zrodlo": "art. 55⁴ KC"
+ },
+ {
+  "id": "f-prawo-338",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Jak długo wiąże oferta złożona **przez telefon** bez terminu?",
+  "tyl": "Tylko gdy zostanie przyjęta **niezwłocznie**.",
+  "zrodlo": "art. 66 KC"
+ },
+ {
+  "id": "f-prawo-339",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "przod": "Kiedy wiąże **oferta elektroniczna**?",
+  "tyl": "Gdy druga strona **niezwłocznie potwierdzi jej otrzymanie**.",
+  "zrodlo": "art. 66¹ KC"
+ },
+ {
+  "id": "f-prawo-340",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "przod": "Trzy zadania spółki prowadzącej **rynek regulowany**?",
+  "tyl": "**Koncentracja** popytu i podaży, **bezpieczny i sprawny** przebieg transakcji, **jednolite informacje** o kursach i obrotach.",
+  "zrodlo": "art. 18 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-341",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "przod": "Po czym poznać **handel o wysokiej częstotliwości**?",
+  "tyl": "Skrócony czas przesyłu, brak udziału człowieka, średnio co najmniej **2** komunikaty na sekundę dla instrumentu lub **4** dla wszystkich.",
+  "zrodlo": "art. 19 rozp. 2017/565"
+ },
+ {
+  "id": "f-prawo-342",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "przod": "Kto może organizować rynek **skarbowych** papierów wartościowych?",
+  "tyl": "**Minister właściwy do spraw budżetu**, sam lub przez zlecenie.",
+  "zrodlo": "art. 13c-13d ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-343",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Trzy **linie kontroli** w firmie inwestycyjnej?",
+  "tyl": "1. jednostki operacyjne, 2. **compliance i ryzyko**, 3. **audyt wewnętrzny**.",
+  "zrodlo": "rozp. MF z 24.09.2024"
+ },
+ {
+  "id": "f-prawo-344",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Jak często compliance składa **sprawozdanie**?",
+  "tyl": "Co najmniej **raz w roku**.",
+  "zrodlo": "art. 22 rozp. 2017/565"
+ },
+ {
+  "id": "f-prawo-345",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Co określa **oprocentowanie** pieniędzy klienta w firmie inwestycyjnej?",
+  "tyl": "**Umowa z klientem**.",
+  "zrodlo": "art. 73 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-346",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Czy firma może użyć **pieniędzy klientów** na własny rachunek?",
+  "tyl": "**Nie**. Wyjątek dotyczy banku w ramach czynności bankowych.",
+  "zrodlo": "art. 73 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-347",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Ile środków klientów może leżeć w podmiotach **z własnej grupy**?",
+  "tyl": "Najwyżej **20%**.",
+  "zrodlo": "rozp. MF z 24.09.2024"
+ },
+ {
+  "id": "f-prawo-348",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Minimalny staż pracownika **doradzającego** klientom?",
+  "tyl": "**18 miesięcy** przy instrumentach prostych, **24 miesiące** przy pozostałych.",
+  "zrodlo": "rozp. MF z 24.09.2024"
+ },
+ {
+  "id": "f-prawo-349",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Sprzedaż **łączona** a **wiązana**?",
+  "tyl": "Łączona: każdą część można kupić **osobno**. Wiązana: co najmniej jednej **nie można**.",
+  "zrodlo": "rozp. MF o trybie i warunkach"
+ },
+ {
+  "id": "f-prawo-350",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Co firma robi z **zachętą** przy zarządzaniu portfelem?",
+  "tyl": "Przekazuje klientowi **całość**, bez potrąceń.",
+  "zrodlo": "art. 83d ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-351",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Czy rada, aby **nie sprzedawać** akcji, jest doradztwem inwestycyjnym?",
+  "tyl": "**Tak**, jeżeli jest osobista i dotyczy konkretnego instrumentu.",
+  "zrodlo": "art. 9 rozp. 2017/565"
+ },
+ {
+  "id": "f-prawo-352",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Do kiedy dzieli się **zlecenie zbiorcze** między klientów?",
+  "tyl": "Do **końca dnia**, w którym je wykonano.",
+  "zrodlo": "rozp. MF o trybie i warunkach"
+ },
+ {
+  "id": "f-prawo-353",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Do kiedy płaci klient z **odroczoną płatnością**?",
+  "tyl": "Najpóźniej **w dniu rozrachunku**.",
+  "zrodlo": "rozp. MF o trybie i warunkach"
+ },
+ {
+  "id": "f-prawo-354",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "przod": "Co obejmuje **działalność powiernicza** banku?",
+  "tyl": "Rachunki **papierów wartościowych, derywatów i zbiorcze**.",
+  "zrodlo": "art. 119 ustawy o obrocie"
+ },
+ {
+  "id": "f-prawo-355",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "przod": "Czy KNF ma **inicjatywę ustawodawczą**?",
+  "tyl": "**Nie**. Uczestniczy tylko w przygotowaniu projektów.",
+  "zrodlo": "art. 4 ustawy o nadzorze"
+ },
+ {
+  "id": "f-prawo-356",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "przod": "Kto prowadzi rejestr **kantorów**?",
+  "tyl": "**Prezes NBP**, a nie KNF.",
+  "zrodlo": "Prawo dewizowe"
+ },
+ {
+  "id": "f-prawo-357",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Kto płaci **koszty połączenia** funduszy?",
+  "tyl": "Wyłącznie **towarzystwa**.",
+  "zrodlo": "ustawa o funduszach"
+ },
+ {
+  "id": "f-prawo-358",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Który kierunek przekształcenia jest dozwolony: SFIO w FIO czy FIO w SFIO?",
+  "tyl": "Tylko **SFIO w FIO**.",
+  "zrodlo": "art. 239 ustawy o funduszach"
+ },
+ {
+  "id": "f-prawo-359",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Kto reprezentuje fundusz, gdy TFI **straci zezwolenie**?",
+  "tyl": "**Depozytariusz**. Na przejęcie przez inne TFI są **3 miesiące**.",
+  "zrodlo": "art. 68 ustawy o funduszach"
+ },
+ {
+  "id": "f-prawo-360",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "przod": "Do jakiej kwoty zarządzającemu ASI wystarczy **wpis do rejestru**?",
+  "tyl": "**100 mln euro**, a **500 mln euro** bez dźwigni i z brakiem wyjścia przez 5 lat.",
+  "zrodlo": "art. 70zb ustawy o funduszach"
+ },
+ {
+  "id": "f-prawo-361",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "przod": "Czego **agent emisji** nie ocenia?",
+  "tyl": "**Opłacalności** inwestycji. Bada zgodność emisji z prawem.",
+  "zrodlo": "art. 7a ustawy o obrocie"
+ }
+]

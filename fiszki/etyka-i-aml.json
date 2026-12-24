@@ -1,0 +1,314 @@
+[
+ {
+  "id": "f-etyka-i-aml-001",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "przod": "Kogo obowiązują **Zasady Etyki Zawodowej** maklerów i doradców?",
+  "tyl": "**Członków Zwyczajnych Związku Maklerów i Doradców**, a nie wszystkich z listy KNF.",
+  "zrodlo": "Zasady Etyki Zawodowej ZMiD"
+ },
+ {
+  "id": "f-etyka-i-aml-002",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "przod": "Jakiej zgody pracodawcy wymaga działalność **konkurencyjna** maklera?",
+  "tyl": "**Pisemnej**.",
+  "zrodlo": "Zasady Etyki Zawodowej ZMiD"
+ },
+ {
+  "id": "f-etyka-i-aml-003",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "przod": "Czy działalność na rzecz **Związku** wymaga zgody pracodawcy?",
+  "tyl": "**Nie**.",
+  "zrodlo": "Zasady Etyki Zawodowej ZMiD"
+ },
+ {
+  "id": "f-etyka-i-aml-004",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "przod": "Czy działalność **dydaktyczna** maklera wymaga zgody pracodawcy?",
+  "tyl": "**Nie**, chyba że wymaga jej umowa lub ujawnia się informacje pracodawcy.",
+  "zrodlo": "Zasady Etyki Zawodowej ZMiD"
+ },
+ {
+  "id": "f-etyka-i-aml-005",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "przod": "Czy **reklama porównawcza** jest zakazana zawsze?",
+  "tyl": "**Nie**. Wolno, gdy jest rzeczowa, prawdziwa, użyteczna i nie wybiera wygodnych danych.",
+  "zrodlo": "Zasady Etyki Zawodowej ZMiD"
+ },
+ {
+  "id": "f-etyka-i-aml-006",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "przod": "Gdzie makler powinien mieć własny **rachunek maklerski**?",
+  "tyl": "Co do zasady **jeden, u pracodawcy**.",
+  "zrodlo": "Zasady Etyki Zawodowej ZMiD"
+ },
+ {
+  "id": "f-etyka-i-aml-007",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "przod": "Kiedy makler może mieć rachunek **poza pracodawcą**?",
+  "tyl": "Gdy wynika to z prawa lub praktyki albo **pracodawca nie świadczy** danej usługi.",
+  "zrodlo": "Zasady Etyki Zawodowej ZMiD"
+ },
+ {
+  "id": "f-etyka-i-aml-008",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "przod": "Kto ma **pierwszeństwo** przed własnymi transakcjami maklera?",
+  "tyl": "**Klienci i pracodawca**.",
+  "zrodlo": "Zasady Etyki Zawodowej ZMiD"
+ },
+ {
+  "id": "f-etyka-i-aml-009",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "przod": "Makler zasiada w **organach emitenta**. Jakie usługi dotyczące jego papierów może świadczyć?",
+  "tyl": "Tylko związane z **ofertą publiczną** lub wnioskiem o **dopuszczenie do obrotu**.",
+  "zrodlo": "Zasady Etyki Zawodowej ZMiD"
+ },
+ {
+  "id": "f-etyka-i-aml-010",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "przod": "Czy makler może wypowiadać się w mediach **anonimowo**?",
+  "tyl": "**Nie**.",
+  "zrodlo": "Zasady Etyki Zawodowej ZMiD"
+ },
+ {
+  "id": "f-etyka-i-aml-011",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "przod": "Czy doradca ujawnia klientowi **ogólne metody** podejmowania decyzji?",
+  "tyl": "**Tak**.",
+  "zrodlo": "Zasady Etyki Zawodowej ZMiD"
+ },
+ {
+  "id": "f-etyka-i-aml-012",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "przod": "Jakie cudze dane wolno wykorzystać bez podania źródła?",
+  "tyl": "Publikowane przez **służby statystyczne**.",
+  "zrodlo": "Zasady Etyki Zawodowej ZMiD"
+ },
+ {
+  "id": "f-etyka-i-aml-013",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "przod": "Makler **współprowadzi notowania** instrumentu. Czy może otworzyć w nim pozycję?",
+  "tyl": "**Nie**.",
+  "zrodlo": "Zasady Etyki Zawodowej ZMiD"
+ },
+ {
+  "id": "f-etyka-i-aml-014",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Kodeks Dobrej Praktyki Domów Maklerskich",
+  "przod": "Kto wydał **Kodeks Dobrej Praktyki Domów Maklerskich**?",
+  "tyl": "**Izba Domów Maklerskich**. Wiąże jej członków i ich pracowników.",
+  "zrodlo": "Kodeks Dobrej Praktyki IDM"
+ },
+ {
+  "id": "f-etyka-i-aml-015",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Kodeks Dobrej Praktyki Domów Maklerskich",
+  "przod": "Kto **orzeka** o naruszeniu Kodeksu, a kto rozpatruje odwołanie?",
+  "tyl": "Orzeka **Komisja Etyki**, odwołanie rozpatruje **Sąd Izby**.",
+  "zrodlo": "Kodeks Dobrej Praktyki IDM"
+ },
+ {
+  "id": "f-etyka-i-aml-016",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Kodeks Dobrej Praktyki Domów Maklerskich",
+  "przod": "Konflikt interesów ujawnia się **po zawarciu umowy**. Co robi dom maklerski?",
+  "tyl": "Zawiadamia klienta, **wstrzymuje usługę** i czeka na **wyraźną zgodę**.",
+  "zrodlo": "Kodeks Dobrej Praktyki IDM"
+ },
+ {
+  "id": "f-etyka-i-aml-017",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Kodeks Dobrej Praktyki Domów Maklerskich",
+  "przod": "Na które **reklamacje** odpowiada dom maklerski?",
+  "tyl": "Na **każdą pisemną**, także bezzasadną.",
+  "zrodlo": "Kodeks Dobrej Praktyki IDM"
+ },
+ {
+  "id": "f-etyka-i-aml-018",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Kodeks Dobrej Praktyki Domów Maklerskich",
+  "przod": "Na jak długo najwyżej zawiesza się członkostwo w **Izbie Domów Maklerskich**?",
+  "tyl": "Na **6 miesięcy**.",
+  "zrodlo": "Kodeks Dobrej Praktyki IDM"
+ },
+ {
+  "id": "f-etyka-i-aml-019",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Kodeks Dobrej Praktyki Domów Maklerskich",
+  "przod": "Czy Komisja Etyki może **cofnąć zezwolenie** domowi maklerskiemu?",
+  "tyl": "**Nie**. To uprawnienie KNF.",
+  "zrodlo": "Kodeks Dobrej Praktyki IDM"
+ },
+ {
+  "id": "f-etyka-i-aml-020",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "Które organy są **organami informacji finansowej**?",
+  "tyl": "**Minister finansów** i **GIIF**. KNF nim nie jest.",
+  "zrodlo": "art. 10 ustawy AML"
+ },
+ {
+  "id": "f-etyka-i-aml-021",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "Kto powołuje **GIIF**?",
+  "tyl": "**Prezes Rady Ministrów** na wniosek ministra finansów.",
+  "zrodlo": "ustawa AML"
+ },
+ {
+  "id": "f-etyka-i-aml-022",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "Trzy etapy **prania pieniędzy**?",
+  "tyl": "**Lokowanie**, **maskowanie**, **integracja**.",
+  "zrodlo": "teoria"
+ },
+ {
+  "id": "f-etyka-i-aml-023",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "**Identyfikacja** a **weryfikacja** klienta?",
+  "tyl": "Identyfikacja **ustala** dane, weryfikacja **potwierdza** je wiarygodnym źródłem.",
+  "zrodlo": "ustawa AML"
+ },
+ {
+  "id": "f-etyka-i-aml-024",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "Od jakiej kwoty **transakcja okazjonalna** wymaga środków bezpieczeństwa?",
+  "tyl": "Od **15 000 euro**, także w powiązanych częściach.",
+  "zrodlo": "art. 35 ustawy AML"
+ },
+ {
+  "id": "f-etyka-i-aml-025",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "Od jakiej kwoty **okazjonalny transfer** pieniędzy wymaga środków bezpieczeństwa?",
+  "tyl": "**Ponad 1 000 euro**.",
+  "zrodlo": "art. 35 ustawy AML"
+ },
+ {
+  "id": "f-etyka-i-aml-026",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "Jaki próg kwotowy działa przy **otwarciu rachunku** lub **podejrzeniu** prania?",
+  "tyl": "**Żaden**. Środki bezpieczeństwa stosuje się zawsze.",
+  "zrodlo": "art. 35 ustawy AML"
+ },
+ {
+  "id": "f-etyka-i-aml-027",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "**Beneficjent rzeczywisty**: jaki udział i kto może nim być?",
+  "tyl": "**Osoba fizyczna** z **więcej niż 25%** udziałów, akcji lub głosów.",
+  "zrodlo": "ustawa AML"
+ },
+ {
+  "id": "f-etyka-i-aml-028",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "W ile dni spółka zgłasza dane do **CRBR**?",
+  "tyl": "W **14 dni** od wpisu do KRS lub od zmiany. Spółki publiczne są zwolnione.",
+  "zrodlo": "ustawa AML"
+ },
+ {
+  "id": "f-etyka-i-aml-029",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "Czyjej zgody wymaga relacja z osobą na stanowisku politycznym (**PEP**)?",
+  "tyl": "**Kadry kierowniczej wyższego szczebla**.",
+  "zrodlo": "ustawa AML"
+ },
+ {
+  "id": "f-etyka-i-aml-030",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "Jak długo po odejściu ze stanowiska **PEP** podlega podwyższonej ostrożności?",
+  "tyl": "Co najmniej **12 miesięcy**.",
+  "zrodlo": "ustawa AML"
+ },
+ {
+  "id": "f-etyka-i-aml-031",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "Kiedy raportuje się do GIIF **gotówkę ponad 15 000 euro**?",
+  "tyl": "W ciągu **7 dni**, nawet bez podejrzenia.",
+  "zrodlo": "art. 72 ustawy AML"
+ },
+ {
+  "id": "f-etyka-i-aml-032",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "W jakim terminie zgłasza się GIIF **okoliczności wskazujące na podejrzenie**?",
+  "tyl": "Niezwłocznie, najpóźniej **2 dni robocze** od potwierdzenia podejrzenia.",
+  "zrodlo": "art. 74 ustawy AML"
+ },
+ {
+  "id": "f-etyka-i-aml-033",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "Na ile godzin transakcja jest zamrożona **po potwierdzeniu** zawiadomienia przez GIIF?",
+  "tyl": "Do **24 godzin**.",
+  "zrodlo": "art. 86 ustawy AML"
+ },
+ {
+  "id": "f-etyka-i-aml-034",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "Na jak długo **GIIF** może zażądać blokady rachunku?",
+  "tyl": "Do **96 godzin**, licząc od potwierdzenia zawiadomienia.",
+  "zrodlo": "art. 86 ustawy AML"
+ },
+ {
+  "id": "f-etyka-i-aml-035",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "Na jak długo **prokurator** może przedłużyć blokadę?",
+  "tyl": "Do **6 miesięcy**, a potem o kolejne **6 miesięcy**.",
+  "zrodlo": "art. 86 ustawy AML"
+ },
+ {
+  "id": "f-etyka-i-aml-036",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "Czy wolno uprzedzić klienta o **zawiadomieniu GIIF**?",
+  "tyl": "**Nie**. Na wniosek klienta można podać tylko żądanie blokady z art. 86.",
+  "zrodlo": "art. 54 ustawy AML"
+ },
+ {
+  "id": "f-etyka-i-aml-037",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "Jak długo przechowuje się dokumenty **AML**?",
+  "tyl": "**5 lat** od końca relacji lub transakcji. GIIF może przedłużyć o najwyżej 5 lat.",
+  "zrodlo": "ustawa AML"
+ },
+ {
+  "id": "f-etyka-i-aml-038",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "Najwyższa kara administracyjna **AML** dla domu maklerskiego?",
+  "tyl": "**5 mln euro** albo **10% obrotu**.",
+  "zrodlo": "ustawa AML"
+ },
+ {
+  "id": "f-etyka-i-aml-039",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "przod": "Kara karna za **niezawiadomienie GIIF** o podejrzeniu?",
+  "tyl": "Więzienie od **3 miesięcy do 5 lat**.",
+  "zrodlo": "ustawa AML"
+ }
+]

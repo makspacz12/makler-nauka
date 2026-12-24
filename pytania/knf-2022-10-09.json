@@ -1,0 +1,2321 @@
+[
+ {
+  "id": "knf-2022-10-09-001",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "typ": "teoria",
+  "tresc": "Zgodnie z rozporządzeniem Ministra Finansów w sprawie trybu i warunków postępowania firm inwestycyjnych, banków, o których mowa w art. 70 ust. 2 ustawy o obrocie instrumentami finansowymi, oraz banków powierniczych, firma inwestycyjna pośrednicząca w oferowaniu instrumentów finansowych: I. jest obowiązana do przyjęcia zapisu na instrumenty finansowe zgodnie z warunkami oferty; II. przyjmuje wpłaty pieniężne z tytułu zapisów na instrumenty finansowe w wysokości i na warunkach określonych w ofercie; III. zawiera z emitentem instrumentów finansowych umowę określającą tryb, terminy i warunki przekazania emitentowi środków pieniężnych otrzymanych od klientów, którzy nabyli instrumenty finansowe w ofercie.",
+  "odpowiedzi": {
+   "A": "I, II, III",
+   "B": "I",
+   "C": "II",
+   "D": "żadne z powyższych"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Firma pośrednicząca w ofercie przyjmuje zapisy i wpłaty na warunkach oferty. Z emitentem umawia się, jak przekaże mu pieniądze.",
+  "podstawa": "Rozporządzenie MF w sprawie trybu i warunków postępowania firm inwestycyjnych",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 1",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2022-10-09-002",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "obliczenia",
+  "tresc": "Jaką kwotę powinien odkładać inwestor na koniec każdego kolejnego półrocza na swoje konto oszczędnościowe oprocentowane roczną stopą procentową równą 12% (odsetki kapitalizowane są półrocznie), żeby po 4 latach oszczędzania zgromadzić kwotę równą dokładnie 160.774,99 PLN?",
+  "odpowiedzi": {
+   "A": "16.244 PLN",
+   "B": "21.916 PLN",
+   "C": "33.640 PLN",
+   "D": "36.752 PLN"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Stopa za półrocze 6%, 8 wpłat. Wpłata = 160 774,99 / [(1,06^8 − 1) / 0,06] = 16 244,05 PLN.",
+  "podstawa": "Matematyka finansowa: wartość przyszła renty z dołu",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 2",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-003",
+  "dzial": "Matematyka finansowa",
+  "temat": "Kredyty",
+  "typ": "obliczenia",
+  "tresc": "Inwestor zaciągnął kredyt inwestycyjny na 7 lat spłacany w kwartalnych ratach metodą równych rat kapitałowo-odsetkowych. Jakiej wysokości kwartalną ratę kapitałowo-odsetkową płaci inwestor, jeżeli zaciągnął kredyt w kwocie 376.586,06 PLN, a roczna stopa procentowa kształtuje się na poziomie 16% (raty będą płacone z dołu)?",
+  "odpowiedzi": {
+   "A": "14.700 PLN",
+   "B": "22.600 PLN",
+   "C": "61.214 PLN",
+   "D": "93.247 PLN"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Stopa za kwartał 4%, 28 rat. Rata = 376 586,06 / [(1 − 1,04^−28) / 0,04] = 22 600,05 PLN.",
+  "podstawa": "Matematyka finansowa: kredyt w równych ratach",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 3",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-004",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą Kodeks spółek handlowych spółką osobową jest:",
+  "odpowiedzi": {
+   "A": "wyłącznie spółka jawna",
+   "B": "prosta spółka akcyjna, spółka komandytowa oraz spółka komandytowo-akcyjna",
+   "C": "spółka jawna, spółka partnerska, spółka komandytowa oraz spółka komandytowo-akcyjna",
+   "D": "spółka partnerska oraz jednoosobowa spółka z ograniczoną odpowiedzialnością"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Spółki osobowe to jawna, partnerska, komandytowa i komandytowo-akcyjna. Prosta spółka akcyjna i z o.o. są kapitałowe.",
+  "podstawa": "Kodeks spółek handlowych, art. 4 § 1 pkt 1",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 4",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-005",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, w zakresie określonym w ustawie, obowiązek ogłoszenia przez akcjonariusza wezwania do zapisywania się na sprzedaż akcji spółki publicznej powstaje w przypadku przekroczenia określonego progu w ogólnej liczbie głosów w spółce publicznej. Obecnie próg ten wynosi:",
+  "odpowiedzi": {
+   "A": "33%",
+   "B": "33% i 66%",
+   "C": "50%",
+   "D": "66%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Od 30 maja 2022 r. obowiązuje jeden próg wezwania: przekroczenie 50% głosów. Wcześniej progi wynosiły 33% i 66%.",
+  "podstawa": "Ustawa o ofercie publicznej, art. 73",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 5",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-006",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "teoria",
+  "tresc": "Zgodnie ze Szczegółowymi Zasadami Obrotu Giełdowego w systemie UTP i harmonogramem obowiązującym w systemie notowań ciągłych dla rynku akcji, faza dogrywki trwa:",
+  "odpowiedzi": {
+   "A": "od godz. 16:50 do godz. 17:00",
+   "B": "od godz. 17:00 do godz. 17:15",
+   "C": "od godz. 17:00 do godz. 17:10",
+   "D": "od godz. 17:00 do godz. 17:05"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Dla akcji dogrywka następuje po ustaleniu kursu zamknięcia i kończy się o 17:05.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), harmonogram sesji",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 6",
+  "trudnosc": 1,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-007",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "typ": "obliczenia",
+  "tresc": "Portfel F osiągnął w badanym okresie wartość miernika Jensen’a na poziomie 4,00%, przy przeciętnej wartości stopy zwrotu z tego portfela równej 12,40% oraz stopie wolnej od ryzyka równej 7,20%. Jaka jest wartość miernika Treynor’a dla portfela F w badanym okresie, jeżeli przeciętna wartość stopy zwrotu portfela rynkowego osiągnęła poziom 11,40%?",
+  "odpowiedzi": {
+   "A": "18,20%",
+   "B": "19,40%",
+   "C": "21,25%",
+   "D": "28,57%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Beta = (12,40 − 4,00 − 7,20) / (11,40 − 7,20) = 0,2857. Treynor = 5,20% / 0,2857 = 18,20%.",
+  "podstawa": "Mierniki Jensena i Treynora",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 7",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-008",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Regulaminem Giełdy Papierów Wartościowych w Warszawie SA, wprowadzenia instrumentów pochodnych do obrotu giełdowego dokonuje:",
+  "odpowiedzi": {
+   "A": "Zarząd Giełdy",
+   "B": "Rada Giełdy",
+   "C": "Przewodniczący Sesji",
+   "D": "emitent"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Instrumenty pochodne wprowadza do obrotu Zarząd Giełdy, bo nie mają zwykłego emitenta.",
+  "podstawa": "Regulamin Giełdy, instrumenty pochodne",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 8",
+  "trudnosc": 1,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-009",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości, wartościami niematerialnymi i prawnymi, z odrębnymi zastrzeżeniami określonymi wskazaną ustawą, są między innymi: I. autorskie prawa majątkowe, maszyny; II. autorskie prawa majątkowe, licencje, III. koncesje, inwentarz żywy; IV. licencje, prawa do wynalazków, prawa do patentów.",
+  "odpowiedzi": {
+   "A": "I, II",
+   "B": "II, IV",
+   "C": "I, III",
+   "D": "III, IV"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Wartości niematerialne to prawa: autorskie, licencje, koncesje, patenty. Maszyny i inwentarz żywy to środki trwałe.",
+  "podstawa": "Ustawa o rachunkowości, art. 3 ust. 1 pkt 14",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 9",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-010",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "typ": "teoria",
+  "tresc": "W spółce KKRA stwierdzono relatywnie niski poziom wskaźnika obrotu aktywami trwałymi netto na tle branży, w której ta Spółka działa. Sytuacja ta może wskazywać na:",
+  "odpowiedzi": {
+   "A": "zamrożenie kapitału",
+   "B": "wykorzystywanie wyposażenia, które zostało w pełni zamortyzowane",
+   "C": "niedoszacowanie wskaźników poziomu amortyzacji wyposażenia",
+   "D": "nieadekwatną kompensację ryzyka finansowego"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Niski obrót oznacza dużo majątku trwałego na złotówkę sprzedaży, czyli zamrożony kapitał. W pełni zamortyzowany majątek podnosiłby wskaźnik.",
+  "podstawa": "Wskaźniki aktywności: obrót aktywami trwałymi",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 10",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-011",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Dźwignie i struktura kapitału",
+  "typ": "teoria",
+  "tresc": "W spółce D-FIN stopień dźwigni finansowej (degree of financial leverage) wyniósł 1,28. Oznacza to, że w przypadku gdy:",
+  "odpowiedzi": {
+   "A": "zysk operacyjny wzrośnie o 10%, to zysk netto wzrośnie o 12,8%",
+   "B": "zysk operacyjny spadnie o 10%, to zysk netto wzrośnie o 12,8%",
+   "C": "zysk operacyjny wzrośnie o 12,8%, to zysk netto wzrośnie również o 12,8%",
+   "D": "zysk operacyjny wzrośnie o 21%, to zysk netto wzrośnie zawsze o 12,8%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "DFL 1,28: wzrost zysku operacyjnego o 10% daje wzrost zysku netto o 12,8%.",
+  "podstawa": "Stopień dźwigni finansowej",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 11",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-012",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena DCF i koszt kapitału",
+  "typ": "obliczenia",
+  "tresc": "Ile wynosi współczynnik Beta spółki RDR, jeżeli rynkowa wartość długu to 486 PLN, rynkowa wartość kapitału własnego to 864 PLN, koszt długu kształtuje się na poziomie 12,50%, stopa wolna od ryzyka równa jest 5,25%, zwrot z portfela rynkowego to 10,25%, średni ważony koszt kapitału tej spółki równy jest 12,24%, a stawka podatku dochodowego od zysków spółek równa jest 20%?",
+  "odpowiedzi": {
+   "A": "0,61",
+   "B": "0,65",
+   "C": "1,35",
+   "D": "1,65"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Udział długu 486 / 1 350 = 36%. kE = (12,24 − 0,36 × 12,5 × 0,8) / 0,64 = 13,5%. Beta = (13,5 − 5,25) / 5,00 = 1,65.",
+  "podstawa": "WACC i CAPM",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 12",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-013",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących pełnomocnictwa nie jest zgodne z ustawą Kodeks cywilny:",
+  "odpowiedzi": {
+   "A": "pełnomocnik może ustanowić dla mocodawcy innych pełnomocników tylko wtedy, gdy umocowanie takie wynika z treści pełnomocnictwa, z ustawy lub ze stosunku prawnego będącego podstawą pełnomocnictwa",
+   "B": "jeżeli pełnomocnik po wygaśnięciu umocowania dokona w imieniu mocodawcy czynności prawnej w granicach pierwotnego umocowania, czynność prawna jest ważna, chyba że druga strona o wygaśnięciu umocowania wiedziała lub z łatwością mogła się dowiedzieć",
+   "C": "jeżeli mocodawca ustanowił kilku pełnomocników z takim samym zakresem umocowania, każdy z nich może działać samodzielnie, chyba że co innego wynika z treści pełnomocnictwa",
+   "D": "pełnomocnictwo ogólne obejmuje umocowanie do czynności zwykłego zarządu oraz do czynności przekraczających zakres zwykłego zarządu"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Pełnomocnictwo ogólne obejmuje tylko zwykły zarząd. Czynności ponad ten zakres wymagają innego pełnomocnictwa.",
+  "podstawa": "Kodeks cywilny, art. 98",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 13",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-014",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Zasadami Etyki Zawodowej Maklerów i Doradców, makler może używać tytułu zawodowego:",
+  "odpowiedzi": {
+   "A": "makler papierów wartościowych",
+   "B": "makler inwestycyjny",
+   "C": "makler obrotu finansowego",
+   "D": "makler finansowy"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Chroniony tytuł to „makler papierów wartościowych\". Pozostałe nazwy nie są tytułami zawodowymi.",
+  "podstawa": "Zasady Etyki Zawodowej Maklerów i Doradców",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 14",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-015",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "obliczenia",
+  "tresc": "Akcje spółki EEE notowane są na Giełdzie Papierów Wartościowych w Warszawie S.A. w systemie notowań ciągłych. Kurs otwarcia został ustalony na poziomie 24,2250. Kurs ostatniej transakcji wynosi 24,2400. Minimalna wielkość zmiany ceny wynosi 0,005. Arkusz zleceń w fazie notowań ciągłych przedstawiał się następująco: KUPNO LIMIT SPRZEDAZ --- 24,2250 100 --- 24,2200 70 50 24,2150 40 24,2000 Wskaż, które z poniższych zleceń może zostać wprowadzone do arkusza zleceń zgodnie z zasadami obowiązującymi na Giełdzie:",
+  "odpowiedzi": {
+   "A": "kupno 25 sztuk z limitem realizacji 24,2750 i limitem aktywacji 24,2400",
+   "B": "kupno 25 sztuk z limitem realizacji 24,2450 i limitem aktywacji 24,2500",
+   "C": "kupno 25 sztuk z limitem realizacji 24,2500 i limitem aktywacji 24,2500",
+   "D": "kupno 25 sztuk z limitem realizacji 23,0050 i limitem aktywacji 24,2500"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Stop kupna: aktywacja powyżej kursu 24,2400 i limit nie niższy od aktywacji. Spełnia to tylko C. W A aktywacja równa się kursowi, a w B i D limit jest niższy od aktywacji.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), zlecenia STOP",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 15",
+  "trudnosc": 3,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-016",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "typ": "teoria",
+  "tresc": "Zgodnie z rozporządzeniem Ministra Finansów w sprawie szczegółowych warunków technicznych i organizacyjnych dla firm inwestycyjnych, banków, o których mowa w art. 70 ust. 2 ustawy o obrocie instrumentami finansowymi, i banków powierniczych, zasady organizacji i funkcjonowania audytu wewnętrznego określa:",
+  "odpowiedzi": {
+   "A": "polityka audytu wewnętrznego",
+   "B": "regulamin organizacyjny",
+   "C": "regulamin audytu wewnętrznego",
+   "D": "żadne z powyższych"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Zasady audytu wewnętrznego zapisuje się w osobnym regulaminie audytu wewnętrznego.",
+  "podstawa": "Rozporządzenie MF o warunkach technicznych i organizacyjnych firm inwestycyjnych",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 16",
+  "trudnosc": 1,
+  "nieaktualne": false,
+  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2022-10-09-017",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości, dla zapewnienia współmierności przychodów i związanych z nimi kosztów, do aktywów lub pasywów danego okresu sprawozdawczego zaliczane są:",
+  "odpowiedzi": {
+   "A": "rezerwy terminowe na zobowiązania ujęte pozabilansowo",
+   "B": "koszty lub przychody dotyczące przyszłych okresów oraz przypadające na ten okres sprawozdawczy koszty, które jeszcze nie zostały poniesione",
+   "C": "koszty dotyczące przeszłych okresów oraz przeszłe koszty, które jeszcze nie zostały poniesione",
+   "D": "zobowiązania długo- i krótkoterminowe"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Współmierność: koszty przyszłych okresów rozlicza się w czasie, a nieponiesione jeszcze koszty tego okresu dolicza się do niego.",
+  "podstawa": "Ustawa o rachunkowości, art. 6 ust. 2",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 17",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-018",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości, odpisy aktualizujące wartość należności zalicza się do:",
+  "odpowiedzi": {
+   "A": "wyłącznie przychodów finansowych",
+   "B": "pozostałych kosztów operacyjnych lub do kosztów finansowych",
+   "C": "wyłącznie pozostałych przychodów operacyjnych",
+   "D": "zysków nadzwyczajnych"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Odpis należności to koszt. Rodzaj zależy od należności: handlowe do pozostałych kosztów operacyjnych, finansowe do kosztów finansowych.",
+  "podstawa": "Ustawa o rachunkowości, art. 35b ust. 2",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 18",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-019",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami finansowymi rachunki papierów wartościowych mogą być prowadzone przez: I. firmy inwestycyjne; II. Narodowy Bank Polski; III. Krajowy Depozyt Papierów Wartościowych S.A.; IV. zagraniczne osoby prawne prowadzące działalność maklerską na terytorium Rzeczypospolitej Polskiej w formie oddziału.",
+  "odpowiedzi": {
+   "A": "III",
+   "B": "I, II, III, IV",
+   "C": "I",
+   "D": "I, II, III"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Ustawa dopuszcza firmy inwestycyjne, NBP, KDPW i zagraniczne podmioty działające przez oddział. Wszystkie punkty są prawdziwe.",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 4",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 19",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-020",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Obrót instrumentami pochodnymi na GPW",
+  "typ": "teoria",
+  "tresc": "Zgodnie ze Szczegółowymi Zasadami Obrotu Giełdowego w systemie UTP, literą „U” oznaczamy następujący miesiąc wykonania kontraktów terminowych:",
+  "odpowiedzi": {
+   "A": "sierpień",
+   "B": "wrzesień",
+   "C": "październik",
+   "D": "listopad"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Kontrakty kwartalne: H marzec, M czerwiec, U wrzesień, Z grudzień.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), oznaczenia kontraktów",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 20",
+  "trudnosc": 1,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-021",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Dźwignie i struktura kapitału",
+  "typ": "obliczenia",
+  "tresc": "W Spółce MROW w 2021 r., w wyniku spadku popytu, sprzedaż produktu spadła do poziomu 125.000 szt., przy cenie jednostkowej 60 PLN, jednostkowym koszcie zmiennym 40 PLN oraz całkowitych kosztach stałych 220.000 PLN. Przy powyższych danych wskaźnik dźwigni operacyjnej wyniósł:",
+  "odpowiedzi": {
+   "A": "1,096",
+   "B": "1,254",
+   "C": "2,311",
+   "D": "1,422"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Marża pokrycia = 125 000 × 20 = 2 500 000. Zysk operacyjny = 2 280 000. DOL = 1,10.",
+  "podstawa": "Stopień dźwigni operacyjnej",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 21",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-022",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości, wartość należności od dłużników w przypadku oddalenia wniosku o ogłoszenie upadłości, jeżeli majątek dłużnika nie wystarcza lub jedynie wystarcza na zaspokojenie kosztów postępowania upadłościowego aktualizuje się uwzględniając stopień prawdopodobieństwa ich zapłaty poprzez dokonanie odpisu aktualizującego:",
+  "odpowiedzi": {
+   "A": "do wysokości niepokrytej gwarancją",
+   "B": "w pełnej wysokości należności",
+   "C": "do wysokości niepokrytej zabezpieczeniem należności",
+   "D": "zawsze do wysokości 5% należności"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Oddalenie wniosku z braku majątku oznacza znikomą szansę zapłaty. Odpis obejmuje więc całą należność.",
+  "podstawa": "Ustawa o rachunkowości, art. 35b ust. 1 pkt 2",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 22",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-023",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "obliczenia",
+  "tresc": "Jeżeli suma wartości bieżących wszystkich ujemnych przepływów występujących w danym projekcie równa jest 52.950 PLN, przy jego indeksie zyskowności (ang. Profitability Index) na poziomie 1,56, to ile wynosi NPV tego projektu?",
+  "odpowiedzi": {
+   "A": "29.652 PLN",
+   "B": "37.487 PLN",
+   "C": "58.942 PLN",
+   "D": "82.602 PLN"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "NPV = 52 950 × (1,56 − 1) = 29 652,00 PLN.",
+  "podstawa": "Indeks zyskowności",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 23",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-024",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Metody wyceny przedsiębiorstw",
+  "typ": "teoria",
+  "tresc": "Model wyceny metodą zdyskontowanych dywidend (model Gordona) można zaliczyć do grona:",
+  "odpowiedzi": {
+   "A": "metod dochodowych",
+   "B": "metod mieszanych",
+   "C": "metod majątkowych",
+   "D": "metod bazujących na wycenie wartości goodwill"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Model Gordona dyskontuje przyszłe dywidendy, więc jest metodą dochodową.",
+  "podstawa": "Metody wyceny przedsiębiorstw",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 24",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-025",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "obliczenia",
+  "tresc": "Akcje spółki RRR notowane są na Giełdzie Papierów Wartościowych w Warszawie S.A. w systemie notowań ciągłych. Na podstawie poniższych zleceń złożonych w fazie przed zamknięciem proszę wskazać kurs zamknięcia. Nie obowiązują ograniczenia wahań kursów. Kurs odniesienia: 40,00 Minimalna wielkość zmiany ceny: 0,05 KUPNO LIMIT SPRZEDAŻ 500 40,55 1.000 500 40,20 1.000 1.000 40,00 500 1.000 39,90 500",
+  "odpowiedzi": {
+   "A": "40,00",
+   "B": "40,01",
+   "C": "40,05",
+   "D": "40,20"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Obrót 1 000 dają kursy od 40,00 do 40,20. Dla 40,05-40,15 kupno i sprzedaż wynoszą po 1 000, więc nierównowagi nie ma. Najbliżej odniesienia 40,00 jest 40,05.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), wyznaczanie kursu",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 25",
+  "trudnosc": 3,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-026",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Regulaminem Giełdy Papierów Wartościowych w Warszawie S.A., emitent instrumentów finansowych dopuszczonych do obrotu giełdowego obowiązany jest posiadać identyfikujący go kod:",
+  "odpowiedzi": {
+   "A": "DLI",
+   "B": "LEI",
+   "C": "ISN",
+   "D": "EIL"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "LEI to Legal Entity Identifier, międzynarodowy kod podmiotu. Pozostałe skróty są zmyślone.",
+  "podstawa": "Regulamin Giełdy, obowiązki emitenta",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 26",
+  "trudnosc": 1,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-027",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Transakcje pakietowe i szczególne",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Regulaminem Giełdy Papierów Wartościowych w Warszawie S.A., transakcja pakietowa zawierana w trakcie trwania sesji giełdowej, której przedmiotem są akcje notowane na giełdzie, może być zawarta jeżeli maksymalna różnica pomiędzy ceną danych akcji określoną w zleceniu a ostatnim kursem tych akcji z sesji giełdowej nie jest wyższa niż:",
+  "odpowiedzi": {
+   "A": "10%",
+   "B": "15%",
+   "C": "20%",
+   "D": "30%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "W trakcie sesji cena pakietu akcji może odbiegać od ostatniego kursu najwyżej o 10%. Poza sesją przedział jest szerszy.",
+  "podstawa": "Regulamin Giełdy, transakcje pakietowe",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 27",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-028",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "obliczenia",
+  "tresc": "Akcje spółki OOO notowane są na Giełdzie Papierów Wartościowych w Warszawie S.A. w systemie notowań ciągłych. Na podstawie poniższych zleceń złożonych w fazie przed otwarciem proszę wskazać kurs otwarcia. Nie obowiązują ograniczenia wahań kursów. Kurs odniesienia: 22,11 Minimalna wielkość zmiany ceny: 0,01 KUPNO LIMIT SPRZEDAŻ 30 22,20 35 450 22,12 15 35 22,10 180 20 22,08 120 10 22,06 150",
+  "odpowiedzi": {
+   "A": "22,11",
+   "B": "22,12",
+   "C": "22,10",
+   "D": "22,09"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Przy 22,12 kupno wynosi 480, a sprzedaż 465, więc obrót to 465. Przy 22,11 i 22,10 sprzedaż spada do 450. Największy obrót wygrywa.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), wyznaczanie kursu",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 28",
+  "trudnosc": 3,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-029",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Obrót instrumentami pochodnymi na GPW",
+  "typ": "teoria",
+  "tresc": "Zgodnie ze Szczegółowymi Zasadami Obrotu Giełdowego w systemie UTP, emitent dłużnych instrumentów finansowych lub podmiot przez niego wskazany zobowiązany jest do przekazania Giełdzie Papierów Wartościowych w Warszawie S.A. tabel odsetkowych dotyczących kolejnych okresów odsetkowych (z wyłączeniem pierwszego okresu odsetkowego) najpóźniej do godz. 16:30:",
+  "odpowiedzi": {
+   "A": "pierwszego dnia sesyjnego przed rozpoczęciem kolejnego okresu odsetkowego",
+   "B": "drugiego dnia sesyjnego przed rozpoczęciem kolejnego okresu odsetkowego",
+   "C": "trzeciego dnia sesyjnego przed rozpoczęciem kolejnego okresu odsetkowego",
+   "D": "w dniu rozpoczęcia kolejnego okresu odsetkowego"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Tabele odsetkowe na kolejne okresy trafiają na giełdę najpóźniej trzeciego dnia sesyjnego przed początkiem okresu.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), instrumenty dłużne",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 29",
+  "trudnosc": 3,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego. Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2022-10-09-030",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o nadzorze nad rynkiem finansowym organami Urzędu Komisji Nadzoru Finansowego są:",
+  "odpowiedzi": {
+   "A": "Komisja Nadzoru Finansowego oraz Prezes Rady Ministrów",
+   "B": "Przewodniczący Komisji Nadzoru Finansowego oraz Minister Finansów",
+   "C": "Komisja Nadzoru Finansowego oraz Przewodniczący Komisji Nadzoru Finansowego",
+   "D": "Urząd Komisji nie posiada organów"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Organami Urzędu są Komisja i jej Przewodniczący. Prezes Rady Ministrów sprawuje nadzór, ale organem nie jest.",
+  "podstawa": "Ustawa o nadzorze nad rynkiem finansowym",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 30",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-031",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości, jednostki sporządzające sprawozdania finansowe zgodnie z Międzynarodowymi Standardami Rachunkowości, Międzynarodowymi Standardami Sprawozdawczości Finansowej oraz związanymi z nimi interpretacjami ogłoszonymi w formie rozporządzeń Komisji Europejskiej (dalej: MSR):",
+  "odpowiedzi": {
+   "A": "stosują dodatkowo przepisy wyłącznie ustawy o rachunkowości, bez uwzględniania przepisów wykonawczych wydanych na jej podstawie",
+   "B": "stosują wyłącznie przepisy ustawy o rachunkowości, jedynie w zakresie nieuregulowanym przez MSR",
+   "C": "stosują wyłącznie przepisy wykonawcze wydane na podstawie ustawy o rachunkowości, w zakresie nieuregulowanym przez MSR",
+   "D": "stosują przepisy ustawy o rachunkowości oraz przepisy wykonawcze wydane na jej podstawie, w zakresie nieuregulowanym przez MSR"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Najpierw stosuje się MSR. Tam, gdzie czegoś nie regulują, działa ustawa razem z przepisami wykonawczymi.",
+  "podstawa": "Ustawa o rachunkowości, art. 2 ust. 3",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 31",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-032",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi fundusz inwestycyjny otwarty prowadzi:",
+  "odpowiedzi": {
+   "A": "rejestr uczestników funduszu",
+   "B": "ewidencję uczestników funduszu",
+   "C": "rachunki jednostek uczestnictwa",
+   "D": "żadne z powyższych"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "FIO prowadzi rejestr uczestników. Ewidencja uczestników dotyczy funduszu zamkniętego.",
+  "podstawa": "Ustawa o funduszach inwestycyjnych, rejestr uczestników",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 32",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-033",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "typ": "teoria",
+  "tresc": "Zasady Etyki Zawodowej Maklerów i Doradców nie mają zastosowania do zawodu:",
+  "odpowiedzi": {
+   "A": "maklera papierów wartościowych",
+   "B": "maklera giełd towarowych",
+   "C": "maklera obrotu finansowego",
+   "D": "doradcy inwestycyjnego"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Zawód „makler obrotu finansowego\" nie istnieje. Zasady obejmują maklerów papierów wartościowych, giełd towarowych i doradców.",
+  "podstawa": "Zasady Etyki Zawodowej Maklerów i Doradców",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 33",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-034",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "teoria",
+  "tresc": "Zgodnie ze Szczegółowymi Zasadami Obrotu Giełdowego w systemie UTP, zlecenia maklerskie na akcje \"z prawem do dywidendy\", przekazane na giełdę, a niezrealizowane do końca sesji w dniu D (ostatni dzień uprawniający do nabycia akcji z prawem do dywidendy):",
+  "odpowiedzi": {
+   "A": "tracą ważność po zakończeniu sesji w dniu D",
+   "B": "tracą ważność po zakończeniu następnej sesji przypadającej po dniu D",
+   "C": "nie tracą ważności po dniu D do momentu ich anulacji przez wystawiającego zlecenie",
+   "D": "tracą ważność w jakimkolwiek dniu oznaczonym przez wystawiającego zlecenie"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Po dniu D akcje notuje się bez prawa do dywidendy, więc ich wartość się zmienia. Dlatego stare zlecenia tracą ważność.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), dzień dywidendy",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 34",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-035",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi umowę o wykonywanie funkcji depozytariusza funduszu inwestycyjnego otwartego można zawrzeć z:",
+  "odpowiedzi": {
+   "A": "bankiem krajowym, którego fundusze własne wynoszą co najmniej 100.000.000 PLN",
+   "B": "Narodowym Bankiem Polskim",
+   "C": "oddziałem instytucji kredytowej z siedzibą na terytorium Rzeczypospolitej Polskiej, jeżeli fundusze przydzielone do dyspozycji tego oddziału wynoszą co najmniej 50.000.000 PLN",
+   "D": "żadne z powyższych"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Depozytariuszem może być bank krajowy z funduszami własnymi co najmniej 100 mln zł. Taka sama kwota dotyczy oddziału instytucji kredytowej, więc C jest błędne.",
+  "podstawa": "Ustawa o funduszach inwestycyjnych, depozytariusz",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 35",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-036",
+  "dzial": "Matematyka finansowa",
+  "temat": "Stopy zwrotu i dyskonto",
+  "typ": "obliczenia",
+  "tresc": "Inwestor dysponował na początku okresu inwestycyjnego środkami równymi 6.000 PLN, które postanowił ulokować na 2 lata w dwóch inwestycjach. Na inwestycję A przeznaczył 2.330 PLN, natomiast na inwestycję B pozostałe 3.670 PLN. Jakimi środkami dysponował inwestor po zakończeniu inwestycji A i B oraz jaki średnioroczny zwrot z zainwestowanych 6.000 PLN uzyskał, jeżeli inwestycja A przyniosła 5% zwrotu w pierwszym roku inwestycji oraz -2% zwrotu w drugim roku inwestycji, natomiast inwestycja B przyniosła -4% zwrotu w pierwszym roku inwestycji oraz 15% zwrotu w drugim roku?",
+  "odpowiedzi": {
+   "A": "środki w wysokości 5.588,61 PLN, a średnioroczna stopa zwrotu równa -3,49%",
+   "B": "środki w wysokości 6.449,25 PLN, a średnioroczna stopa zwrotu równa 3,68%",
+   "C": "środki w wysokości 5.588,61 PLN, a średnioroczna stopa zwrotu równa 3,68%",
+   "D": "środki w wysokości 6.449,25 PLN, a średnioroczna stopa zwrotu równa -3,49%"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "A: 2 330 × 1,05 × 0,98 = 2 397,57. B: 3 670 × 0,96 × 1,15 = 4 051,68. Razem 6 449,25 PLN. Średniorocznie: (6 449,25 / 6 000)^(1/2) − 1 = 3,68%.",
+  "podstawa": "Średnia geometryczna stopa zwrotu",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 36",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-037",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "typ": "teoria",
+  "tresc": "Wskaż, która z poniższych grup strategii inwestowania w obligacje należy do grup strategii aktywnych:",
+  "odpowiedzi": {
+   "A": "strategie immunizacji",
+   "B": "strategie dopasowania",
+   "C": "strategie wynikające z oczekiwań braku zmian stóp procentowych",
+   "D": "strategie indeksowania (ang. indexing)"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Oczekiwanie braku zmian stóp to prognoza, więc strategia jest aktywna. Immunizacja, dopasowanie i indeksowanie prognozy nie wymagają.",
+  "podstawa": "Strategie inwestowania w obligacje",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 37",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-038",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "typ": "teoria",
+  "tresc": "Zgodnie ze Szczegółowymi Zasadami Obrotu Giełdowego w systemie UTP, w systemie animatora rynku, zadania animatora rynku w stosunku do danych instrumentów strukturyzowanych (oznaczonych tym samym ISIN) może pełnić:",
+  "odpowiedzi": {
+   "A": "jeden podmiot wskazany przez emitenta instrumentów",
+   "B": "dwa podmioty wskazane przez emitenta instrumentów",
+   "C": "trzy podmioty wskazane przez emitenta instrumentów",
+   "D": "dowolna liczba podmiotów wskazanych przez emitenta (nie ma ograniczeń w tym zakresie)"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Dla jednego instrumentu strukturyzowanego działa jeden animator, którego wskazuje emitent.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), system animatora rynku",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 38",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego. Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2022-10-09-039",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "typ": "obliczenia",
+  "tresc": "W Spółce OSTA roczna sprzedaż netto za 2020 r. wyniosła 230.000 PLN, zaś średni stan należności za ten sam rok wyniósł 40.000 PLN. Bazując na powyższych danych, obrót należnościami (receivables turnover) oraz średni okres inkasa (average collection period), przy założeniu liczby dni w roku równej 365, wyniosły odpowiednio:",
+  "odpowiedzi": {
+   "A": "obrót należnościami 5,72 a średni okres inkasa 63,2 dni",
+   "B": "obrót należnościami 5,73 a średni okres inkasa 63,3 dni",
+   "C": "obrót należnościami 5,74 a średni okres inkasa 63,4 dnia",
+   "D": "obrót należnościami 5,75 a średni okres inkasa 63,5 dnia"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Obrót = 230 000 / 40 000 = 5,75. Okres inkasa = 365 / 5,75 = 63,5 dnia.",
+  "podstawa": "Wskaźniki obrotu należnościami",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 39",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-040",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "obliczenia",
+  "tresc": "Jaką kwotę powinien odkładać inwestor na koniec każdego następnego kwartału na swoje konto oszczędnościowe oprocentowane 12% w skali roku, z kwartalną kapitalizacją odsetek, żeby po 3 latach zgromadzić kwotę równą 176.335,60 PLN?",
+  "odpowiedzi": {
+   "A": "12.425 PLN",
+   "B": "16.350 PLN",
+   "C": "52.257 PLN",
+   "D": "57.050 PLN"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Stopa za kwartał 3%, 12 wpłat. Wpłata = 176 335,60 / [(1,03^12 − 1) / 0,03] = 12 424,97 PLN.",
+  "podstawa": "Matematyka finansowa: wartość przyszła renty z dołu",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 40",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-041",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących NPV jest nieprawdziwe:",
+  "odpowiedzi": {
+   "A": "wraz ze wzrostem stopy dyskontowej (kosztu kapitału) spada NPV projektu, a zatem efektywność projektu rośnie",
+   "B": "kryterium NPV, w którym obliczamy różnicę między zdyskontowanymi efektami a zdyskontowanymi nakładami, nazywane jest często kryterium różnicowym, informuje bowiem o tym, o ile (w jednostkach bezwzględnych, pieniężnych) zmieni się wartość przedsiębiorstwa po przyjęciu danego projektu",
+   "C": "profil NPV to narzędzie szczególnie przydatne przy analizie projektów o niekonwencjonalnych przepływach pieniężnych",
+   "D": "dodatnia wartość NPV oznacza, że zrealizowana stopa zwrotu z projektu jest wyższa niż koszt kapitału"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Gdy NPV spada, efektywność projektu maleje. Zdanie A mówi, że rośnie.",
+  "podstawa": "Wartość bieżąca netto",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 41",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-042",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadużycia na rynku (MAR)",
+  "typ": "teoria",
+  "tresc": "Członek Rady Nadzorczej spółki publicznej X (emitenta) notowanej na rynku regulowanym prowadzonym przez Giełdę Papierów Wartościowych w Warszawie S.A. sprzedał w dniu 26 sierpnia 2022 r. ze swojego rachunku akcje spółki publicznej X za kwotę o równowartości 4.900 EUR. Zgodnie z harmonogramem przekazanym do publicznej wiadomości emitent miał opublikować raport półroczny za 2022 r. w dniu 30 września 2022 r. Zgodnie z rozporządzeniem Parlamentu Europejskiego i Rady (UE) nr 596/2014 z dnia 16 kwietnia 2014 r. w sprawie nadużyć na rynku (rozporządzenie w sprawie nadużyć na rynku) oraz uchylającym dyrektywę 2003/6/WE Parlamentu Europejskiego i Rady i dyrektywy Komisji 2003/124/WE, 2003/125/WE i 2004/72/WE, wskaż, które z poniższych stwierdzeń jest prawdziwe w odniesieniu do transakcji członka Rady Nadzorczej?:",
+  "odpowiedzi": {
+   "A": "członek Rady Nadzorczej mógł dokonać tej transakcji, ponieważ była ona dokonana poza okresem zamkniętym",
+   "B": "członek Rady Nadzorczej mógł dokonać tej transakcji, ponieważ nie przekraczała ona kwoty o równowartości 5.000 EUR",
+   "C": "członek Rady Nadzorczej nie mógł dokonać tej transakcji, ponieważ nie miał zgody emitenta",
+   "D": "członek Rady Nadzorczej nie mógł dokonać tej transakcji, ponieważ była ona dokonana w okresie zamkniętym"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Okres zamknięty to 30 dni przed raportem. Od 26 sierpnia do 30 września mija 35 dni, więc sprzedaż była dozwolona. Kwota nie ma znaczenia, dlatego uzasadnienie B jest błędne.",
+  "podstawa": "MAR, art. 19 ust. 11",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 42",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-043",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą Kodeks cywilny, nie mają zdolności do czynności prawnych osoby:",
+  "odpowiedzi": {
+   "A": "które nie ukończyły lat trzynastu oraz osoby ubezwłasnowolnione całkowicie",
+   "B": "ubezwłasnowolnione częściowo",
+   "C": "które nie ukończyły lat siedemnastu oraz osoby ubezwłasnowolnione częściowo lub całkowicie",
+   "D": "żadna z powyższych"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Zdolności nie mają osoby poniżej 13 lat i ubezwłasnowolnione całkowicie. Ubezwłasnowolnieni częściowo mają zdolność ograniczoną.",
+  "podstawa": "Kodeks cywilny, art. 12",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 43",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-044",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Modele dywidendowe",
+  "typ": "obliczenia",
+  "tresc": "Akcje spółki GG wyceniane są zgodnie z modelem Gordona na 550 PLN, przy wymaganej stopie zwrotu dla akcji tej spółki równej 16,64% oraz stopie zwrotu z kapitału własnego (ROE) równej 19,20%. Ile wynosi stopa zysków zatrzymanych (ang. retention rate), jeżeli prognozowana na koniec roku dywidenda osiąga wartość 34,76 PLN?",
+  "odpowiedzi": {
+   "A": "22,60%",
+   "B": "46,25%",
+   "C": "53,75%",
+   "D": "77,40%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "g = 16,64% − 34,76 / 550 = 10,32%. Zatrzymanie = 10,32 / 19,20 = 53,75%. Odpowiedź B to stopa wypłaty.",
+  "podstawa": "Model Gordona i zrównoważona stopa wzrostu",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 44",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-045",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "teoria",
+  "tresc": "Strategia long condor polega na:",
+  "odpowiedzi": {
+   "A": "wystawieniu opcji kupna (call) z niską ceną wykonania, zakupie opcji kupna (call) z nieco wyższą ceną wykonania, zakupie opcji kupna (call) z jeszcze wyższą ceną wykonania i wystawieniu opcji kupna (call) z najwyższą ceną wykonania",
+   "B": "zakupie opcji kupna (call) z niską ceną wykonania, wystawieniu opcji kupna (call) z nieco wyższą ceną wykonania, wystawieniu opcji kupna (call) z jeszcze wyższą ceną wykonania i zakupie opcji kupna (call) z najwyższą ceną wykonania",
+   "C": "zakupie opcji kupna (call) i sprzedaży (put) z różnymi cenami wykonania",
+   "D": "zakupie opcji sprzedaży (put) z niższą ceną wykonania i wystawieniu opcji kupna (call) z wyższą ceną wykonania"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Long condor: kupujesz skrajne ceny wykonania, wystawiasz dwie środkowe. Odpowiedź A to short condor.",
+  "podstawa": "Strategie opcyjne: long condor",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 45",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-046",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "obliczenia",
+  "tresc": "Jeżeli inwestor odkłada po 4.850 PLN na koniec każdego kwartału na swoje konto oszczędnościowe z kwartalną kapitalizacją odsetek, to jakie powinno być oprocentowanie tego konta w skali roku, aby po 10 latach oszczędzania suma jego oszczędności na tym koncie była równa 292.949,70 PLN?",
+  "odpowiedzi": {
+   "A": "1%",
+   "B": "2%",
+   "C": "4%",
+   "D": "8%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "292 949,70 / 4 850 = 60,402. To współczynnik dla 40 kwartałów przy 2%. Rocznie 4 × 2% = 8%. Odpowiedź B to stopa kwartalna.",
+  "podstawa": "Matematyka finansowa: stopa renty",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 46",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-047",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "obliczenia",
+  "tresc": "Akcje spółki PPP notowane są na Giełdzie Papierów Wartościowych w Warszawie S.A. w systemie notowań ciągłych. Na podstawie poniższych zleceń złożonych w fazie przed otwarciem proszę wskazać kurs otwarcia. Nie obowiązują ograniczenia wahań kursów. Kurs odniesienia: 52,94 Minimalna wielkość zmiany ceny: 0,01 KUPNO LIMIT SPRZEDAŻ 50 53,00 5.000 70 52,98 10.000 11 52,90 300 1.300 52,75 40 2.000 52,60 10",
+  "odpowiedzi": {
+   "A": "52,90",
+   "B": "52,91",
+   "C": "52,94",
+   "D": "52,98"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Przy 52,90 kupno to 131 sztuk, a sprzedaż 350, więc obrót 131. Przy 52,98 obrót to 120, a przy 52,75 tylko 50.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), wyznaczanie kursu",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 47",
+  "trudnosc": 3,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-048",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Opcje",
+  "typ": "teoria",
+  "tresc": "Współczynnik grecki określający wrażliwość wartości opcji na zmiany zmienności instrumentu bazowego nosi nazwę:",
+  "odpowiedzi": {
+   "A": "Lambda",
+   "B": "Gamma",
+   "C": "Rho",
+   "D": "Vega"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Zmienność to vega. Rho dotyczy stopy procentowej, a gamma zmiany delty.",
+  "podstawa": "Współczynniki greckie",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 48",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-049",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o nadzorze nad rynkiem finansowym wpływy z tytułu kar pieniężnych nakładanych przez Komisję w zakresie określonym w ustawie stanowią środki:",
+  "odpowiedzi": {
+   "A": "Funduszu Edukacji Finansowej, o którym mowa w ustawie",
+   "B": "Urzędu Komisji Nadzoru Finansowego",
+   "C": "Funduszu Rozwoju Rynku Finansowego",
+   "D": "Komisji Nadzoru Finansowego"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Kary zasilają Fundusz Edukacji Finansowej, a nie budżet samego Urzędu.",
+  "podstawa": "Ustawa o nadzorze nad rynkiem finansowym",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 49",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-050",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Modele wyceny opcji",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących modelu Cox’a-Ross’a-Rubinstein’a jest nieprawdziwe:",
+  "odpowiedzi": {
+   "A": "model Cox’a-Ross’a-Rubinstein’a jest w pewnym sensie modelem aproksymującym model Black’a-Scholes’a-Merton’a",
+   "B": "model Cox’a-Ross’a-Rubinstein’a wykorzystuje zasadę wyceny arbitrażowej",
+   "C": "model Cox’a-Ross’a-Rubinstein’a zakłada, że zmiany ceny instrumentu bazowego kształtują się zgodnie z rozkładem dwumianowym",
+   "D": "model Cox’a-Ross’a-Rubinstein’a w swojej podstawowej postaci może być stosowany do wyceny opcji na stopę procentową"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Podstawowy model zakłada stałą stopę procentową. Nie nadaje się więc do opcji, których instrumentem bazowym jest właśnie stopa.",
+  "podstawa": "Model Coxa-Rossa-Rubinsteina",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 50",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-051",
+  "dzial": "Matematyka finansowa",
+  "temat": "Kredyty",
+  "typ": "obliczenia",
+  "tresc": "Jakiej wysokości kredyt zaciągnął inwestor w chwili obecnej, jeżeli odsetki, jakie zapłaci wraz z 48 ratą, wynoszą 5.643 PLN, natomiast nominalna roczna stopa procentowa wynosi 12,96%, a kredyt spłacany jest wraz z odsetkami w 72 ratach płatnych na koniec każdego miesiąca metodą równych rat kapitałowych?",
+  "odpowiedzi": {
+   "A": "125.400 PLN",
+   "B": "130.625 PLN",
+   "C": "1.504.800 PLN",
+   "D": "1.567.500 PLN"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Stopa miesięczna 1,08%. Dług przed 48. ratą = 5 643 / 0,0108 = 522 500. Zostało 25 z 72 rat, więc kredyt = 522 500 × 72 / 25 = 1 504 800,00 PLN.",
+  "podstawa": "Matematyka finansowa: kredyt w równych ratach kapitałowych",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 51",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-052",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "typ": "teoria",
+  "tresc": "Wskaż, zgodnie z ustawą o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, które z poniższych uprawnień nie przysługuje Komisji Nadzoru Finansowego (dalej: Komisja):",
+  "odpowiedzi": {
+   "A": "Komisja wyraża zgodę na dokonanie przymusowego odkupu akcji spółki publicznej",
+   "B": "Komisja w przypadkach określonych w ustawie może zakazać ubiegania się o dopuszczenie lub wprowadzenie papierów wartościowych do obrotu na rynku regulowanym",
+   "C": "Komisja, na wniosek spółki publicznej, udziela zezwolenia na wycofanie akcji z obrotu zorganizowanego",
+   "D": "Komisja może zgłosić żądanie zmiany treści wezwania do zapisywania się na sprzedaż akcji spółki publicznej"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Przymusowy odkup to prawo akcjonariusza mniejszościowego i nie wymaga zgody KNF. Pozostałe uprawnienia Komisja ma.",
+  "podstawa": "Ustawa o ofercie publicznej, przymusowy odkup",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 52",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-053",
+  "dzial": "Matematyka finansowa",
+  "temat": "Procent i kapitalizacja",
+  "typ": "obliczenia",
+  "tresc": "Jeżeli realna stopa procentowa wynosi 8%, a stopa inflacji kształtuje się na poziomie 14%, to nominalna stopa procentowa równa jest:",
+  "odpowiedzi": {
+   "A": "4%",
+   "B": "5%",
+   "C": "23%",
+   "D": "24%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "1,08 × 1,14 − 1 = 23,12%. Dodawanie daje mylące 22%.",
+  "podstawa": "Równanie Fishera",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 53",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-054",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących opcji realnych jest prawdziwe:",
+  "odpowiedzi": {
+   "A": "opcje realne mogą mieć charakter wyłącznie opcji kupna (ang. call)",
+   "B": "wartość opcji realnej jest tym niższa, im większa jest niepewność",
+   "C": "opcje realne to przeważnie opcje europejskie",
+   "D": "w przypadku opcji realnych oprócz ryzyka rynkowego występuje także ryzyko specyficzne"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "W opcjach realnych obok ryzyka rynku jest ryzyko danego projektu. Niepewność zwiększa ich wartość, bywają też opcjami sprzedaży i zwykle są amerykańskie.",
+  "podstawa": "Opcje realne",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 54",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-055",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi jeżeli nie można dokonać wiarygodnej wyceny istotnej części aktywów funduszu inwestycyjnego otwartego z przyczyn niezależnych od funduszu, fundusz inwestycyjny może zawiesić zbywanie jednostek uczestnictwa na:",
+  "odpowiedzi": {
+   "A": "15 dni",
+   "B": "30 dni",
+   "C": "2 tygodnie",
+   "D": "żadne z powyższych"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Fundusz może sam zawiesić zbywanie na 2 tygodnie. Dłuższe zawieszenie wymaga zgody KNF.",
+  "podstawa": "Ustawa o funduszach inwestycyjnych, zawieszenie zbywania i odkupywania",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 55",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-056",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących zleceń maklerskich, nie jest zgodne z Regulaminem Giełdy Papierów Wartościowych w Warszawie S.A.:",
+  "odpowiedzi": {
+   "A": "zlecenie PCR nie zawiera limitu ceny",
+   "B": "zlecenie PKC może zawierać limit ceny",
+   "C": "zlecenie LIMIT zawiera limit ceny i może być realizowane wyłącznie po cenie określonej w tym limicie albo po cenie niższej - w przypadku zlecenia kupna albo po cenie wyższej - w przypadku zlecenia sprzedaży",
+   "D": "zlecenie STOP zawiera limit aktywacji zlecenia oraz limit ceny, po której zlecenie to może podlegać realizacji (zlecenie STOP Limit) albo polecenie realizacji bez określonego limitu ceny (zlecenie STOP Loss)"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "PKC z definicji nie zawiera limitu ceny. Zdanie B temu zaprzecza.",
+  "podstawa": "Regulamin Giełdy, zlecenie PKC",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 56",
+  "trudnosc": 1,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-057",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń odnoszących się do Przewodniczącego Komisji Nadzoru Finansowego nie jest zgodne z ustawą o nadzorze nad rynkiem finansowym lub ustawą o nadzorze nad rynkiem kapitałowym:",
+  "odpowiedzi": {
+   "A": "Przewodniczący Komisji powołuje dziewięciu członków Komisji Nadzoru Finansowego",
+   "B": "w zakresie określonym w ustawie Przewodniczący Komisji może zażądać od podmiotu świadczącego usługi telekomunikacyjne udostępnienia informacji, stanowiących tajemnicę telekomunikacyjną",
+   "C": "w zakresie określonym w ustawie Przewodniczący Komisji posiada uprawnienia prokuratora w postępowaniu cywilnym",
+   "D": "w zakresie określonym w ustawie Przewodniczącemu Komisji, na jego wniosek, przysługują uprawnienia pokrzywdzonego w postępowaniu karnym"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Przewodniczący nie powołuje członków Komisji. Wskazują ich m.in. ministrowie, Prezes NBP i Prezydent.",
+  "podstawa": "Ustawa o nadzorze nad rynkiem finansowym",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 57",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-058",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z niżej wymienionych stwierdzeń odnoszących się do obligacji, nie jest zgodne z ustawą o obligacjach:",
+  "odpowiedzi": {
+   "A": "do oprocentowania obligacji nie stosuje się przepisów o odsetkach maksymalnych",
+   "B": "obligacje podlegają emisji w formie zdematerializowanej lub dokumentowej",
+   "C": "obligacje mogą być emitowane przez spółdzielcze kasy oszczędnościowo-kredytowe",
+   "D": "obligacje podlegają obowiązkowi zarejestrowania w depozycie papierów wartościowych prowadzonym zgodnie z przepisami ustawy o obrocie instrumentami finansowym"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Obligacje nie mają formy dokumentu, są tylko zdematerializowane. Zdanie B dopuszcza dokument.",
+  "podstawa": "Ustawa o obligacjach, art. 8",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 58",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-059",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami finansowymi spółka prowadząca rynek regulowany ma wyłączne prawo zamieszczania w firmie spółki oznaczenia:",
+  "odpowiedzi": {
+   "A": "rynek instrumentów finansowych",
+   "B": "obrót regulowany",
+   "C": "rynek regulowany",
+   "D": "żadne z powyższych"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Zastrzeżone jest oznaczenie „rynek regulowany\".",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, ochrona nazwy",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 59",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-060",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości, do środków trwałych nie zalicza się:",
+  "odpowiedzi": {
+   "A": "urządzeń",
+   "B": "gruntów",
+   "C": "maszyn",
+   "D": "know-how"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Know-how to wartość niematerialna. Urządzenia, grunty i maszyny to środki trwałe.",
+  "podstawa": "Ustawa o rachunkowości, art. 3 ust. 1 pkt 14 i 15",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 60",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-061",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "obliczenia",
+  "tresc": "Który z poniższych przepływów pieniężnych ma w chwili obecnej największą wartość?",
+  "odpowiedzi": {
+   "A": "558 PLN za 10 lat dyskontowane roczną stopą procentową równą 16%",
+   "B": "560 PLN za 22 lata dyskontowane roczną stopą procentową równą 7%",
+   "C": "562 PLN za 26 lat dyskontowane roczną stopą procentową równą 6%",
+   "D": "564 PLN za 9 lat dyskontowane roczną stopą procentową równą 18%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "A: 558 / 1,16^10 = 126,49. B: 560 / 1,07^22 = 126,40. C: 562 / 1,06^26 = 123,53. D: 564 / 1,18^9 = 127,16. Największa jest D.",
+  "podstawa": "Matematyka finansowa: wartość bieżąca",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 61",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-062",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "typ": "teoria",
+  "tresc": "W przypadku zabezpieczania się przed ryzykiem za pomocą kontraktów terminowych, sytuacja, w której inwestor przyjmuje długą pozycję w wybranym aktywie oraz krótką pozycję w kontrakcie forward nosi nazwę:",
+  "odpowiedzi": {
+   "A": "soft hedge",
+   "B": "cross hedge",
+   "C": "long hedge",
+   "D": "short hedge"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Posiadacz aktywa boi się spadku, więc sprzedaje kontrakt. Nazwa pochodzi od krótkiej pozycji w kontrakcie: short hedge.",
+  "podstawa": "Hedging kontraktami terminowymi",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 62",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-063",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "obliczenia",
+  "tresc": "Akcje spółki ZZZ notowane są na Giełdzie Papierów Wartościowych w Warszawie S.A. w systemie notowań ciągłych. Kurs otwarcia został ustalony na poziomie 450,50. Minimalna wielkość zmiany ceny to 0,5. W fazie notowań ciągłych arkusz zleceń przedstawiał się następująco: KUPNO LIMIT SPRZEDAZ --- 445,00 23 --- 440,00 41 20 435,50 --- 30 400,00 --- Wskaż, które z poniższych zleceń może zostać wprowadzone jako kolejne do arkusza zleceń zgodnie z zasadami obowiązującymi na Giełdzie i po wprowadzeniu będzie podlegało całkowitej natychmiastowej realizacji. Nie obowiązują ograniczenia wahań kursów.",
+  "odpowiedzi": {
+   "A": "zlecenie kupna 401 akcji z limitem ceny 435,50 zł",
+   "B": "zlecenie sprzedaży 150 akcji z limitem 435,50 zł i warunkiem WUJ=20",
+   "C": "zlecenie kupna 60 akcji z limitem 445,00 i warunkiem MWW= 25",
+   "D": "zlecenie sprzedaży 20 akcji po kursie 435,50 z warunkiem WNF"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "C kupi 41 sztuk po 440,00 i 19 po 445,00, razem 60. A nie ma sprzedających po 435,50, B znajdzie tylko 20 sztuk, a D czeka na fixing.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW) w systemie UTP, realizacja zleceń",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 63",
+  "trudnosc": 3,
+  "nieaktualne": true,
+  "uwaga": "Pytanie nieaktualne: poprawna odpowiedź używa warunku MWW, którego nie ma w systemie WATS."
+ },
+ {
+  "id": "knf-2022-10-09-064",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "typ": "teoria",
+  "tresc": "Zgodnie z rozporządzeniem Ministra Finansów w sprawie trybu i warunków postępowania firm inwestycyjnych, banków, o których mowa w art. 70 ust. 2 ustawy o obrocie instrumentami finansowymi, oraz banków powierniczych, w przypadku przenoszenia instrumentów finansowych w wyniku transakcji lub zdarzenia prawnego w obrocie wtórnym poza systemem obrotu instrumentami finansowymi, nie jest prawdą, że:",
+  "odpowiedzi": {
+   "A": "w przypadku gdy instrumenty finansowe są przenoszone z rachunku zbiorczego na inny rachunek, firma inwestycyjna prowadząca rachunek zbiorczy dokonuje czynności związanych z przeniesieniem instrumentów finansowych, po uprzednim przedstawieniu przez zbywcę dokumentów wskazujących na podstawę przeniesienia instrumentów finansowych",
+   "B": "w przypadku gdy rachunki zbywcy i nabywcy prowadzone są przez ten sam podmiot, zapisanie instrumentów finansowych na rachunku w związku z ich przeniesieniem, następuje niezwłocznie po powzięciu przez podmiot informacji o dokonaniu transakcji lub wystąpieniu zdarzenia, chyba że umowa przewiduje inny termin",
+   "C": "firma inwestycyjna odmawia podjęcia czynności związane z przeniesieniem instrumentów finansowych, gdy z otrzymanych dokumentów wynika w sposób oczywisty, że przeniesienie instrumentów finansowych jest sprzeczne z przepisami prawa",
+   "D": "firma inwestycyjna lub bank powierniczy mogą odmówić podjęcia czynności związanych z przeniesieniem instrumentów finansowych w przypadku powzięcia, na podstawie otrzymanych dokumentów, uzasadnionych wątpliwości wskazujących, że przeniesienie instrumentów finansowych ma na celu obejście przepisów prawa"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Według klucza przy rachunku zbiorczym obowiązek opisany w A jest nieprawdziwy. Firma nie zna tam zbywcy, bo widzi tylko posiadacza rachunku zbiorczego.",
+  "podstawa": "Rozporządzenie MF w sprawie trybu i warunków postępowania firm inwestycyjnych",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 64",
+  "trudnosc": 3,
+  "nieaktualne": false,
+  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2022-10-09-065",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "obliczenia",
+  "tresc": "Akcje spółki GGG notowane są na Giełdzie Papierów Wartościowych w Warszawie S.A. w systemie notowań ciągłych. Krok notowania wynosi 0,10. W fazie notowań ciągłych w arkuszu zleceń znajdują się następujące zlecenia: • zlecenie sprzedaży 200 sztuk PKC, • zlecenie sprzedaży 321 sztuk z limitem 68,60, • zlecenie sprzedaży 738 sztuk z limitem 68,80. Wskaż, po jakim kursie zrealizuje się złożone w tej fazie zlecenie kupna 100 sztuk z limitem 68,00 wiedząc, że kurs ostatniej transakcji w fazie notowań ciągłych wyniósł 68,00, a kurs otwarcia 67,50:",
+  "odpowiedzi": {
+   "A": "67,50",
+   "B": "68,00",
+   "C": "68,60",
+   "D": "68,80"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Realizuje się sprzedaż PKC. Cenę wyznacza niższa z wartości: ostatni kurs 68,00 i najlepszy limit sprzedaży 68,60. Jest to 68,00 i mieści się w limicie kupna.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), zlecenia PKC w arkuszu",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 65",
+  "trudnosc": 3,
+  "nieaktualne": false,
+  "uwaga": "W systemie WATS zlecenie PKC nie czeka w arkuszu w notowaniach ciągłych, więc taka sytuacja może już nie wystąpić. Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-066",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Transakcje pakietowe i szczególne",
+  "typ": "teoria",
+  "tresc": "Zgodnie ze Szczegółowymi Zasadami Obrotu Giełdowego w systemie UTP, wskaż zdanie nieprawdziwe dotyczące transakcji pakietowych:",
+  "odpowiedzi": {
+   "A": "przedmiotem transakcji pakietowych nie mogą być instrumenty finansowe notowane w systemie animatora",
+   "B": "transakcje pakietowe mogą być zawierane, o ile obrót danym instrumentem nie jest zawieszony",
+   "C": "zlecenia maklerskie na transakcje pakietowe nie mogą zawierać oznaczeń lub rodzajów ważności, ani dodatkowych warunków realizacji",
+   "D": "przedmiotem transakcji pakietowych mogą być jednostki uczestnictwa"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Jednostek uczestnictwa nie notuje się na giełdzie. Nie mogą więc być przedmiotem pakietu.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), transakcje pakietowe",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 66",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-067",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "typ": "teoria",
+  "tresc": "Akcjonariusz Kowalski posiada od roku akcje spółki publicznej X, notowanej na rynku oficjalnych notowań, stanowiące 4% ogólnej liczby głosów w tej spółce. W dniu 14 września 2022 r. na początku sesji akcjonariusz Kowalski kupił pakiet akcji stanowiący 1% ogólnej liczby głosów w spółce publicznej X, a następnie w tym samym dniu przed końcem sesji sprzedał pakiet akcji stanowiący 0,4% ogólnej liczby głosów w spółce publicznej X. Po rozrachunku w depozycie transakcji dokonanych w tym samym dniu na giełdzie, udział w ogólnej liczbie głosów na koniec dnia rozliczenia wyniósł 4,6%. Wskaż, zgodnie z ustawą o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, czy w wyniku w/w transakcji na akcjach spółki publicznej X, po stronie akcjonariusza Kowalskiego powstał obowiązek zawiadomienia o tym Komisji Nadzoru Finansowego oraz spółki publicznej X:",
+  "odpowiedzi": {
+   "A": "obowiązek zawiadomienia nie powstał",
+   "B": "obowiązek zawiadomienia powstał zarówno do osiągnięcia progu 5% ogólnej liczby głosów w wyniku transakcji kupna, jak i co do zejścia z w/w progu w wyniku transakcji sprzedaży",
+   "C": "obowiązek zawiadomienia powstał wyłącznie do faktu zejścia z progu 5% ogólnej liczby głosów w wyniku transakcji sprzedaży",
+   "D": "obowiązek zawiadomienia powstał wyłącznie do faktu osiągnięcia progu 5% ogólnej liczby głosów w wyniku transakcji kupna"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Liczy się stan po rozrachunku na koniec dnia: 4,6%, czyli poniżej 5%. Chwilowe osiągnięcie progu w ciągu sesji nie rodzi obowiązku.",
+  "podstawa": "Ustawa o ofercie publicznej, art. 69",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 67",
+  "trudnosc": 3,
+  "nieaktualne": false,
+  "uwaga": "18 grudnia 2026 r. Sejm uchwalił ustawę o usprawnieniu rynku kapitałowego (druk 3298), która zmienia m.in. przepisy o rynku oficjalnych notowań i zawiadomieniach o znacznych pakietach. Ustawa czeka na Senat i jeszcze nie obowiązuje. Przed egzaminem sprawdź, czy weszła w życie."
+ },
+ {
+  "id": "knf-2022-10-09-068",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena DCF i koszt kapitału",
+  "typ": "obliczenia",
+  "tresc": "Ile wynosi średni ważony koszt kapitału (WACC) Spółki FDE, jeżeli stopa podatku dochodowego od zysków spółek dla tej Spółki wynosi 20%, stosunek wartości kapitału obcego do kapitału własnego (D/E) równy jest 0,35, koszt kapitału obcego dla Spółki FDE równy jest stopie wolnej od ryzyka wynoszącej 9,45%, natomiast koszt kapitału własnego to 16,20%?",
+  "odpowiedzi": {
+   "A": "12,49%",
+   "B": "13,96%",
+   "C": "21,87%",
+   "D": "23,83%"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Koszt długu po podatku = 9,45 × 0,8 = 7,56%. WACC = (0,35 × 7,56 + 16,20) / 1,35 = 13,96%.",
+  "podstawa": "WACC",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 68",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-069",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "obliczenia",
+  "tresc": "Kontrakty na kurs waluty X notowane są na Giełdzie Papierów Wartościowych w Warszawie S.A. w systemie notowań ciągłych. Kurs ostatniej transakcji wynosi 4,8205. Minimalna wielkość zmiany ceny wynosi 0,0001. Arkusz zleceń w fazie notowań ciągłych przedstawiał się następująco: KUPNO LIMIT SPRZEDAZ --- 4,8621 100 --- 4,8261 100 100 4,8216 --- 100 4,6882 --- Wskaż wszystkie z poniższych zleceń, które mogą zostać wprowadzone do arkusza zleceń zgodnie z zasadami obowiązującymi na Giełdzie: I. kupno 100 sztuk z limitem realizacji PKC i limitem aktywacji 4,8300; II. sprzedaż 100 sztuk z limitem realizacji 4,8100 i limitem aktywacji 4,8100; III. kupno 100 sztuk z limitem realizacji 4,8215 i limitem aktywacji 4,8215; IV. sprzedaż 100 sztuk z limitem realizacji PKC i limitem aktywacji 4,6000.",
+  "odpowiedzi": {
+   "A": "tylko zlecenie I",
+   "B": "tylko zlecenia I, II",
+   "C": "tylko zlecenia I, II, III",
+   "D": "wszystkie zlecenia I, II, III, IV"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Kupno ma aktywację powyżej 4,8205 (I, III), a sprzedaż poniżej (II, IV). Limity są równe aktywacji albo ich nie ma. Wszystkie zlecenia są poprawne.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), zlecenia STOP",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 69",
+  "trudnosc": 3,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-070",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "teoria",
+  "tresc": "Akcje spółki PPP notowane są na Giełdzie Papierów Wartościowych w Warszawie S.A. w systemie notowań ciągłych. W fazie przed otwarciem do pustego arkusza zleceń wprowadzono kolejno następujące zlecenia: KOLEJNOŚĆ RODZAJ ILOŚĆ LIMIT CENY WARUNEK z ł o Ze n i a ZLECENIA DODATKOWY Pierwsze Sprzedaż 2.200 45,00 WUJ: 500 Drugie Sprzedaż 1.200 45,00 Trzecie Sprzedaż 3.300 45,00 WUJ: 300 Czwarte Sprzedaż 800 45,00 Piąte Sprzedaż 100 45,00 Proszę wskazać, która z poniższych modyfikacji nie spowoduje utraty priorytetu czasu:",
+  "odpowiedzi": {
+   "A": "zwiększenie WUJ w zleceniu trzecim z 300 do 350",
+   "B": "usunięcie warunku wielkości ujawnionej w zleceniu pierwszym",
+   "C": "zwiększenie wolumenu w zleceniu drugim z 1.200 do 1.500",
+   "D": "zmniejszenie wolumenu w zleceniu czwartym z 800 do 500"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Zmniejszenie wolumenu nie odbiera miejsca w kolejce. Zwiększenie wolumenu oraz zmiana lub usunięcie WUJ je odbiera.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), modyfikacja zleceń",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 70",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-071",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami finansowymi w odniesieniu do systemu rekompensat (dalej: system) spośród niżej wymienionych nie jest prawdą, że:",
+  "odpowiedzi": {
+   "A": "celem systemu jest zapewnienie inwestorom wypłat środków pieniężnych oraz zrekompensowanie wartości utraconych instrumentów finansowych, zgromadzonych przez nich w domach maklerskich, w tym w ich oddziałach poza terytorium Rzeczypospolitej Polskiej, z tytułu świadczonych na ich rzecz usług w zakresie działalności maklerskiej",
+   "B": "system chroni w przypadku prawomocnego oddalenia wniosku o ogłoszenie upadłości ze względu na to, że majątek tego domu maklerskiego nie wystarcza lub jedynie wystarcza na zaspokojenie kosztów postępowania",
+   "C": "system nie chroni osób, które w dniu ogłoszenia upadłości domu maklerskiego posiadały 2 % ogólnej liczby głosów lub kapitału zakładowego domu maklerskiego",
+   "D": "system nie chroni osób będących wstęnymi członków rady nadzorczej domu maklerskiego"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Wyłączeni są znaczący akcjonariusze domu maklerskiego, od 5% głosów lub kapitału. Osoba z 2% jest chroniona.",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, system rekompensat",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 71",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-072",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "typ": "teoria",
+  "tresc": "W obszarze oceny rentowności portfela inwestycji, wskaźnik mierzący dodatkowy zwrot z tytułu niepełnej dywersyfikacji portfela, nosi nazwę:",
+  "odpowiedzi": {
+   "A": "wskaźnika ryzyka",
+   "B": "wskaźnika dywersyfikacji",
+   "C": "wskaźnika selektywności brutto",
+   "D": "wskaźnika selektywności netto"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Dodatkowy zwrot wymagany za niepełną dywersyfikację mierzy wskaźnik dywersyfikacji. Selektywność mierzy wynik doboru papierów.",
+  "podstawa": "Mierniki oceny zarządzania: dywersyfikacja Famy",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 72",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-073",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Modele dywidendowe",
+  "typ": "obliczenia",
+  "tresc": "Jeżeli stopa zysków zatrzymanych (ang. retention rate) spółki K równa jest 72%, oczekiwana stopa wzrostu dywidendy wynosi 7%, a wymagana stopa zwrotu z akcji tej spółki kształtuje się na poziomie 8,40%, to wsteczny wskaźnik cena/zysk (ang. trailing P/E, liczony, jako bieżąca cena akcji do bieżącego zysku na akcję) równy jest:",
+  "odpowiedzi": {
+   "A": "0,93",
+   "B": "1,42",
+   "C": "21,40",
+   "D": "28,50"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Wypłata = 28%. P/E = 0,28 × 1,07 / (0,084 − 0,07) = 21,40.",
+  "podstawa": "Model Gordona i wskaźnik P/E",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 73",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-074",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "teoria",
+  "tresc": "Zgodnie ze Szczegółowymi Zasadami Obrotu Giełdowego w systemie UTP, dla akcji wchodzących w skład indeksu WIG20, przy kursie odniesienia 0,0100 - 0,1999 jednostki waluty notowania, wysokość dynamicznych ograniczeń wahań kursów wynosi:",
+  "odpowiedzi": {
+   "A": "10,00%",
+   "B": "6,00%",
+   "C": "4,00%",
+   "D": "3,00%"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Przy bardzo niskich kursach jeden krok notowań to duży procent, dlatego widełki były szersze: 6%. Zwykłe widełki WIG20 wynosiły 3%.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), dynamiczne ograniczenia wahań",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 74",
+  "trudnosc": 3,
+  "nieaktualne": false,
+  "uwaga": "Wartości pochodzą z systemu UTP. Aktualną tabelę widełek sprawdź w Szczegółowych Zasadach Obrotu Giełdowego. Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego. Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2022-10-09-075",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "typ": "teoria",
+  "tresc": "Obligacje korporacyjne, których podstawowym zabezpieczeniem są różne aktywa finansowe pożyczkobiorcy (emitenta), takie jak akcje własne do zbycia, akcje innych przedsiębiorstw i inne papiery wartościowe, noszą nazwę:",
+  "odpowiedzi": {
+   "A": "obligacji zabezpieczonych wyposażeniem (ang. equipment trust certificates)",
+   "B": "obligacji zabezpieczonych hipotecznie - obligacji hipotecznych (ang, mortgage bonds)",
+   "C": "obligacji zabezpieczonych umową powierniczą - obligacje hipoteczne o dodatkowym zabezpieczeniu (ang. collateral trust bonds)",
+   "D": "obligacji z listami zastawnymi (ang. collateralized mortgage obligation)"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Zastaw na papierach wartościowych to collateral trust bonds. Equipment trust zabezpiecza sprzęt, a mortgage nieruchomości.",
+  "podstawa": "Rodzaje obligacji przedsiębiorstw",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 75",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-076",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "teoria",
+  "tresc": "Inwestor chce zainwestować w opcje na akcje spółki zajmującej się produkcją pieców węglowych, które według inwestora wkrótce mogą zostać objęte zakazem używania, ze względu na politykę klimatyczną. W przypadku materializacji oczekiwań inwestora, kurs tej spółki spadnie niemal do zera w jego horyzoncie inwestycyjnym. Jaką strategię powinien zastosować inwestor o dużym apetycie na ryzyko, chcący zmaksymalizować swój zysk w przypadku realizacji jego oczekiwań oraz akceptujący poniesienie straty w przypadku nie zrealizowania się założonego przez niego scenariusza (należy pominąć koszty transakcyjne)?",
+  "odpowiedzi": {
+   "A": "strategię short strip",
+   "B": "strategię rotated bear spread",
+   "C": "strategię call ratio backspread",
+   "D": "strategię long butterfly"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Przy oczekiwanym silnym spadku najwięcej daje rotated bear spread. Short strip wtedy traci, call ratio backspread zyskuje na wzroście, a motyl na spokoju.",
+  "podstawa": "Strategie opcyjne: rotated bear spread",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 76",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-077",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "obliczenia",
+  "tresc": "Jaką kwotę powinien wpłacić inwestor w chwili obecnej na swoje konto oszczędnościowe oprocentowane roczną stopą równą 10% z półroczną kapitalizacją odsetek, aby mógł wybierać kwotę 4.700 PLN na koniec każdego półrocza przez 5 kolejnych lat?",
+  "odpowiedzi": {
+   "A": "17.816,76 PLN",
+   "B": "36.291,99 PLN",
+   "C": "40 348,65 PLN",
+   "D": "48.879,62 PLN"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Stopa za półrocze 5%, 10 wypłat. PV = 4 700 × [(1 − 1,05^−10) / 0,05] = 36 292,15 PLN.",
+  "podstawa": "Matematyka finansowa: wartość bieżąca renty",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 77",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-078",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami finansowymi w odniesieniu do polityki wykonywania zleceń (dalej: polityka) nie jest prawdą, że:",
+  "odpowiedzi": {
+   "A": "polityka obejmuje informacje o systemach wykonywania zlecenia wykorzystywanych przez firmę inwestycyjną oraz kryteria brane przez nią pod uwagę przy dokonywaniu wyboru tego systemu w odniesieniu do każdej klasy instrumentów finansowych",
+   "B": "przed rozpoczęciem świadczenia usługi firma inwestycyjna uzyskuje zgodę klienta na stosowanie wobec niego przyjętej przez nią polityki",
+   "C": "w przypadku gdy polityka przewiduje możliwości wykonywania zleceń poza systemem obrotu instrumentami finansowymi, firma inwestycyjna informuje o tym klienta przed wykonaniem jego zlecenia poza systemem obrotu instrumentami finansowymi",
+   "D": "firma inwestycyjna świadcząca usługi wykonywania zleceń nabycia lub zbycia instrumentów finansowych jest obowiązana ustanowić i wdrożyć rozwiązania w celu wdrożenia i przestrzegania polityki"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Do wykonania zlecenia poza systemem obrotu potrzebna jest uprzednia wyraźna zgoda klienta. Samo poinformowanie nie wystarcza.",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, polityka wykonywania zleceń",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 78",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-079",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Model Sharpe'a i CAPM",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących linii rynku papierów wartościowych (ang. Security Market Line - SML) jest nieprawdziwe:",
+  "odpowiedzi": {
+   "A": "nachylenie krzywej rynku papierów wartościowych wskazuje zwrot na jednostkę ryzyka wymaganą przez wszystkich inwestorów",
+   "B": "jakakolwiek zmiana aktywów, wpływająca na podstawowe rodzaje ryzyka lub ryzyko systematyczne (współczynnik Beta) wywołuje ruch aktywów na SML",
+   "C": "rynkowa premia za ryzyko jest stałą, gdyż nachylenie SML nie zmienia się w czasie",
+   "D": "zmiana położenia SML odzwierciedla zmiany oczekiwanej realnej stopy wzrostu gospodarczego, warunków funkcjonowania rynku kapitałowego lub oczekiwanej stopy inflacji"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Premia za ryzyko zmienia się z nastawieniem inwestorów, więc nachylenie SML też się zmienia.",
+  "podstawa": "Linia rynku papierów wartościowych (SML)",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 79",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-080",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "typ": "obliczenia",
+  "tresc": "W spółce KOCV kapitał własny wynosi 100.000 PLN, sprzedaż 25.250 PLN a wskaźnik obrotu aktywami całkowitymi 0,6. Przy powyższych wielkościach, wskaźnik dźwigni finansowej wyniesie:",
+  "odpowiedzi": {
+   "A": "0,42",
+   "B": "0,44",
+   "C": "0,46",
+   "D": "0,48"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Aktywa = 25 250 / 0,6 = 42 083. Aktywa / kapitał własny = 42 083 / 100 000 = 0,4208.",
+  "podstawa": "Wskaźniki zadłużenia: dźwignia",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 80",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "W tym zadaniu kapitał własny przewyższa aktywa, co w praktyce jest niemożliwe. Liczy się sam sposób obliczenia."
+ },
+ {
+  "id": "knf-2022-10-09-081",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "typ": "teoria",
+  "tresc": "Zgodnie ze Szczegółowymi Zasadami Obrotu Giełdowego w systemie UTP, produkcyjny system informatyczny Giełdy Papierów Wartościowych w Warszawie S.A. obejmuje:",
+  "odpowiedzi": {
+   "A": "wyłącznie system transakcyjny",
+   "B": "system transakcyjny oraz system informacji giełdowej",
+   "C": "system transakcyjny oraz system rozliczeń",
+   "D": "system transakcyjny, system rozliczeń oraz system rozrachunku"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Giełda prowadzi system transakcyjny i system informacji giełdowej. Rozliczenia i rozrachunek są po stronie KDPW_CCP i KDPW.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), system informatyczny giełdy",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 81",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-082",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą Kodeks cywilny, jeżeli przepis szczególny nie stanowi inaczej, termin przedawnienia wynosi:",
+  "odpowiedzi": {
+   "A": "trzy lata, a dla roszczeń o świadczenia okresowe oraz roszczeń związanych z prowadzeniem działalności gospodarczej - dwa lata",
+   "B": "sześć lat, a dla roszczeń o świadczenia okresowe oraz roszczeń związanych z prowadzeniem działalności gospodarczej - trzy lata",
+   "C": "dziesięć lat, dla roszczeń o świadczenia okresowe trzy lata, a dla roszczeń związanych z prowadzeniem działalności gospodarczej - jeden rok",
+   "D": "dziesięć lat dla wszystkich roszczeń"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Ogólny termin to 6 lat, a dla świadczeń okresowych i działalności gospodarczej 3 lata. Termin 10 lat obowiązywał przed lipcem 2018 r.",
+  "podstawa": "Kodeks cywilny, art. 118",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 82",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-083",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "typ": "teoria",
+  "tresc": "Zgodnie z rozporządzeniem Ministra Finansów w sprawie szczegółowych warunków technicznych i organizacyjnych dla firm inwestycyjnych, banków, o których mowa w art. 70 ust. 2 ustawy o obrocie instrumentami finansowymi, i banków powierniczych, w odniesieniu do systemów i podsystemów informatycznych wykorzystywanych w prowadzonej działalności firma inwestycyjna jest obowiązana: I. monitorować w czasie rzeczywistym oraz dokonywać okresowych przeglądów i ocen wykorzystywanych urządzeń oraz systemów i podsystemów informatycznych w celu identyfikowania i eliminacji potencjalnych lub rzeczywistych zakłóceń; II. zapewnić wydajność urządzeń oraz systemów i podsystemów informatycznych w stopniu odpowiadającym skali prowadzonej działalności, racjonalnie przewidywalnego wzrostu skali działalności w najbliższym czasie oraz nadzwyczajnych warunków, które mogłyby zakłócić pracę urządzeń oraz systemów i podsystemów informatycznych; III. opracować i wdrożyć procedury związane z wykorzystywaniem urządzeń oraz systemów i podsystemów informatycznych; IV. zapewnić odpowiednie zasoby kadrowe posiadające stosowne uprawnienia do dostępu do urządzeń oraz systemów i podsystemów, odpowiednie kwalifikacje oraz wystarczającą ilość czasu na realizację obowiązków.",
+  "odpowiedzi": {
+   "A": "I, II",
+   "B": "III, IV",
+   "C": "II",
+   "D": "I, II, III, IV"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Firma ma monitorować systemy, zapewnić ich wydajność, procedury i kompetentnych ludzi. Wszystkie punkty są wymagane.",
+  "podstawa": "Rozporządzenie MF o warunkach technicznych i organizacyjnych firm inwestycyjnych",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 83",
+  "trudnosc": 1,
+  "nieaktualne": false,
+  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2022-10-09-084",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "teoria",
+  "tresc": "Zakup kontraktu terminowego (long forward) przy jednoczesnym zakupie opcji sprzedaży (long put) (wszystkie pozostałe istotne parametry instrumentów finansowych są tożsame) nazywa się strategią:",
+  "odpowiedzi": {
+   "A": "portfolio insurance",
+   "B": "synthetic short call",
+   "C": "synthetic long put",
+   "D": "synthetic long forward"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Kupiony kontrakt chroniony kupioną put to portfolio insurance. Wynik przypomina kupioną opcję call.",
+  "podstawa": "Strategie z kontraktem i opcją",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 84",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-085",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ryzyko i stopa zwrotu",
+  "typ": "teoria",
+  "tresc": "Wskaż, która z poniższych miar jest miarą dyspersji możliwych stóp zwrotu względem oczekiwanej stopy zwrotu:",
+  "odpowiedzi": {
+   "A": "współczynnik zmienności (ang. coefficient of variation)",
+   "B": "stopa zwrotu ważona w czasie (ang. time-weighted rate of return)",
+   "C": "realna stopa zwrotu z inwestycji wolnej od ryzyka (ang. Real Risk-Free Rate)",
+   "D": "średnia historyczna stopa zwrotu z pojedynczej inwestycji (ang. Mean Rate of Return)"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Współczynnik zmienności to odchylenie standardowe podzielone przez oczekiwaną stopę. Pozostałe odpowiedzi to miary zwrotu, a nie rozproszenia.",
+  "podstawa": "Miary ryzyka",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 85",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-086",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "obliczenia",
+  "tresc": "Akcje spółki GGG notowane są na Giełdzie Papierów Wartościowych w Warszawie S.A. w systemie notowań ciągłych. Krok notowań wynosi 0,01. Arkusz zleceń w fazie notowań ciągłych przedstawiał się następująco: KUPNO LIMIT SPRZEDAŻ --- 3,77 483 1.000 3,75 --- 595 3,57 --- 350 3,37 --- Wskaż, czy i które z niżej wymienionych transakcji zostaną zrealizowane po wprowadzeniu do arkusza zlecenia sprzedaży 1.500 akcji z limitem 3,57 i warunkiem MWW = 500:",
+  "odpowiedzi": {
+   "A": "1.000 sztuk po cenie 3,75 oraz 500 sztuk po cenie 3,57",
+   "B": "500 sztuk po cenie 3,75",
+   "C": "1.500 sztuk po cenie 3,75",
+   "D": "zlecenie zostanie odrzucone i transakcja nie zostanie zrealizowana"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Kupno do limitu 3,57 to 1 000 po 3,75 i 595 po 3,57, więc minimum 500 jest spełnione. Realizuje się 1 000 po 3,75 i 500 po 3,57.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW) w systemie UTP, warunek MWW",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 86",
+  "trudnosc": 2,
+  "nieaktualne": true,
+  "uwaga": "Pytanie nieaktualne: warunku MWW nie ma w systemie WATS."
+ },
+ {
+  "id": "knf-2022-10-09-087",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Duration i convexity",
+  "typ": "teoria",
+  "tresc": "Dane są dwie obligacje A i B o tym samym oprocentowaniu i tej samej stopie dochodu, przy czym obligacja A ma dłuższy termin wykupu niż obligacja B. Mając powyższe na uwadze można stwierdzić, że wypukłość (ang. convexity) obligacji B jest:",
+  "odpowiedzi": {
+   "A": "niższa niż wypukłość obligacji A",
+   "B": "taka sama jak wypukłość obligacji A",
+   "C": "wyższa niż wypukłość obligacji A",
+   "D": "nie do ustalenia"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Dłuższy termin wykupu daje wyższą wypukłość. Obligacja B jest krótsza, więc jej wypukłość jest niższa.",
+  "podstawa": "Wypukłość obligacji",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 87",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-088",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami finansowymi uzyskanie zezwolenia na prowadzenie działalności maklerskiej nie jest wymagane w przypadku: I. funduszy inwestycyjnych; II. przechowywania aktywów funduszy emerytalnych; III. podmiotów świadczących usługę doradztwa inwestycyjnego w związku z prowadzeniem działalności gospodarczej niebędącej działalnością maklerską, o ile działalność ta jest regulowana przepisami i świadczenie tej usługi nie jest odpłatne; IV. towarzystw funduszy inwestycyjnych.",
+  "odpowiedzi": {
+   "A": "I, II, IV",
+   "B": "II, IV",
+   "C": "III",
+   "D": "I, II, III, IV"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Fundusze i towarzystwa działają na podstawie innej ustawy, a doradztwo przy okazji innej regulowanej działalności jest wyłączone. Wszystkie punkty są prawdziwe.",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 70",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 88",
+  "trudnosc": 3,
+  "nieaktualne": false,
+  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2022-10-09-089",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "typ": "teoria",
+  "tresc": "Zgodnie ze Szczegółowymi Zasadami Obrotu Giełdowego w systemie UTP, w systemie animatora rynku, animator może składać wyłącznie:",
+  "odpowiedzi": {
+   "A": "zlecenia PCR",
+   "B": "zlecenia LIMIT ważne na dzień bieżący, bez dodatkowych warunków realizacji zlecenia",
+   "C": "zlecenia LIMIT oraz zlecenia z warunkami WUJ i MWW",
+   "D": "zlecenia LIMIT z warunkami WDA oraz WDC"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Animator kwotuje zwykłymi zleceniami LIMIT ważnymi na dany dzień. Dodatkowe warunki utrudniałyby zawieranie transakcji.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), system animatora rynku",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 89",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-090",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Wycena i stopy zwrotu z obligacji",
+  "typ": "obliczenia",
+  "tresc": "Ile wynosi stopa zwrotu do wykupu (ang. yield to maturity) obligacji zerokuponowej, jeżeli na dwanaście lat przed wykupem jej cena równa jest 2.491,20 PLN, przy nominale wynoszącym 12.000,00 PLN?",
+  "odpowiedzi": {
+   "A": "9%",
+   "B": "12%",
+   "C": "13%",
+   "D": "14%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "YTM = (12 000 / 2 491,20)^(1/12) − 1 = 14,00%.",
+  "podstawa": "Wycena obligacji zerokuponowej",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 90",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-091",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "teoria",
+  "tresc": "Akcje spółki QQQ notowane są na Giełdzie Papierów Wartościowych w Warszawie S.A. w systemie kursu jednolitego z dwukrotnym określeniem kursu jednolitego. Dzisiaj jest ostatni dzień uprawniający do nabycia akcji, z których przysługuje prawo poboru (dzień P). Po określeniu drugiego kursu jednolitego na poziomie 10,00 w arkuszu pozostały następujące zlecenia: KOLEJNOŚĆ RODZAJ ILOŚĆ LIMIT CENY OZNACZENIE ZŁOŻENIA ZLECENIA WAŻNOŚCI Pierwsze Sprzedaż 200 10,20 D Drugie Sprzedaż 300 10,30 WDA Trzecie Kupno 400 9,00 Żadne z powyższych zleceń nie zostało zrealizowane w fazie dogrywki. Proszę wskazać, które z powyższych zleceń weźmie udział w następnej sesji:",
+  "odpowiedzi": {
+   "A": "zlecenie pierwsze",
+   "B": "zlecenie drugie",
+   "C": "zlecenie trzecie",
+   "D": "żadne zlecenie"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Od następnej sesji akcje są notowane bez prawa poboru. Wszystkie niezrealizowane zlecenia tracą więc ważność.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), dzień prawa poboru",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 91",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-092",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z niżej wymienionych stwierdzeń odnoszących się do spółki akcyjnej, nie jest zgodne z ustawą Kodeks spółek handlowych:",
+  "odpowiedzi": {
+   "A": "akcje spółki niebędącej spółką publiczną podlegają zarejestrowaniu w rejestrze akcjonariuszy",
+   "B": "spółka akcyjna może być zawiązana wyłącznie przez jednoosobową spółkę z ograniczoną odpowiedzialnością",
+   "C": "kapitał zakładowy spółki powinien wynosić co najmniej 100.000 PLN",
+   "D": "akcjonariuszom nie wolno pobierać odsetek od wniesionych wkładów, jak również od posiadanych akcji"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Jednoosobowa spółka z o.o. nie może sama zawiązać spółki akcyjnej. Zdanie B mówi odwrotnie.",
+  "podstawa": "Kodeks spółek handlowych, art. 301 § 1",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 92",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-093",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadużycia na rynku (MAR)",
+  "typ": "teoria",
+  "tresc": "Członek Zarządu spółki publicznej X (emitenta) notowanej na rynku regulowanym prowadzonym przez Giełdę Papierów Wartościowych w Warszawie S.A. sprzedał w dniu 26 lipca 2022 r. (pierwsza transakcja w 2022 r.) ze swojego rachunku akcje spółki publicznej X za kwotę o równowartości 4.000 EUR. Zgodnie z rozporządzeniem Parlamentu Europejskiego i Rady (UE) nr 596/2014 z dnia 16 kwietnia 2014 r. w sprawie nadużyć na rynku (rozporządzenie w sprawie nadużyć na rynku) oraz uchylającym dyrektywę 2003/6/WE Parlamentu Europejskiego i Rady i dyrektywy Komisji 2003/124/WE, 2003/125/WE i 2004/72/WE, czy a jeżeli tak, to kiedy i wobec kogo wystąpił obowiązek zawiadomienia o transakcjach w związku ze sprzedażą akcji emitenta?",
+  "odpowiedzi": {
+   "A": "członek Zarządu niezwłocznie i nie później niż w 3 dni robocze po dniu transakcji, powinien powiadomić o transakcji emitenta oraz Komisję Nadzoru Finansowego",
+   "B": "członek Zarządu niezwłocznie i nie później niż w 6 dni roboczych po dniu transakcji, powinien powiadomić o transakcji jedynie emitenta",
+   "C": "w przypadku tej transakcji członek Zarządu nie miał obowiązku dokonania powiadomienia emitenta ani Komisji Nadzoru Finansowego, ponieważ kwota transakcji nie osiągnęła progu równowartości 5.000 EUR do dnia sprzedaży w 2022 r",
+   "D": "w przypadku tej transakcji członek Zarządu nie miał obowiązku dokonania powiadomienia emitenta ani Komisji Nadzoru Finansowego, ponieważ obowiązek ten dotyczy tylko transakcji kupna, a nie sprzedaży"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Obowiązek powstaje po przekroczeniu progu łącznych transakcji w roku. W 2022 r. próg wynosił 5 000 EUR, a transakcja miała 4 000 EUR.",
+  "podstawa": "MAR, art. 19 ust. 1 i 8 (stan prawny z 2022 r.)",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 93",
+  "trudnosc": 2,
+  "nieaktualne": true,
+  "uwaga": "Pytanie nieaktualne: próg wynosi teraz 20 000 EUR. Wniosek o braku obowiązku jest nadal słuszny, ale z inną kwotą."
+ },
+ {
+  "id": "knf-2022-10-09-094",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi w specjalistycznym funduszu inwestycyjnym otwartym (fundusz) zwołuje się zgromadzenie uczestników w celu wyrażenia zgody na:",
+  "odpowiedzi": {
+   "A": "zmianę statutu funduszu",
+   "B": "zmianę depozytariusza",
+   "C": "emisję obligacji",
+   "D": "przejęcie zarządzania funduszem przez inne towarzystwo funduszy inwestycyjnych"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Zgoda zgromadzenia jest potrzebna m.in. przy przejęciu zarządzania przez inne towarzystwo. Zwykła zmiana statutu lub depozytariusza jej nie wymaga.",
+  "podstawa": "Ustawa o funduszach inwestycyjnych, zgromadzenie uczestników",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 94",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-095",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "typ": "teoria",
+  "tresc": "W cyklu życia inwestora indywidualnego, faza w której inwestorzy znajdują się już na półmetku swojej kariery, spłacili większą część bieżącego zadłużenia i zgromadzili środki na opłacenie rachunków za kształcenie dzieci, a ponadto zarobki przewyższają wydatki i nadwyżka może być zainwestowana w przyszłą emeryturę lub planowanie majątku, nosi nazwę:",
+  "odpowiedzi": {
+   "A": "fazy darowizn",
+   "B": "fazy wydawania",
+   "C": "fazy akumulacji",
+   "D": "fazy konsolidacji"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Połowa kariery i zarobki wyższe od wydatków to faza konsolidacji. Akumulacja jest wcześniej, a wydawanie i darowizny później.",
+  "podstawa": "Cykl życia inwestora",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 95",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-096",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Regulaminem Giełdy Papierów Wartościowych w Warszawie S.A., kurs jednolity określany jest na podstawie następujących rodzajów zleceń maklerskich:",
+  "odpowiedzi": {
+   "A": "1) zleceń LIMIT, 2) zleceń PKC, 3) zleceń PCR",
+   "B": "1) zleceń PCR, 2) zleceń STOP, 3) zleceń PEG",
+   "C": "1) zleceń LIMIT, 2) zleceń STOP",
+   "D": "1) zleceń PEG 2) zleceń PKC"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Kurs jednolity wyznacza się ze zleceń LIMIT, PKC i PCR. PEG działał tylko w notowaniach ciągłych, a STOP czeka na aktywację.",
+  "podstawa": "Regulamin Giełdy, kurs jednolity",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 96",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-097",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości, przepisy tejże ustawy stosuje się między innymi do mających siedzibę na terytorium Rzeczypospolitej Polskiej osób fizycznych, jeżeli przychody netto ze sprzedaży towarów, produktów i operacji finansowych za poprzedni rok obrotowy wyniosły co najmniej równowartość w walucie polskiej 2.000.000 EUR. Równowartość tę wyznacza się, przeliczając wskazaną wielkość w euro na walutę polską po:",
+  "odpowiedzi": {
+   "A": "średnim kursie, ogłoszonym przez Narodowy Bank Polski, na pierwszy dzień roboczy października roku poprzedzającego rok obrotowy",
+   "B": "średnim kursie, ogłoszonym przez Narodowy Bank Polski, na pierwszy dzień listopada roku poprzedzającego rok obrotowy",
+   "C": "średnim kursie uznanym przez Narodowy Bank Polski, na pierwszy dzień sierpnia roku poprzedzającego rok obrotowy",
+   "D": "średnim kursie ogłoszonym przez Europejski Bank Centralny wspólnie z Narodowym Bankiem Polskim, na pierwszy dzień czerwca roku obrotowego"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Kurs do progów to średni kurs NBP z pierwszego dnia roboczego października poprzedniego roku.",
+  "podstawa": "Ustawa o rachunkowości, art. 3 ust. 3",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 97",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Próg 2 000 000 EUR z treści pytania od 2025 r. wynosi 2 500 000 EUR. Zasada kursu się nie zmieniła. Sprawdź kwotę w aktualnej ustawie."
+ },
+ {
+  "id": "knf-2022-10-09-098",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "typ": "teoria",
+  "tresc": "Zgodnie z rozporządzeniem Ministra Finansów w sprawie trybu i warunków postępowania firm inwestycyjnych, banków, o których mowa w art. 70 ust. 2 ustawy o obrocie instrumentami finansowymi, oraz banków powierniczych, regulamin dotyczący usługi wykonywania zleceń nabycia lub zbycia instrumentów finansowych spośród niżej wymienionych określa: I. sposób, tryb oraz zasady przyjmowania i wykonywania zleceń; II. sposób, tryb oraz zasady zawierania transakcji oraz dokonywania rozliczeń z tytułu zawieranych transakcji; III. sposób, tryb oraz zasady kojarzenia przez firmę inwestycyjną dwóch lub więcej podmiotów w celu doprowadzenia do zawarcia transakcji między tymi podmiotami, w przypadku gdy usługa świadczona przez firmę inwestycyjną obejmuje takie czynności; IV. tryb i warunki dokonywania płatności za nabywane instrumenty finansowe.",
+  "odpowiedzi": {
+   "A": "I, II",
+   "B": "IV",
+   "C": "I, II, III, IV",
+   "D": "I, II, IV"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Klucz wskazuje I, II i IV. Kojarzenie podmiotów (III) należy do przyjmowania i przekazywania zleceń, a nie do ich wykonywania.",
+  "podstawa": "Rozporządzenie MF w sprawie trybu i warunków postępowania firm inwestycyjnych",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 98",
+  "trudnosc": 3,
+  "nieaktualne": false,
+  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2022-10-09-099",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "teoria",
+  "tresc": "Akcje spółki RRR notowane są na Giełdzie Papierów Wartościowych w Warszawie S.A. w systemie notowań ciągłych. Kurs zamknięcia na tej sesji wynosił 6,78. Minimalna wielkość zmiany ceny to 0,01. W fazie dogrywki arkusz zleceń przedstawiał się następująco: KUPNO LIMIT SPRZEDAŻ --- 6,90 88 --- 6,80 22 99 6,70 — 11 6,60 --- Wskaż, które z poniższych działań mogą zostać dokonane w fazie dogrywki:",
+  "odpowiedzi": {
+   "A": "modyfikacja limitu ceny kupna z 6,70 na 6,80",
+   "B": "modyfikacja limitu ceny sprzedaży z 6,80 na 6,78",
+   "C": "złożenie zlecenia kupna PCR o wolumenie 50",
+   "D": "złożenie zlecenia sprzedaży PKC o wolumenie 40"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "W dogrywce handluje się tylko po kursie zamknięcia. Wolno więc zmienić limit na 6,78, a PCR, PKC i limit 6,80 są niedozwolone.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), dogrywka",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 99",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-100",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących oceny projektów inwestycyjnych jest nieprawdziwe:",
+  "odpowiedzi": {
+   "A": "konflikt wyboru (ang. conflicting ranking) pojawia się wówczas, gdy analizowane projekty różnią się wielkością niezbędnych nakładów inwestycyjnych (ang. scale problem)",
+   "B": "wykres krańcowego kosztu kapitału MCC (ang. Marginal Cost of Capital) jest malejący, bo przedsiębiorstwo korzysta z coraz droższego kapitału",
+   "C": "jedną z istotnych zalet metody NPV jest to, że przyjmuje realne założenie o poziomie stopy reinwestycji",
+   "D": "konflikt wyboru (ang. conflicting ranking) pojawia się wówczas, gdy analizowane projekty różnią się rozkładem przepływów pieniężnych (ang. timing problem)"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Coraz droższy kapitał oznacza, że krzywa MCC rośnie. Zdanie B samo sobie przeczy.",
+  "podstawa": "Krańcowy koszt kapitału",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 100",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-101",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Obrót instrumentami pochodnymi na GPW",
+  "typ": "teoria",
+  "tresc": "Zgodnie ze specyfikacją zawartą w Szczegółowych Zasadach Obrotu Giełdowego w systemie UTP, instrument OW20R231300 jest:",
+  "odpowiedzi": {
+   "A": "opcją call na WIG20 o terminie wykonania przypadającym w miesiącu czerwcu",
+   "B": "opcją call na WIG20 o terminie wykonania przypadającym w miesiącu lutym",
+   "C": "opcją put na WIG20 o terminie wykonania przypadającym w miesiącu sierpniu",
+   "D": "opcją put na WIG20 o terminie wykonania przypadającym w miesiącu czerwcu"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Dla opcji put litery M-X oznaczają miesiące od stycznia do grudnia. R jest szóste, czyli czerwiec.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), oznaczenia opcji",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 101",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-102",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami finansowymi funkcja agenta emisji jest wymaga w przypadku emisji:",
+  "odpowiedzi": {
+   "A": "obligacji w odniesieniu do których emitent nie zamierza ubiegać się o dopuszczenie do obrotu na rynku regulowanym ani o wprowadzenie do ASO",
+   "B": "akcji w odniesieniu do których emitent nie zamierza ubiegać się o dopuszczenie do obrotu na rynku regulowanym ani o wprowadzenie do ASO",
+   "C": "obligacji w odniesieniu do których emitent zamierza ubiegać się o dopuszczenie do obrotu na rynku regulowanym lub o wprowadzenie do ASO",
+   "D": "akcj i w odniesieniu do których emitent zamierza ubiegać się o dopuszczenie do obrotu na rynku regulowanym lub o wprowadzenie do ASO"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Agent emisji jest potrzebny przy obligacjach, które nie trafią na rynek regulowany ani do ASO. Tam nikt inny nie sprawdziłby emisji.",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 7a",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 102",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-103",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości, zakaz kompensowania odnosi się co do zasady do wartości:",
+  "odpowiedzi": {
+   "A": "wyłącznie tożsamych co do rodzaju aktywów, pasywów i przychodów związanych z nimi",
+   "B": "różnych co do rodzaju aktywów i pasywów, przychodów i kosztów związanych z nimi oraz zysków i strat nadzwyczajnych",
+   "C": "tożsamych co do rodzaju aktywów i pasywów, przychodów i kosztów związanych z nimi oraz zysków i strat nadzwyczajnych",
+   "D": "tożsamych co do rodzaju pasywów, przychodów i kosztów z nimi związanych"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Nie wolno łączyć w jedną kwotę różnych rodzajowo aktywów i pasywów ani przychodów i kosztów. Inaczej sprawozdanie ukryłoby prawdziwy obraz.",
+  "podstawa": "Ustawa o rachunkowości, art. 7 ust. 3",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 103",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-104",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "teoria",
+  "tresc": "Zgodnie ze Szczegółowymi Zasadami Obrotu Giełdowego w systemie UTP, wskaż zdanie nieprawdziwe dotyczące fazy przed zamknięciem w systemie notowań ciągłych:",
+  "odpowiedzi": {
+   "A": "w fazie tej mogą być zawierane transakcje",
+   "B": "w fazie tej mogą być modyfikowane zlecenia",
+   "C": "w fazie tej mogą być anulowane zlecenia",
+   "D": "w fazie tej mogą być składane nowe zlecenia"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "W fazie przed zamknięciem tylko zbiera się, zmienia i anuluje zlecenia. Transakcje zawiera się dopiero w fazie zamknięcia.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), fazy sesji",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 104",
+  "trudnosc": 1,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-105",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami finansowymi spółka prowadząca rynek regulowany ma obowiązek zapewnić: I. koncentrację podaży i popytu na instrumenty finansowe, będące przedmiotem obrotu na danym rynku, w celu kształtowania ich powszechnego kursu; II. upowszechnianie jednolitych informacji o kursach i obrotach instrumentami finansowymi, które są przedmiotem obrotu na danym rynku organizowanym przez tę spółkę; III. sprawny i prawidłowy rozrachunek oraz rozliczanie transakcji zawartych na rynku regulowanym prowadzonym przez tę spółkę, przez zawarcie umowy z podmiotem uprawnionym do dokonywania rozrachunku oraz rozliczania transakcji.",
+  "odpowiedzi": {
+   "A": "I",
+   "B": "I, II",
+   "C": "I, II, III",
+   "D": "II, III"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Rynek ma skupiać popyt i podaż, informować o kursach i zapewnić rozliczenia. Wszystkie punkty są prawdziwe.",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, obowiązki spółki prowadzącej rynek",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 105",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-106",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości, przez zobowiązanie jednostki do wydania aktywów finansowych albo do wymiany instrumentu finansowego z inną jednostką, na niekorzystnych warunkach rozumie się:",
+  "odpowiedzi": {
+   "A": "aktywa netto",
+   "B": "niewymagalne aktywa o charakterze niefinansowym",
+   "C": "straty nadzwyczajne",
+   "D": "zobowiązania finansowe"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Obowiązek wydania aktywów finansowych to zobowiązanie finansowe.",
+  "podstawa": "Ustawa o rachunkowości, art. 3 ust. 1 pkt 27",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 106",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-107",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami w przypadku gdy wymaga tego bezpieczeństwo obrotu na rynku regulowanym lub jest zagrożony interes inwestorów, spółka prowadząca rynek regulowany, na żądanie Komisji Nadzoru Finansowego (dalej: Komisję), wstrzymuje dopuszczenie do obrotu na tym rynku lub rozpoczęcie notowań wskazanymi przez Komisję papierami wartościowymi lub innymi instrumentami finansowymi, na okres nie dłuższy niż:",
+  "odpowiedzi": {
+   "A": "10 dni",
+   "B": "20 dni",
+   "C": "30 dni",
+   "D": "3 miesiące"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Na żądanie KNF rynek wstrzymuje dopuszczenie lub początek notowań najwyżej na 10 dni.",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 20",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 107",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-108",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi łączna wysokość wpłat do funduszu inwestycyjnego otwartego w celu jego utworzenia wynosi nie mniej niż:",
+  "odpowiedzi": {
+   "A": "500.000 PLN",
+   "B": "1.000.000 PLN",
+   "C": "4.000.000 PLN",
+   "D": "10.000.000 PLN"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Do utworzenia FIO potrzeba wpłat co najmniej 4 000 000 zł.",
+  "podstawa": "Ustawa o funduszach inwestycyjnych, art. 15",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 108",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-109",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami finansowymi dokonywanie zmian w statucie spółki prowadzącej rynek regulowany wymaga:",
+  "odpowiedzi": {
+   "A": "zgody ministra właściwego do spraw instytucji finansowych",
+   "B": "zgody Przewodniczącego Komisji Nadzoru Finansowego",
+   "C": "zgody Komisji Nadzoru Finansowego",
+   "D": "żadne z powyższych"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Zmiany statutu wymagają zgody Komisji jako organu, a nie samego Przewodniczącego.",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, spółka prowadząca rynek",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 109",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-110",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obligacjach spółka może, o ile jej statut tak stanowi, emitować obligacje uprawniające do objęcia akcji emitowanych przez spółkę w zamian za te obligacje. Obligacje te zwane są obligacjami:",
+  "odpowiedzi": {
+   "A": "zamiennymi",
+   "B": "akcyjnymi",
+   "C": "z prawem pierwszeństwa",
+   "D": "partycypacyjnymi"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Zamiana obligacji na akcje spółki to obligacje zamienne. Prawo pierwszeństwa pozwala objąć akcje obok obligacji, a nie w zamian.",
+  "podstawa": "Ustawa o obligacjach, art. 19",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 110",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-111",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Opcje",
+  "typ": "obliczenia",
+  "tresc": "Jeżeli cena instrumentu bazowego wynosiła przed zmianą 45,00 PLN, to ile wynosi cena tego samego instrumentu bazowego po zmianie, jeżeli cena opcji na ten instrument bazowy spadła w tym samym czasie z poziomu 5,16 PLN do poziomu 3,40 PLN, przy czym współczynnik delta tej opcji równy jest -0,44?",
+  "odpowiedzi": {
+   "A": "41,00 PLN",
+   "B": "45,25 PLN",
+   "C": "49,00 PLN",
+   "D": "49,25 PLN"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Zmiana instrumentu = (3,40 − 5,16) / (−0,44) = +4,00. Nowa cena = 45 + 4 = 49,00 PLN.",
+  "podstawa": "Współczynnik delta",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 111",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-112",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Metody wyceny przedsiębiorstw",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących metod wyceny przedsiębiorstw jest nieprawdziwe:",
+  "odpowiedzi": {
+   "A": "metody porównawcze (metody mnożnikowe) są najczęściej stosowanymi i najprostszymi w rozumowaniu metodami wyceny przedsiębiorstw",
+   "B": "metoda anglosaksońska (ang. Anglo-Saxon Method) należy do grona metod bazujących na wycenie wartości goodwill",
+   "C": "metoda Equity Cash Flow określa wartość fundamentalną kapitału własnego w przedsiębiorstwie",
+   "D": "do najistotniejszych nurtów w ewolucji metod wyceny przedsiębiorstwa należą nurty dochodowy i mnożnikowy"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Według klucza zdanie D jest nieprawdziwe: w rozwoju wyceny wyróżnia się przede wszystkim nurt majątkowy i dochodowy. Mnożniki są metodą porównawczą.",
+  "podstawa": "Metody wyceny przedsiębiorstw",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 112",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2022-10-09-113",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości, odpisy aktualizujące wartość rzeczowych składników aktywów obrotowych dokonane w związku z utratą ich wartości oraz wynikające z wyceny według cen sprzedaży netto zamiast według cen nabycia, albo zakupu, albo kosztów wytworzenia - zalicza się do:",
+  "odpowiedzi": {
+   "A": "strat nadzwyczajnych",
+   "B": "pozostałych przychodów operacyjnych",
+   "C": "pozostałych kosztów operacyjnych",
+   "D": "zysków nadzwyczajnych"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Utrata wartości zapasów obciąża pozostałe koszty operacyjne.",
+  "podstawa": "Ustawa o rachunkowości, art. 34 ust. 5",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 113",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-114",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami finansowymi uchwałę w sprawie dopuszczenia instrumentów finansowych do obrotu na rynku regulowanym zarząd spółki prowadzącej rynek regulowany podejmuje w terminie:",
+  "odpowiedzi": {
+   "A": "3 dni od dnia złożenia wniosku",
+   "B": "7 dni od dnia złożenia wniosku",
+   "C": "14 dni od dnia złożenia wniosku",
+   "D": "miesiąca od dnia złożenia wniosku"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Zarząd rynku ma na decyzję 14 dni od złożenia wniosku.",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, dopuszczenie do obrotu",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 114",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-115",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "obliczenia",
+  "tresc": "Akcje spółki KKK notowane są na Giełdzie Papierów Wartościowych w Warszawie S.A. w systemie kursu jednolitego z dwukrotnym określaniem kursu. Pierwszy kurs jednolity z dzisiejszej sesji wyniósł 3,680. Minimalna wielkość zmiany ceny wynosi 0,002. W fazie przed otwarciem (przed określeniem drugiego kursu jednolitego z dzisiejszej sesji) do pustego arkusza zleceń wpłynęły następujące zlecenia: • zlecenie kupna 85 akcji z limitem 3,678; • zlecenie kupna 25 akcji z limitem 3,720; • zlecenie sprzedaży 110 akcji z limitem 3,676. Proszę wskazać drugi kurs jednolity z dzisiejszej sesji (nie obowiązują ograniczenia wahań kursów):",
+  "odpowiedzi": {
+   "A": "3,720",
+   "B": "3,678",
+   "C": "3,676",
+   "D": "3,680"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Przy 3,676 i 3,678 kupno i sprzedaż wynoszą po 110. Bliżej kursu odniesienia 3,680 leży 3,678. Przy 3,680 obrót spadłby do 25.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), kurs jednolity",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 115",
+  "trudnosc": 3,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2022-10-09-116",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących strategii zarządzania portfelem akcji jest nieprawdziwe:",
+  "odpowiedzi": {
+   "A": "głównym zadaniem instrumentów pochodnych przy konstruowaniu efektywnego portfela akcji jest ograniczanie systematycznego i specyficznego ryzyka",
+   "B": "ryzyko systematyczne portfela akcji nie jest wrażliwe na zmiany wartości indeksu giełdowego i jest mierzone współczynnikiem Beta",
+   "C": "aktywne zarządzanie portfelem akcji jest próbą skonstruowania portfela ryzykownych inwestycji, które jednakże w dość krótkim czasie są w stanie wygenerować ponadprzeciętną stopę zwrotu",
+   "D": "w rzeczywistości istnieją także pasywne portfele inwestycyjne, które w żaden sposób nie są związane z indeksami giełdowymi"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Beta mierzy właśnie wrażliwość na indeks. Zdanie B zaprzecza definicji ryzyka systematycznego.",
+  "podstawa": "Strategie zarządzania portfelem akcji",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 116",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-117",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Model Sharpe'a i CAPM",
+  "typ": "obliczenia",
+  "tresc": "Oczekiwany zwrot z akcji spółki GJ równy jest 7,67%, podczas gdy zwrot z portfela rynkowego kształtuje się na poziomie 7,49%. Ile wynosi stopa wolna od ryzyka, jeżeli kowariancja pomiędzy zwrotami z akcji spółki RD a zwrotami z portfela rynkowego wynosi 0,063 natomiast wariancja zwrotów z portfela rynkowego równa jest 0,049?",
+  "odpowiedzi": {
+   "A": "6,86%",
+   "B": "7,00%",
+   "C": "8,12%",
+   "D": "8,30%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Beta = 0,063 / 0,049 = 1,2857. rf = (1,2857 × 7,49 − 7,67) / 0,2857 = 6,86%.",
+  "podstawa": "CAPM i współczynnik beta",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 117",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-118",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "obliczenia",
+  "tresc": "Jeżeli inwestor zainwestuje w chwili obecnej 525.000 PLN w lokatę bankową z kwartalną kapitalizacją odsetek, to jaką roczną stopą procentową powinna być ta lokata oprocentowana, żeby inwestor uzyskał wieczny kwartalny przepływ gotówki w wysokości 10.605 PLN?",
+  "odpowiedzi": {
+   "A": "2,02%",
+   "B": "2,20%",
+   "C": "8,08%",
+   "D": "8,80%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Stopa za kwartał = 10 605 / 525 000 = 2,02%. Rocznie 4 × 2,02% = 8,08%.",
+  "podstawa": "Matematyka finansowa: renta wieczysta",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 118",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-119",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących wartości przyszłej renty jest nieprawdziwe:",
+  "odpowiedzi": {
+   "A": "im mniejsza liczba rent, tym niższa wartość przyszła renty",
+   "B": "im niższa stopa procentowa, tym niższa wartość przyszła renty",
+   "C": "im niższa wielkość renty, tym wyższa wartość przyszła renty",
+   "D": "wartość przyszła renty płatnej z góry jest równa wartości przyszłej renty płatnej z dołu pomnożonej przez czynnik równy 1 plus stopa procentowa"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Niższa rata to niższa wartość przyszła. Zdanie C mówi odwrotnie.",
+  "podstawa": "Matematyka finansowa: wartość przyszła renty",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 119",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2022-10-09-120",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "teoria",
+  "tresc": "Inwestor, który zainwestował w strategię short strip (używając minimalnej liczby naturalnej instrumentów niezbędnych do zbudowania tej strategii, przy czym wszystkie instrumenty wchodzące w skład tej strategii miały taką samą cenę wykonania), postanowił dodatkowo zająć długą pozycję w opcji kupna (long call) z taką samą ceną wykonania jak dotychczas posiadane instrumenty oraz długą pozycję w opcji sprzedaży (long put) z wyższą ceną wykonania jak dotychczas posiadane instrumenty, przy czym wszystkie pozostałe istotne parametry instrumentów, o które wzbogacił się portfel inwestora, są identyczne jak instrumentów wchodzących w skład strategii short strip inwestora. Jaką strategię uzyskał inwestor wskutek powyższej transakcji?",
+  "odpowiedzi": {
+   "A": "strategia bear put spread",
+   "B": "strategia put ratio spread",
+   "C": "strategia put ratio backspread",
+   "D": "strategia synthetic long put"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Short strip to jedna wystawiona call i dwie wystawione put. Kupiona call znosi wystawioną. Zostają dwie wystawione put i kupiona put z wyższą ceną, czyli put ratio spread.",
+  "podstawa": "Strategie opcyjne: put ratio spread",
+  "zrodlo": "KNF, egzamin 2022-10-09, pytanie 120",
+  "trudnosc": 3,
+  "nieaktualne": false
+ }
+]

@@ -1,0 +1,154 @@
+[
+ {
+  "id": "f-matematyka-finansowa-001",
+  "dzial": "Matematyka finansowa",
+  "temat": "Procent i kapitalizacja",
+  "przod": "Stopa **nominalna** a **efektywna**: która jest wyższa przy kapitalizacji częstszej niż raz w roku?",
+  "tyl": "**Efektywna** (przy dodatniej stopie).",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-matematyka-finansowa-002",
+  "dzial": "Matematyka finansowa",
+  "temat": "Stopy zwrotu i dyskonto",
+  "przod": "Która średnia stopa zwrotu pokazuje rzeczywisty wzrost kapitału w czasie?",
+  "tyl": "**Geometryczna**. Nigdy nie przewyższa arytmetycznej.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-matematyka-finansowa-003",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "przod": "Renta **z góry** a **z dołu**: która jest więcej warta (przy dodatniej stopie)?",
+  "tyl": "**Z góry**, bo płatności przychodzą wcześniej.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-matematyka-finansowa-004",
+  "dzial": "Matematyka finansowa",
+  "temat": "Kredyty",
+  "przod": "Raty **malejące** a **równe**: przy których suma odsetek jest niższa?",
+  "tyl": "Przy **malejących** (równe raty kapitałowe).",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-matematyka-finansowa-005",
+  "dzial": "Matematyka finansowa",
+  "temat": "Kredyty",
+  "przod": "Rata równa: co dzieje się z częścią kapitałową w kolejnych ratach?",
+  "tyl": "**Rośnie**, a część odsetkowa maleje.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-matematyka-finansowa-006",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "przod": "Kiedy projekt przyjmuje się według **NPV**?",
+  "tyl": "Gdy NPV jest **dodatnie**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-matematyka-finansowa-007",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "przod": "Czym jest **IRR**?",
+  "tyl": "Stopą, przy której **NPV równa się zero**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-matematyka-finansowa-008",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "przod": "NPV i IRR wskazują różne projekty wykluczające się. Którym kryterium się kierować?",
+  "tyl": "**NPV**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-matematyka-finansowa-009",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "przod": "Kiedy IRR może mieć **kilka wartości**?",
+  "tyl": "Gdy przepływy zmieniają znak **więcej niż raz**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-matematyka-finansowa-010",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "przod": "Czego nie uwzględnia **prosty okres zwrotu**?",
+  "tyl": "**Wartości pieniądza w czasie** i przepływów po okresie zwrotu.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-matematyka-finansowa-011",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "przod": "Kiedy **indeks rentowności** wskazuje opłacalny projekt?",
+  "tyl": "Gdy jest **większy od 1**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-matematyka-finansowa-012",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "przod": "Jakiej opcji odpowiada prawo do **odroczenia** projektu?",
+  "tyl": "**Amerykańskiemu call**. Ceną wykonania jest nakład.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-matematyka-finansowa-013",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "przod": "Jakiej opcji odpowiada prawo do **porzucenia** projektu?",
+  "tyl": "Opcji **put**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-matematyka-finansowa-014",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "przod": "Co jest **instrumentem bazowym** opcji realnej?",
+  "tyl": "**Wartość bieżąca wpływów** z projektu, a nie NPV.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-matematyka-finansowa-015",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "przod": "Jak **niepewność** wpływa na wartość opcji realnej?",
+  "tyl": "**Podnosi** ją.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-matematyka-finansowa-016",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "przod": "Dwie przyczyny **konfliktu NPV i IRR**?",
+  "tyl": "Różna **skala** i różne **rozłożenie wpływów w czasie**. Decyduje **NPV**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-matematyka-finansowa-017",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "przod": "Co wyznacza przecięcie **IOS i MCC**?",
+  "tyl": "**Optymalny budżet kapitałowy**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-matematyka-finansowa-018",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "przod": "Racjonowanie kapitału **miękkie** a **twarde**?",
+  "tyl": "Miękkie: limit **wewnętrzny**. Twarde: brak kapitału **z zewnątrz**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-matematyka-finansowa-019",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "przod": "Na czym polega metoda **równoważnika pewności**?",
+  "tyl": "Zmniejszamy **przepływy**, a dyskontujemy stopą **wolną od ryzyka**.",
+  "zrodlo": "teoria finansów"
+ }
+]

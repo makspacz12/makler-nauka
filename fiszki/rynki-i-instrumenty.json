@@ -1,0 +1,162 @@
+[
+ {
+  "id": "f-rynki-i-instrumenty-001",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "przod": "Rynek **pierwotny** a **wtórny**: kto dostaje pieniądze?",
+  "tyl": "Na pierwotnym **emitent**, na wtórnym **inny inwestor**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-rynki-i-instrumenty-002",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "przod": "Rynek kierowany **zleceniami** a kierowany **cenami**?",
+  "tyl": "Zleceniami: arkusz zleceń inwestorów. Cenami: kwotowania **dealerów**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-rynki-i-instrumenty-003",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "przod": "Trzy wymiary **płynności** rynku?",
+  "tyl": "**Szerokość** (spread), **głębokość**, **odporność**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-rynki-i-instrumenty-004",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "przod": "**Rozliczenie** a **rozrachunek**?",
+  "tyl": "Rozliczenie ustala zobowiązania. Rozrachunek przenosi papiery i pieniądze.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-rynki-i-instrumenty-005",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "przod": "KDPW a KDPW_CCP: kto rozlicza, a kto prowadzi rozrachunek?",
+  "tyl": "**KDPW_CCP** rozlicza i gwarantuje, **KDPW** prowadzi depozyt i rozrachunek.",
+  "zrodlo": "KDPW"
+ },
+ {
+  "id": "f-rynki-i-instrumenty-006",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "przod": "Jaki cykl rozrachunku akcji obowiązuje na egzaminie w marcu 2027?",
+  "tyl": "**T+2**. Od 11 października 2027 r. będzie T+1.",
+  "zrodlo": "rozporządzenie (UE) 2025/2075"
+ },
+ {
+  "id": "f-rynki-i-instrumenty-007",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "przod": "Co oznacza **DvP**?",
+  "tyl": "Papiery i pieniądze przechodzą **jednocześnie**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-rynki-i-instrumenty-008",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Akcje i prawa z akcji",
+  "przod": "**PDA** a prawo poboru?",
+  "tyl": "Prawo poboru pozwala **objąć** nowe akcje. PDA zastępuje akcje **już objęte**, do czasu rejestracji.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-rynki-i-instrumenty-009",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Akcje i prawa z akcji",
+  "przod": "Sąd odmawia rejestracji podwyższenia kapitału. Ile dostaje posiadacz PDA?",
+  "tyl": "**Cenę emisyjną**, a nie cenę zapłaconą na giełdzie.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-rynki-i-instrumenty-010",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Akcje i prawa z akcji",
+  "przod": "Co dzieje się z niewykorzystanym prawem poboru?",
+  "tyl": "**Wygasa**, a jego wartość przepada.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-rynki-i-instrumenty-011",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Akcje i prawa z akcji",
+  "przod": "Czy split zmienia majątek akcjonariusza?",
+  "tyl": "**Nie**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-rynki-i-instrumenty-012",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Akcje i prawa z akcji",
+  "przod": "Czym jest **akcja niema**?",
+  "tyl": "Akcją **bez prawa głosu**, uprzywilejowaną w dywidendzie.",
+  "zrodlo": "KSH"
+ },
+ {
+  "id": "f-rynki-i-instrumenty-013",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Fundusze i ETF",
+  "przod": "**ETF** a **ETC i ETN**: czym są prawnie?",
+  "tyl": "ETF to **fundusz**. ETC i ETN to instrumenty **dłużne**.",
+  "zrodlo": "GPW"
+ },
+ {
+  "id": "f-rynki-i-instrumenty-014",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Fundusze i ETF",
+  "przod": "ETF lewarowany 2x: jaką zmianę indeksu podwaja?",
+  "tyl": "**Dzienną**. W dłuższym okresie wynik różni się od dwukrotności.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-rynki-i-instrumenty-015",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Fundusze i ETF",
+  "przod": "**Tracking error**: co mierzy?",
+  "tyl": "**Zmienność** różnicy stóp zwrotu funduszu i indeksu.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-rynki-i-instrumenty-016",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Produkty strukturyzowane i warranty",
+  "przod": "Przed czym **nie** chroni „100% ochrony kapitału” w produkcie strukturyzowanym?",
+  "tyl": "Przed **upadłością emitenta** i przed stratą przy sprzedaży przed wykupem.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-rynki-i-instrumenty-017",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Produkty strukturyzowane i warranty",
+  "przod": "Z czego zbudowany jest certyfikat **dyskontowy**?",
+  "tyl": "Instrument bazowy + **short call**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-rynki-i-instrumenty-018",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Produkty strukturyzowane i warranty",
+  "przod": "Z czego zbudowany jest **reverse convertible**?",
+  "tyl": "Obligacja + **short put**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-rynki-i-instrumenty-019",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Produkty strukturyzowane i warranty",
+  "przod": "Kiedy wygasa certyfikat **turbo**?",
+  "tyl": "Po dotknięciu **bariery**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-rynki-i-instrumenty-020",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Produkty strukturyzowane i warranty",
+  "przod": "Warrant **subskrypcyjny** a **opcyjny**: kto emituje?",
+  "tyl": "Subskrypcyjny: **sama spółka**, na nowe akcje. Opcyjny: instytucja finansowa.",
+  "zrodlo": "teoria finansów"
+ }
+]

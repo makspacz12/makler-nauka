@@ -1,0 +1,698 @@
+[
+ {
+  "id": "f-obrot-gieldowy-001",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "przod": "Kto uchwala **Regulamin Giełdy**, a kto **Szczegółowe Zasady Obrotu Giełdowego**?",
+  "tyl": "Regulamin: **Rada Giełdy** na wniosek Zarządu. Szczegółowe Zasady: **Zarząd Giełdy**.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-002",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "przod": "Kto decyduje o **dopuszczeniu** instrumentów do obrotu na GPW?",
+  "tyl": "**Zarząd Giełdy**.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-003",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "przod": "W ile dni Zarząd Giełdy rozpatruje wniosek o dopuszczenie?",
+  "tyl": "W **7 dni** od złożenia kompletnego wniosku.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-004",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "przod": "Do kogo i w jakim terminie odwołuje się emitent od odmowy dopuszczenia?",
+  "tyl": "Do **Rady Giełdy**, w **5 dni sesyjnych** od doręczenia uchwały.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-005",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "przod": "Minimalna kapitalizacja akcji **nienotowanych wcześniej**?",
+  "tyl": "**60 mln zł** lub **15 mln euro**.",
+  "zrodlo": "§ 3 Regulaminu Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-006",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "przod": "Minimalna kapitalizacja akcji notowanych już co najmniej **6 miesięcy** gdzie indziej?",
+  "tyl": "**48 mln zł** lub **12 mln euro**.",
+  "zrodlo": "§ 3 Regulaminu Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-007",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "przod": "Warunek **rozproszenia** przy dopuszczeniu akcji do obrotu na GPW?",
+  "tyl": "U akcjonariuszy poniżej 5% głosów: co najmniej **15%** akcji **oraz** 100 000 akcji o wartości 4 mln zł lub 1 mln euro.",
+  "zrodlo": "§ 3 Regulaminu Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-008",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "przod": "Po jakim czasie można ponowić wniosek o dopuszczenie tych samych instrumentów?",
+  "tyl": "Najwcześniej po **6 miesiącach**.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-009",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "przod": "KNF żąda **zawieszenia** obrotu. Zarząd Giełdy może czy musi zawiesić?",
+  "tyl": "**Musi**.",
+  "zrodlo": "§ 30 Regulaminu Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-010",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "przod": "Zbywalność instrumentu stała się ograniczona. Zarząd Giełdy może czy musi go wykluczyć?",
+  "tyl": "**Musi**.",
+  "zrodlo": "§ 31 Regulaminu Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-011",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "przod": "Brak transakcji przez 3 miesiące: wykluczenie obowiązkowe czy możliwe?",
+  "tyl": "**Możliwe**.",
+  "zrodlo": "§ 31 Regulaminu Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-012",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "przod": "Kto uchwala zasady **ładu korporacyjnego** na GPW i jak działają?",
+  "tyl": "**Rada Giełdy** na wniosek Zarządu. Zasada **„stosuj lub wyjaśnij”**.",
+  "zrodlo": "§ 29 Regulaminu Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-013",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "przod": "W jakich granicach mieści się **kara pieniężna** Zarządu Giełdy?",
+  "tyl": "Od **1 000 do 100 000 zł**.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-014",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "przod": "Do kogo odwołuje się ukarany przez Zarząd Giełdy i w jakim terminie?",
+  "tyl": "Do **Sądu Giełdowego**, w **14 dni**.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-015",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "przod": "Kto jest **stroną** transakcji giełdowej?",
+  "tyl": "**Członek giełdy**, a nie klient domu maklerskiego.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-016",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "przod": "W jakim terminie Zarząd rozpatruje wniosek o dopuszczenie **członka giełdy** do działania?",
+  "tyl": "W **14 dni sesyjnych** od kompletu dokumentów.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-017",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "przod": "Na jak długo najwyżej zawiesza się członka giełdy?",
+  "tyl": "Na **3 miesiące**.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-018",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "przod": "Kto nadaje **honorowe członkostwo** giełdy?",
+  "tyl": "**Rada Giełdy** na wniosek Zarządu.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-019",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "przod": "Z kim umowę podpisuje **animator rynku**, a z kim **animator emitenta**?",
+  "tyl": "Animator rynku z **giełdą**, animator emitenta z **emitentem**.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-020",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "przod": "Dla ilu członków giełdy może pracować **makler nadzorujący**?",
+  "tyl": "Dla **jednego**.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-021",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "przod": "Czym **dostęp sponsorowany** różni się od **dostępu bezpośredniego (DMA)**?",
+  "tyl": "Sponsorowany omija infrastrukturę członka giełdy i wymaga **zgody giełdy**.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-022",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "przod": "Kiedy transakcja giełdowa jest zawarta?",
+  "tyl": "Z chwilą **zapisu w systemie informatycznym giełdy**.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-023",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "przod": "Jak realizuje się zlecenie **PKC**?",
+  "tyl": "Po **kolejnych najlepszych cenach** przeciwnych, aż do wyczerpania. Reszta jest anulowana.",
+  "zrodlo": "SZOG, WATS"
+ },
+ {
+  "id": "f-obrot-gieldowy-024",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "przod": "Jak realizuje się zlecenie **PCR**?",
+  "tyl": "Tylko po **jednej, najlepszej** cenie przeciwnej. Reszta jest anulowana.",
+  "zrodlo": "SZOG, WATS"
+ },
+ {
+  "id": "f-obrot-gieldowy-025",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "przod": "W co zamienia się po aktywacji **STOP Loss**?",
+  "tyl": "W zlecenie **PKC** z ważnością WIA.",
+  "zrodlo": "SZOG, WATS"
+ },
+ {
+  "id": "f-obrot-gieldowy-026",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "przod": "W co zamienia się po aktywacji **STOP Limit**?",
+  "tyl": "W zlecenie **LIMIT**.",
+  "zrodlo": "SZOG, WATS"
+ },
+ {
+  "id": "f-obrot-gieldowy-027",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "przod": "**WIA**: co oznacza?",
+  "tyl": "Wykonaj i anuluj: natychmiast tyle, ile się da, reszta przepada.",
+  "zrodlo": "SZOG, WATS"
+ },
+ {
+  "id": "f-obrot-gieldowy-028",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "przod": "**WLA**: co oznacza?",
+  "tyl": "Wykonaj lub anuluj: natychmiast **w całości albo wcale**.",
+  "zrodlo": "SZOG, WATS"
+ },
+ {
+  "id": "f-obrot-gieldowy-029",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "przod": "**WNF**: co oznacza?",
+  "tyl": "Ważne na najbliższy **fixing**: aukcję otwarcia, zamknięcia lub równoważenie.",
+  "zrodlo": "SZOG, WATS"
+ },
+ {
+  "id": "f-obrot-gieldowy-030",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "przod": "Jakie oznaczenia ważności mają PKC i PCR składane w **aukcji**?",
+  "tyl": "Tylko **WNF** lub **WNZ**. W notowaniach ciągłych także WIA i WLA.",
+  "zrodlo": "SZOG, WATS"
+ },
+ {
+  "id": "f-obrot-gieldowy-031",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "przod": "Jakie są **priorytety** realizacji zleceń?",
+  "tyl": "Najpierw **cena**, potem **czas** przyjęcia.",
+  "zrodlo": "SZOG, WATS"
+ },
+ {
+  "id": "f-obrot-gieldowy-032",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "przod": "Zmniejszenie liczby papierów w zleceniu: czy przepada priorytet czasu?",
+  "tyl": "**Nie**. Przepada przy zwiększeniu liczby, zmianie limitu, limitu aktywacji i wielkości ujawnianej.",
+  "zrodlo": "SZOG, WATS"
+ },
+ {
+  "id": "f-obrot-gieldowy-033",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "przod": "Zlecenie z **wielkością ujawnianą**: gdzie trafia kolejna część?",
+  "tyl": "Na **koniec kolejki** przy danym limicie, z nowym czasem.",
+  "zrodlo": "SZOG, WATS"
+ },
+ {
+  "id": "f-obrot-gieldowy-034",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "przod": "Które zlecenia zniknęły wraz z systemem **WATS**?",
+  "tyl": "Zlecenia **PEG** i warunek minimalnej wielkości wykonania (MWW).",
+  "zrodlo": "zasady obrotu WATS"
+ },
+ {
+  "id": "f-obrot-gieldowy-035",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "przod": "W ile minut składa się wniosek o **anulowanie transakcji** na GPW?",
+  "tyl": "W **15 minut** od pierwszej transakcji.",
+  "zrodlo": "SZOG"
+ },
+ {
+  "id": "f-obrot-gieldowy-036",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "przod": "W jakich godzinach trwa sesja na GPW?",
+  "tyl": "**8.30–17.05**, od poniedziałku do piątku.",
+  "zrodlo": "SZOG, WATS"
+ },
+ {
+  "id": "f-obrot-gieldowy-037",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "przod": "O której zaczynają się notowania ciągłe **akcji**?",
+  "tyl": "O **9.00** (dokładny moment losowy, do 30 sekund później).",
+  "zrodlo": "SZOG, WATS"
+ },
+ {
+  "id": "f-obrot-gieldowy-038",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "przod": "O której zaczynają się notowania ciągłe **kontraktów na indeksy**?",
+  "tyl": "O **8.45**.",
+  "zrodlo": "SZOG, WATS"
+ },
+ {
+  "id": "f-obrot-gieldowy-039",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "przod": "O której zaczynają się notowania ciągłe **ETF**?",
+  "tyl": "O **9.05**.",
+  "zrodlo": "SZOG, WATS"
+ },
+ {
+  "id": "f-obrot-gieldowy-040",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "przod": "Kiedy trwa **aukcja zamknięcia** akcji w notowaniach ciągłych?",
+  "tyl": "**16.50–17.00**.",
+  "zrodlo": "SZOG, WATS"
+ },
+ {
+  "id": "f-obrot-gieldowy-041",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "przod": "Kiedy trwa **dogrywka** akcji w notowaniach ciągłych i po jakim kursie?",
+  "tyl": "**17.00–17.05**, po kursie **zamknięcia**.",
+  "zrodlo": "SZOG, WATS"
+ },
+ {
+  "id": "f-obrot-gieldowy-042",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "przod": "O których godzinach wyznacza się **kurs jednolity** w wariancie dwa razy dziennie?",
+  "tyl": "O **11.00** i **15.00**.",
+  "zrodlo": "SZOG, WATS"
+ },
+ {
+  "id": "f-obrot-gieldowy-043",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "przod": "Po jakim kursie zawiera się transakcja w notowaniach ciągłych?",
+  "tyl": "Po limicie zlecenia, które **już czekało** w arkuszu.",
+  "zrodlo": "SZOG"
+ },
+ {
+  "id": "f-obrot-gieldowy-044",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "przod": "Trzy kryteria wyznaczania kursu w aukcji, po kolei?",
+  "tyl": "1. Największy **wolumen**. 2. Najmniejsza **różnica** kupna i sprzedaży. 3. Najbliżej **kursu odniesienia**.",
+  "zrodlo": "SZOG"
+ },
+ {
+  "id": "f-obrot-gieldowy-045",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "przod": "Kto rozstrzyga spory o przebieg sesji i czy można się odwołać?",
+  "tyl": "**Przewodniczący sesji**. Odwołania nie ma.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-046",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "przod": "Widełki **statyczne** a **dynamiczne**: wobec czego są liczone?",
+  "tyl": "Statyczne wobec **kursu odniesienia**, dynamiczne wobec **ostatniej transakcji**.",
+  "zrodlo": "SZOG"
+ },
+ {
+  "id": "f-obrot-gieldowy-047",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "przod": "Widełki dla akcji z **WIG20** (kurs od 0,20 zł)?",
+  "tyl": "Statyczne **10%**, dynamiczne **3%**.",
+  "zrodlo": "SZOG, stan 22.12.2026; przed egzaminem sprawdź tabelę GPW"
+ },
+ {
+  "id": "f-obrot-gieldowy-048",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "przod": "Ile trwa równoważenie **statyczne** dla akcji z WIG20?",
+  "tyl": "**60 sekund**. Dla mWIG40 120 s, dla pozostałych akcji 300 s.",
+  "zrodlo": "SZOG, stan 22.12.2026; przed egzaminem sprawdź tabelę GPW"
+ },
+ {
+  "id": "f-obrot-gieldowy-049",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "przod": "Co to jest **TKO**?",
+  "tyl": "**Teoretyczny kurs otwarcia**, podawany w czasie aukcji.",
+  "zrodlo": "SZOG"
+ },
+ {
+  "id": "f-obrot-gieldowy-050",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Transakcje pakietowe i szczególne",
+  "przod": "Trzy warunki zgodności zleceń w **transakcji pakietowej**?",
+  "tyl": "Ta sama **liczba**, ta sama **cena**, ta sama **data rozliczenia**.",
+  "zrodlo": "§ 155 Regulaminu Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-051",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Transakcje pakietowe i szczególne",
+  "przod": "Odchylenie ceny **pakietu akcji** w czasie sesji i poza nią?",
+  "tyl": "W czasie sesji do **10%**, poza sesją do **40%**.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-052",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Transakcje pakietowe i szczególne",
+  "przod": "Odchylenie ceny pakietu papierów **dłużnych**?",
+  "tyl": "Do **10%**, w sesji i poza nią.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-053",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Transakcje pakietowe i szczególne",
+  "przod": "Czy transakcja pakietowa wpływa na kurs zamknięcia lub indeks?",
+  "tyl": "**Nie**.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-054",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Transakcje pakietowe i szczególne",
+  "przod": "Czy na GPW działają jeszcze transakcje **odkupu i odsprzedaży**?",
+  "tyl": "**Nie**, przepisy są uchylone. Służyły prawidłowemu rozliczeniu, gdy pojawił się błąd.",
+  "zrodlo": "§ 161–163 Regulaminu Giełdy (uchylone)"
+ },
+ {
+  "id": "f-obrot-gieldowy-055",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Transakcje pakietowe i szczególne",
+  "przod": "Kiedy po raz ostatni notuje się **prawa poboru**?",
+  "tyl": "Na **trzeciej sesji** przed końcem zapisów.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-056",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Obrót instrumentami pochodnymi na GPW",
+  "przod": "Kto ustala **depozyty zabezpieczające** dla kontraktów?",
+  "tyl": "**KDPW_CCP**. Standard kontraktu ustala Zarząd Giełdy.",
+  "zrodlo": "Regulamin Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-057",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Obrót instrumentami pochodnymi na GPW",
+  "przod": "Mnożnik **kontraktu** na WIG20 i **opcji** na WIG20?",
+  "tyl": "Kontrakt **20 zł**, opcja **10 zł** za punkt.",
+  "zrodlo": "standardy GPW"
+ },
+ {
+  "id": "f-obrot-gieldowy-058",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Obrót instrumentami pochodnymi na GPW",
+  "przod": "Kiedy wygasają kontrakty i opcje na WIG20?",
+  "tyl": "W **trzeci piątek** miesiąca wykonania.",
+  "zrodlo": "standardy GPW"
+ },
+ {
+  "id": "f-obrot-gieldowy-059",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Obrót instrumentami pochodnymi na GPW",
+  "przod": "Czy zwykła dywidenda powoduje korektę kontraktu na akcje?",
+  "tyl": "**Nie**. Korektę powoduje m.in. dywidenda **nadzwyczajna**, split i prawo poboru.",
+  "zrodlo": "standardy GPW"
+ },
+ {
+  "id": "f-obrot-gieldowy-060",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Obrót instrumentami pochodnymi na GPW",
+  "przod": "Który indeks jest **dochodowy**: WIG czy WIG20?",
+  "tyl": "**WIG**. WIG20 jest cenowy.",
+  "zrodlo": "GPW"
+ },
+ {
+  "id": "f-obrot-gieldowy-061",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Obrót instrumentami pochodnymi na GPW",
+  "przod": "Najwyższa opłata giełdowa od zlecenia na **akcje**?",
+  "tyl": "**880 zł** (stan na 5.10.2026).",
+  "zrodlo": "zał. 1 do Regulaminu Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-062",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "BondSpot i rynki pozagiełdowe",
+  "przod": "Minimalna transakcja na **rynku regulowanym BondSpot**?",
+  "tyl": "**100 000 zł** wartości nominalnej.",
+  "zrodlo": "Regulamin BondSpot"
+ },
+ {
+  "id": "f-obrot-gieldowy-063",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "BondSpot i rynki pozagiełdowe",
+  "przod": "O ile cena na rynku regulowanym BondSpot może odbiegać od ceny odniesienia?",
+  "tyl": "O najwyżej **15 punktów procentowych**.",
+  "zrodlo": "Regulamin BondSpot"
+ },
+ {
+  "id": "f-obrot-gieldowy-064",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "BondSpot i rynki pozagiełdowe",
+  "przod": "W ile minut można wnosić o anulowanie transakcji na BondSpot?",
+  "tyl": "W **180 minut** od zawarcia. Na GPW w 15 minut.",
+  "zrodlo": "Regulamin BondSpot"
+ },
+ {
+  "id": "f-obrot-gieldowy-065",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "BondSpot i rynki pozagiełdowe",
+  "przod": "Kto rozstrzyga spory majątkowe na BondSpot?",
+  "tyl": "**Sąd polubowny**.",
+  "zrodlo": "Regulamin BondSpot"
+ },
+ {
+  "id": "f-obrot-gieldowy-066",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "BondSpot i rynki pozagiełdowe",
+  "przod": "Kto handluje na **Treasury BondSpot Poland**?",
+  "tyl": "**Banki i instytucje** (rynek hurtowy obligacji skarbowych).",
+  "zrodlo": "Treasury BondSpot Poland Market Rules"
+ },
+ {
+  "id": "f-obrot-gieldowy-067",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "BondSpot i rynki pozagiełdowe",
+  "przod": "**NewConnect**: rynek regulowany czy ASO?",
+  "tyl": "**ASO**.",
+  "zrodlo": "GPW"
+ },
+ {
+  "id": "f-obrot-gieldowy-068",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "BondSpot i rynki pozagiełdowe",
+  "przod": "Co to jest **repo**?",
+  "tyl": "Sprzedaż papierów z jednoczesnym zobowiązaniem do ich **odkupu** po ustalonej cenie.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-obrot-gieldowy-069",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "przod": "Kurs jednolity wyznaczany **raz**: w które dni i o której?",
+  "tyl": "Tylko **w środy** o **11.00**. W pozostałe dni można składać zlecenia, ale transakcji nie ma.",
+  "zrodlo": "SZOG, stan 22.12.2026"
+ },
+ {
+  "id": "f-obrot-gieldowy-070",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "przod": "Co dzieje się z częścią zlecenia, która wyszłaby **poza widełki**?",
+  "tyl": "Czeka w arkuszu podczas **równoważenia**. Reszta realizuje się w dozwolonych granicach.",
+  "zrodlo": "SZOG, stan 22.12.2026"
+ },
+ {
+  "id": "f-obrot-gieldowy-071",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "przod": "Kto kończy równoważenie **dodatkowe**?",
+  "tyl": "**Przewodniczący sesji**.",
+  "zrodlo": "SZOG, stan 22.12.2026"
+ },
+ {
+  "id": "f-obrot-gieldowy-072",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "przod": "Czy ETF, kontrakty i opcje mają etap **podstawowy** równoważenia statycznego?",
+  "tyl": "**Nie**. Od razu decyduje przewodniczący sesji.",
+  "zrodlo": "SZOG, stan 22.12.2026"
+ },
+ {
+  "id": "f-obrot-gieldowy-073",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "przod": "Jakie widełki obowiązują w systemie **kursu jednolitego**?",
+  "tyl": "Wyłącznie **statyczne**.",
+  "zrodlo": "SZOG, stan 22.12.2026"
+ },
+ {
+  "id": "f-obrot-gieldowy-074",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Transakcje pakietowe i szczególne",
+  "przod": "Odchylenie ceny pakietu **ETF** w czasie sesji?",
+  "tyl": "Do **2%** od ostatniego kursu. Poza sesją takich pakietów nie ma.",
+  "zrodlo": "SZOG, stan 22.12.2026"
+ },
+ {
+  "id": "f-obrot-gieldowy-075",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Transakcje pakietowe i szczególne",
+  "przod": "Minimalna wartość pakietu **ETF**?",
+  "tyl": "**15 mln zł**.",
+  "zrodlo": "SZOG, stan 22.12.2026"
+ },
+ {
+  "id": "f-obrot-gieldowy-076",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Transakcje pakietowe i szczególne",
+  "przod": "W ile dni najpóźniej rozlicza się pakiet akcji?",
+  "tyl": "W **30 dni** od zawarcia.",
+  "zrodlo": "SZOG, stan 22.12.2026"
+ },
+ {
+  "id": "f-obrot-gieldowy-077",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Transakcje pakietowe i szczególne",
+  "przod": "Czy na GPW działają jeszcze transakcje **redystrybucyjne**?",
+  "tyl": "**Nie**, przepisy są uchylone.",
+  "zrodlo": "§ 157–158 Regulaminu Giełdy (uchylone)"
+ },
+ {
+  "id": "f-obrot-gieldowy-078",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "przod": "Najdłuższa ważność zleceń **WDD** i **WDA**?",
+  "tyl": "**365 dni**.",
+  "zrodlo": "SZOG, stan 22.12.2026"
+ },
+ {
+  "id": "f-obrot-gieldowy-079",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "przod": "Minimalna wartość zlecenia z **wielkością ujawnianą**?",
+  "tyl": "**50 000 zł**.",
+  "zrodlo": "SZOG, stan 22.12.2026"
+ },
+ {
+  "id": "f-obrot-gieldowy-080",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "przod": "W jakich fazach można składać zlecenia **WIA** i **WLA**?",
+  "tyl": "Tylko w **notowaniach ciągłych** i **dogrywce**.",
+  "zrodlo": "SZOG, stan 22.12.2026"
+ },
+ {
+  "id": "f-obrot-gieldowy-081",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "przod": "Spółka nie wprowadziła **nowej emisji** w 6 miesięcy. Co musi zrobić?",
+  "tyl": "Podać publicznie **przyczyny**.",
+  "zrodlo": "§ 24 Regulaminu Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-082",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "przod": "Kto składa wniosek o wprowadzenie **obligacji Skarbu Państwa**?",
+  "tyl": "**Minister Finansów**. Uchwała o dopuszczeniu nie jest potrzebna.",
+  "zrodlo": "§ 25 Regulaminu Giełdy, SZOG"
+ },
+ {
+  "id": "f-obrot-gieldowy-083",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "przod": "Kiedy makler nadzorujący znika z listy za **bezczynność**?",
+  "tyl": "Gdy nie wykonuje obowiązków **dłużej niż rok**.",
+  "zrodlo": "§ 99 Regulaminu Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-084",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "przod": "Kto zawiesza **przyjmowanie zleceń** członka giełdy?",
+  "tyl": "**Zarząd Giełdy lub przewodniczący sesji**.",
+  "zrodlo": "§ 105 Regulaminu Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-085",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "przod": "Ile czasu jest na **sprzeciw do karty umowy**?",
+  "tyl": "**30 minut** od zawarcia transakcji.",
+  "zrodlo": "§ 101 SZOG"
+ },
+ {
+  "id": "f-obrot-gieldowy-086",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Obrót instrumentami pochodnymi na GPW",
+  "przod": "Kto składa wniosek o wprowadzenie **instrumentu pochodnego** na GPW?",
+  "tyl": "**Nikt**. Wprowadza go sam **Zarząd Giełdy**.",
+  "zrodlo": "§ 48 Regulaminu Giełdy"
+ },
+ {
+  "id": "f-obrot-gieldowy-087",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "przod": "Ile czasu ma animator na odpowiedź na **Zapytanie o Realizację (ZOR)** i co, gdy milczy?",
+  "tyl": "**2 sekundy**. Gdy milczy, zlecenia i tak się kojarzy. Gdy anuluje zlecenie, obrót się zawiesza.",
+  "zrodlo": "SZOG, instrumenty strukturyzowane"
+ }
+]

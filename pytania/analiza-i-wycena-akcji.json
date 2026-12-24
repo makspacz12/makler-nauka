@@ -1,0 +1,667 @@
+[
+ {
+  "id": "analiza-i-wycena-akcji-001",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "typ": "obliczenia",
+  "tresc": "Aktywa obrotowe wynoszą 900 tys. zł, w tym zapasy 300 tys. zł i środki pieniężne 120 tys. zł. Zobowiązania krótkoterminowe to 500 tys. zł. Wskaźnik płynności szybkiej wynosi:",
+  "odpowiedzi": {
+   "A": "1,20",
+   "B": "0,24",
+   "C": "0,96",
+   "D": "1,80"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$(900-300)/500$. 1,80 to płynność bieżąca, a 0,24 gotówkowa.",
+  "podstawa": "Zakres KNF 6.1.3.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-002",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "typ": "obliczenia",
+  "tresc": "Okres zapasów wynosi 60 dni, inkasa należności 45 dni, a płatności zobowiązań 35 dni. Cykl konwersji gotówki trwa:",
+  "odpowiedzi": {
+   "A": "70 dni",
+   "B": "140 dni",
+   "C": "20 dni",
+   "D": "50 dni"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$60+45-35=70$.",
+  "podstawa": "Zakres KNF 6.1.3.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-003",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "typ": "obliczenia",
+  "tresc": "Przychody spółki to 14 600 tys. zł, a średni stan należności 1 800 tys. zł. Okres inkasa przy 365 dniach wynosi:",
+  "odpowiedzi": {
+   "A": "45 dni",
+   "B": "37 dni",
+   "C": "50 dni",
+   "D": "8 dni"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Obrót: $14\\,600/1\\,800=8{,}11$. Okres: $365/8{,}11=45$ dni.",
+  "podstawa": "Zakres KNF 6.1.3.2.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-004",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "typ": "obliczenia",
+  "tresc": "Marża netto wynosi 5%, obrót aktywów 1,6, a wskaźnik długu do aktywów 0,5. ROE wynosi:",
+  "odpowiedzi": {
+   "A": "8,00%",
+   "B": "4,00%",
+   "C": "12,00%",
+   "D": "16,00%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$ROA=5\\%\\cdot1{,}6=8\\%$. Mnożnik kapitałowy: $1/(1-0{,}5)=2$. $ROE=16\\%$.",
+  "podstawa": "Zakres KNF 6.1.3.8",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-005",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "typ": "teoria",
+  "tresc": "Spółka ma wskaźnik płynności bieżącej 1,5. Kupno zapasów na kredyt kupiecki spowoduje, że wskaźnik ten:",
+  "odpowiedzi": {
+   "A": "spadnie do zera",
+   "B": "nie zmieni się",
+   "C": "wzrośnie",
+   "D": "spadnie"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Licznik i mianownik rosną o tę samą kwotę. Gdy wskaźnik przekracza 1, przesuwa go to w stronę 1, czyli w dół.",
+  "podstawa": "Zakres KNF 6.1.3.1.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-006",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "typ": "teoria",
+  "tresc": "Który układ przepływów (operacyjne, inwestycyjne, finansowe) jest typowy dla dojrzałej firmy, która sama finansuje inwestycje i spłaca dług?",
+  "odpowiedzi": {
+   "A": "+, −, −",
+   "B": "−, −, +",
+   "C": "+, +, +",
+   "D": "−, +, −"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Nadwyżka z działalności operacyjnej pokrywa inwestycje i spłatę zobowiązań lub dywidendy.",
+  "podstawa": "Zakres KNF 6.1.2.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-007",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "typ": "teoria",
+  "tresc": "Srebrna reguła bilansowa wymaga, aby aktywa trwałe były pokryte:",
+  "odpowiedzi": {
+   "A": "zyskiem netto z ostatnich 5 lat",
+   "B": "zobowiązaniami krótkoterminowymi",
+   "C": "wyłącznie kapitałem własnym",
+   "D": "kapitałem własnym i zobowiązaniami długoterminowymi"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Samego kapitału własnego wymaga złota reguła bilansowa.",
+  "podstawa": "Zakres KNF 6.1.2.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-008",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "typ": "obliczenia",
+  "tresc": "Fundusze własne banku wynoszą 4,2 mld zł, a łączna ekspozycja na ryzyko 35 mld zł. Łączny współczynnik kapitałowy i relacja do minimum 8% z CRR to:",
+  "odpowiedzi": {
+   "A": "12,00%, powyżej minimum",
+   "B": "8,33%, powyżej minimum",
+   "C": "7,50%, poniżej minimum",
+   "D": "12,00%, poniżej minimum"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$4{,}2/35=12\\%$. Do minimum 8% dochodzą jeszcze bufory.",
+  "podstawa": "Zakres KNF 6.1.3.6",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-009",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "typ": "obliczenia",
+  "tresc": "Zakład ubezpieczeń ma wskaźnik szkodowości 68% i wskaźnik kosztów 35%. Oznacza to, że:",
+  "odpowiedzi": {
+   "A": "wskaźnik mieszany to 97%, a działalność ubezpieczeniowa przynosi zysk",
+   "B": "wskaźnik mieszany to 103%, a działalność ubezpieczeniowa przynosi zysk",
+   "C": "wskaźnik mieszany to 33%, a działalność ubezpieczeniowa przynosi zysk",
+   "D": "wskaźnik mieszany to 103%, a działalność ubezpieczeniowa przynosi stratę"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Suma powyżej 100% oznacza stratę techniczną. Całość może być zyskowna dzięki dochodom z lokat.",
+  "podstawa": "Zakres KNF 6.1.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-010",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Dźwignie i struktura kapitału",
+  "typ": "obliczenia",
+  "tresc": "Przychody wynoszą 800 tys. zł, koszty zmienne 500 tys. zł, a stałe 200 tys. zł. Stopień dźwigni operacyjnej to:",
+  "odpowiedzi": {
+   "A": "3,00",
+   "B": "8,00",
+   "C": "1,50",
+   "D": "0,33"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Marża na pokrycie 300, EBIT 100, $DOL=300/100$.",
+  "podstawa": "Zakres KNF 6.1.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-011",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Dźwignie i struktura kapitału",
+  "typ": "obliczenia",
+  "tresc": "EBIT wynosi 400 tys. zł, odsetki 150 tys. zł, a DOL 2,5. Sprzedaż wzrośnie o 4%. Zysk na akcję wzrośnie o:",
+  "odpowiedzi": {
+   "A": "6,40%",
+   "B": "4,00%",
+   "C": "16,00%",
+   "D": "10,00%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$DFL=400/250=1{,}6$, $DTL=2{,}5\\cdot1{,}6=4$, więc $4\\cdot4\\%=16\\%$. 10% to wzrost EBIT.",
+  "podstawa": "Zakres KNF 6.1.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-012",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Dźwignie i struktura kapitału",
+  "typ": "teoria",
+  "tresc": "Dodatni efekt dźwigni finansowej, czyli wzrost ROE dzięki zadłużeniu, wystąpi, gdy:",
+  "odpowiedzi": {
+   "A": "spółka nie ponosi kosztów stałych",
+   "B": "rentowność operacyjna aktywów przewyższa oprocentowanie długu",
+   "C": "oprocentowanie długu przewyższa rentowność operacyjną aktywów",
+   "D": "wskaźnik płynności bieżącej przewyższa 1"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Każda pożyczona złotówka zarabia wtedy więcej, niż kosztuje.",
+  "podstawa": "Zakres KNF 6.1.4, 6.1.6",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-013",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Dźwignie i struktura kapitału",
+  "typ": "obliczenia",
+  "tresc": "Według modelu Modiglianiego i Millera z podatkiem dochodowym firma bez długu jest warta 50 mln zł. Stopa podatku to 19%. Wartość takiej samej firmy z trwałym długiem 20 mln zł wynosi:",
+  "odpowiedzi": {
+   "A": "46,20 mln zł",
+   "B": "50,00 mln zł",
+   "C": "70,00 mln zł",
+   "D": "53,80 mln zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$V_L=V_U+T\\cdot D=50+0{,}19\\cdot20$.",
+  "podstawa": "Zakres KNF 6.1.6",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-014",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Dźwignie i struktura kapitału",
+  "typ": "teoria",
+  "tresc": "Według teorii hierarchii źródeł finansowania przedsiębiorstwo w pierwszej kolejności wykorzystuje:",
+  "odpowiedzi": {
+   "A": "emisję nowych akcji",
+   "B": "kredyt bankowy",
+   "C": "zyski zatrzymane",
+   "D": "obligacje zamienne"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Kolejność to zyski zatrzymane, dług, a na końcu emisja akcji.",
+  "podstawa": "Zakres KNF 6.1.6",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-015",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Modele dywidendowe",
+  "typ": "obliczenia",
+  "tresc": "Spółka wypłaciła dywidendę 3 zł. Dywidenda będzie rosła o 4% rocznie, a wymagana stopa zwrotu wynosi 10%. Wartość akcji według modelu Gordona to:",
+  "odpowiedzi": {
+   "A": "31,20 zł",
+   "B": "50,00 zł",
+   "C": "52,00 zł",
+   "D": "30,00 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$3\\cdot1{,}04/(0{,}10-0{,}04)$. 50 zł powstaje przy użyciu $D_0$ zamiast $D_1$.",
+  "podstawa": "Zakres KNF 6.2.3.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-016",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Modele dywidendowe",
+  "typ": "obliczenia",
+  "tresc": "Akcja kosztuje 80 zł, a dywidenda za rok wyniesie 4 zł i będzie rosła o 6% rocznie. Implikowana wymagana stopa zwrotu to:",
+  "odpowiedzi": {
+   "A": "11,00%",
+   "B": "11,30%",
+   "C": "5,00%",
+   "D": "10,00%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$4/80+0{,}06$. Podana jest już $D_1$, więc nie powiększamy jej o 6% (błąd daje 11,3%).",
+  "podstawa": "Zakres KNF 6.2.3.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-017",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Modele dywidendowe",
+  "typ": "obliczenia",
+  "tresc": "Oczekiwany zysk na akcję wynosi 6 zł, stopa wypłaty dywidendy 50%, ROE 14%, a wymagana stopa zwrotu 11%. Wartość akcji to:",
+  "odpowiedzi": {
+   "A": "54,55 zł",
+   "B": "80,25 zł",
+   "C": "150,00 zł",
+   "D": "75,00 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$D_1=3$ zł, $g=0{,}14\\cdot0{,}5=7\\%$, $P=3/(0{,}11-0{,}07)$. Zysk jest oczekiwany, więc dywidendy nie powiększa się o wzrost.",
+  "podstawa": "Zakres KNF 6.2.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-018",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Modele dywidendowe",
+  "typ": "obliczenia",
+  "tresc": "Dywidenda za rok wyniesie 2 zł, za dwa lata 3 zł, a potem będzie rosła o 5% rocznie. Wymagana stopa zwrotu to 10%. Wartość akcji wynosi:",
+  "odpowiedzi": {
+   "A": "4,30 zł",
+   "B": "60,00 zł",
+   "C": "56,36 zł",
+   "D": "51,63 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Cena na koniec 2. roku: $3\\cdot1{,}05/0{,}05=63$ zł. Dyskontujemy ją o 2 lata, a nie o 3.",
+  "podstawa": "Zakres KNF 6.2.3.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-019",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Modele dywidendowe",
+  "typ": "teoria",
+  "tresc": "Zatrzymanie większej części zysku zwiększy wartość akcji w modelu Gordona, gdy:",
+  "odpowiedzi": {
+   "A": "ROE jest równe wymaganej stopie zwrotu",
+   "B": "spółka nie ma zobowiązań",
+   "C": "ROE jest wyższe od wymaganej stopy zwrotu",
+   "D": "ROE jest niższe od wymaganej stopy zwrotu"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Wartość rośnie tylko wtedy, gdy spółka zarabia na zatrzymanych pieniądzach więcej, niż wymagają akcjonariusze.",
+  "podstawa": "Zakres KNF 6.2.3.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-020",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena DCF i koszt kapitału",
+  "typ": "obliczenia",
+  "tresc": "Relacja D/E wynosi 1, koszt kapitału własnego 14%, oprocentowanie długu 8%, a stopa podatku 19%. WACC wynosi:",
+  "odpowiedzi": {
+   "A": "8,91%",
+   "B": "13,24%",
+   "C": "10,24%",
+   "D": "11,00%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$0{,}5\\cdot14+0{,}5\\cdot8\\cdot0{,}81$. 11% pomija tarczę podatkową.",
+  "podstawa": "Zakres KNF 6.2.4.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-021",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena DCF i koszt kapitału",
+  "typ": "obliczenia",
+  "tresc": "EBIT wynosi 1 000, amortyzacja 200, nakłady inwestycyjne 350, wzrost kapitału obrotowego netto 50, odsetki 100, a podatek 19%. FCFF to:",
+  "odpowiedzi": {
+   "A": "610",
+   "B": "710",
+   "C": "510",
+   "D": "529"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$1\\,000\\cdot0{,}81+200-350-50=610$. Odsetek nie odejmujemy. 710 powstaje, gdy wzrost kapitału obrotowego potraktuje się jako wpływ.",
+  "podstawa": "Zakres KNF 6.2.4.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-022",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena DCF i koszt kapitału",
+  "typ": "obliczenia",
+  "tresc": "Wolny przepływ (FCFF) w ostatnim, piątym roku prognozy wynosi 40 mln zł. Dalej będzie rósł o 2% rocznie, a WACC to 10%. Wartość rezydualna na dziś wynosi:",
+  "odpowiedzi": {
+   "A": "510,00 mln zł",
+   "B": "316,67 mln zł",
+   "C": "310,46 mln zł",
+   "D": "287,88 mln zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$RV_5=40\\cdot1{,}02/0{,}08=510$ mln zł, zdyskontowana o 5 lat.",
+  "podstawa": "Zakres KNF 6.2.4.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-023",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena DCF i koszt kapitału",
+  "typ": "teoria",
+  "tresc": "W metodzie Capital Cash Flow (CCF) przepływy zawierające tarczę podatkową dyskontuje się:",
+  "odpowiedzi": {
+   "A": "kosztem kapitału własnego",
+   "B": "stopą wolną od ryzyka",
+   "C": "średnim ważonym kosztem kapitału z kosztem długu po opodatkowaniu",
+   "D": "średnim ważonym kosztem kapitału bez korekty kosztu długu o podatek"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Tarcza jest już w przepływie, więc ponowne ujęcie jej w stopie byłoby podwójnym liczeniem.",
+  "podstawa": "Zakres KNF 6.2.2.4.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-024",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena DCF i koszt kapitału",
+  "typ": "teoria",
+  "tresc": "Wolne przepływy dla akcjonariuszy (FCFE) należy dyskontować:",
+  "odpowiedzi": {
+   "A": "kosztem długu po opodatkowaniu",
+   "B": "średnim ważonym kosztem kapitału",
+   "C": "stopą referencyjną NBP",
+   "D": "kosztem kapitału własnego"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Stopa musi odpowiadać ryzyku tych, do których należy przepływ.",
+  "podstawa": "Zakres KNF 6.2.2.4.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-025",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena porównawcza",
+  "typ": "obliczenia",
+  "tresc": "Mediana EV/EBIT w grupie porównawczej wynosi 9. Spółka ma EBIT 40 mln zł, dług 100 mln zł, gotówkę 20 mln zł i 14 mln akcji. Wartość akcji to:",
+  "odpowiedzi": {
+   "A": "18,57 zł",
+   "B": "25,71 zł",
+   "C": "31,43 zł",
+   "D": "20,00 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$EV=360$, dług netto 80, kapitał własny 280 mln zł, czyli 20 zł. 25,71 zł pomija dług.",
+  "podstawa": "Zakres KNF 6.2.5.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-026",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena porównawcza",
+  "typ": "teoria",
+  "tresc": "Który mnożnik jest najmniej zależny od różnic w zadłużeniu i polityce amortyzacji porównywanych spółek?",
+  "odpowiedzi": {
+   "A": "P/E",
+   "B": "stopa dywidendy",
+   "C": "EV/EBITDA",
+   "D": "P/BV"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "EBITDA jest liczona przed odsetkami i amortyzacją, a EV obejmuje cały kapitał.",
+  "podstawa": "Zakres KNF 6.2.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-027",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena porównawcza",
+  "typ": "obliczenia",
+  "tresc": "Stopa wypłaty dywidendy wynosi 40%, ROE 15%, a wymagana stopa zwrotu 13%. Uzasadniony wskaźnik P/E (na zysk przyszłego roku) to:",
+  "odpowiedzi": {
+   "A": "7,69",
+   "B": "15,00",
+   "C": "10,00",
+   "D": "5,71"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$g=0{,}15\\cdot0{,}6=9\\%$. $P/E=0{,}4/(0{,}13-0{,}09)=10$.",
+  "podstawa": "Zakres KNF 6.2.5.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-028",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Metody wyceny przedsiębiorstw",
+  "typ": "obliczenia",
+  "tresc": "Skorygowane aktywa netto wynoszą 20 mln zł, zysk netto 3 mln zł, a stopa kapitalizacji 10%. Wartość firmy metodą pośrednią (średnia wartości majątkowej i dochodowej) to:",
+  "odpowiedzi": {
+   "A": "50,00 mln zł",
+   "B": "30,00 mln zł",
+   "C": "25,00 mln zł",
+   "D": "23,00 mln zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Wartość dochodowa: $3/0{,}10=30$ mln zł. Średnia z 20 i 30 to 25 mln zł.",
+  "podstawa": "Zakres KNF 6.2.2.3.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-029",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Metody wyceny przedsiębiorstw",
+  "typ": "obliczenia",
+  "tresc": "NOPAT wynosi 18 mln zł, kapitał zainwestowany 150 mln zł, a WACC 9%. Ekonomiczna wartość dodana (EVA) to:",
+  "odpowiedzi": {
+   "A": "31,50 mln zł",
+   "B": "4,50 mln zł",
+   "C": "13,50 mln zł",
+   "D": "18,00 mln zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$18-0{,}09\\cdot150=4{,}5$.",
+  "podstawa": "Zakres KNF 6.2.6",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-030",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Metody wyceny przedsiębiorstw",
+  "typ": "teoria",
+  "tresc": "Prawo do porzucenia projektu i odzyskania części nakładów odpowiada opcji:",
+  "odpowiedzi": {
+   "A": "binarnej kupna",
+   "B": "put",
+   "C": "call wystawionej przez inwestora",
+   "D": "call"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "To prawo sprzedaży aktywów po cenie równej wartości odzysku. Opcje rozbudowy i odroczenia odpowiadają call.",
+  "podstawa": "Zakres KNF 6.2.2.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-031",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Metody wyceny przedsiębiorstw",
+  "typ": "teoria",
+  "tresc": "Wycena metodą odtworzeniową odpowiada na pytanie:",
+  "odpowiedzi": {
+   "A": "ile kosztowałoby zgromadzenie takiego samego majątku, z uwzględnieniem zużycia",
+   "B": "ile gotówki zostałoby po wyprzedaży majątku i spłacie zobowiązań",
+   "C": "ile wynosi wartość bieżąca przyszłych dywidend",
+   "D": "ile rynek płaci za podobne spółki"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "„ile gotówki zostałoby po wyprzedaży majątku i spłacie zobowiązań” to metoda likwidacyjna, „ile rynek płaci za podobne spółki” porównawcza, a „ile wynosi wartość bieżąca przyszłych dywidend” dochodowa.",
+  "podstawa": "Zakres KNF 6.2.2.1.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-032",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Modele dywidendowe",
+  "typ": "obliczenia",
+  "tresc": "Spółka zatrzymuje 60% zysku, dywidenda rośnie o 5% rocznie, a wymagana stopa zwrotu to 13%. Wskaźnik trailing P/E według modelu Gordona wynosi:",
+  "odpowiedzi": {
+   "A": "7,50",
+   "B": "5,00",
+   "C": "5,25",
+   "D": "7,88"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$\\frac{(1-b)(1+g)}{r-g}=\\frac{0{,}4\\cdot1{,}05}{0{,}08}=5{,}25$. Wynik 5,00 to leading P/E, bez wzrostu zysku.",
+  "podstawa": "Zakres KNF 6.2.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-033",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena DCF i koszt kapitału",
+  "typ": "teoria",
+  "tresc": "W metodzie APV od sumy wartości firmy bez długu i tarczy podatkowej odejmuje się:",
+  "odpowiedzi": {
+   "A": "kapitał własny z bilansu",
+   "B": "wartość bieżącą kosztów trudności finansowych",
+   "C": "wartość bieżącą przyszłych dywidend",
+   "D": "amortyzację z okresu prognozy"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Dług daje tarczę podatkową, ale zwiększa ryzyko bankructwa. APV pokazuje oba skutki osobno.",
+  "podstawa": "Zakres KNF 6.2.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-034",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Metody wyceny przedsiębiorstw",
+  "typ": "teoria",
+  "tresc": "W odniesieniu do wyceny przedsiębiorstw nieprawdziwe jest stwierdzenie, że:",
+  "odpowiedzi": {
+   "A": "wynik wyceny często podaje się jako przedział",
+   "B": "różne metody mogą dać różne wyniki",
+   "C": "wycena metodą DCF jest w pełni obiektywna",
+   "D": "wycena porównawcza zależy od doboru spółek"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Każda metoda wymaga założeń. W DCF są to między innymi prognozy, stopa dyskontowa i tempo wzrostu po okresie prognozy.",
+  "podstawa": "Zakres KNF 6.2.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-035",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Metody wyceny przedsiębiorstw",
+  "typ": "teoria",
+  "tresc": "Economic spread to różnica między:",
+  "odpowiedzi": {
+   "A": "wartością rynkową a wartością księgową akcji",
+   "B": "kosztem kapitału własnego a kosztem długu",
+   "C": "stopą zwrotu z kapitału zainwestowanego a średnim ważonym kosztem kapitału",
+   "D": "rentownością kapitału własnego a stopą wolną od ryzyka"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Pomnożony przez kapitał zainwestowany daje EVA.",
+  "podstawa": "Zakres KNF 6.2.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ }
+]

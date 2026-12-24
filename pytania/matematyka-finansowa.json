@@ -1,0 +1,724 @@
+[
+ {
+  "id": "matematyka-finansowa-001",
+  "dzial": "Matematyka finansowa",
+  "temat": "Procent i kapitalizacja",
+  "typ": "obliczenia",
+  "tresc": "Nominalna stopa lokaty wynosi 9% rocznie, a odsetki kapitalizuje się miesięcznie. Efektywna stopa roczna wynosi:",
+  "odpowiedzi": {
+   "A": "9,00%",
+   "B": "9,38%",
+   "C": "9,31%",
+   "D": "9,42%"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$(1+0{,}09/12)^{12}-1$ = 9,38%. Pozostałe wartości to stopa nominalna, stopa efektywna przy kapitalizacji kwartalnej oraz przy ciągłej.",
+  "podstawa": "Zakres KNF 4.1.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-002",
+  "dzial": "Matematyka finansowa",
+  "temat": "Procent i kapitalizacja",
+  "typ": "obliczenia",
+  "tresc": "Kapitał 20 000 zł ulokowano na 5 lat przy stopie 6% rocznie i kapitalizacji półrocznej. Wartość końcowa wynosi:",
+  "odpowiedzi": {
+   "A": "26 878,33 zł",
+   "B": "23 185,48 zł",
+   "C": "26 000,00 zł",
+   "D": "26 764,51 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Stopa za półrocze to 3%, a półroczy jest 10: $20\\,000\\cdot1{,}03^{10}$. Błędne odpowiedzi to kapitalizacja roczna, procent prosty i tylko 5 okresów.",
+  "podstawa": "Zakres KNF 4.1.1, 4.2.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-003",
+  "dzial": "Matematyka finansowa",
+  "temat": "Procent i kapitalizacja",
+  "typ": "obliczenia",
+  "tresc": "Jaka nominalna stopa roczna z kapitalizacją kwartalną jest równoważna stopie efektywnej 10%?",
+  "odpowiedzi": {
+   "A": "9,53%",
+   "B": "10,00%",
+   "C": "9,65%",
+   "D": "2,41%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$4\\,(1{,}10^{1/4}-1)$. Sam nawias daje stopę kwartalną, a $\\ln 1{,}10$ odpowiada kapitalizacji ciągłej.",
+  "podstawa": "Zakres KNF 4.1.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-004",
+  "dzial": "Matematyka finansowa",
+  "temat": "Procent i kapitalizacja",
+  "typ": "teoria",
+  "tresc": "Przy tej samej dodatniej stopie nominalnej najwyższą stopę efektywną daje kapitalizacja:",
+  "odpowiedzi": {
+   "A": "roczna",
+   "B": "miesięczna",
+   "C": "ciągła",
+   "D": "częstotliwość kapitalizacji nie wpływa na stopę efektywną"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Im częściej odsetki dopisuje się do kapitału, tym więcej zarabiają same odsetki. Granicą jest kapitalizacja ciągła.",
+  "podstawa": "Zakres KNF 4.1.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-005",
+  "dzial": "Matematyka finansowa",
+  "temat": "Procent i kapitalizacja",
+  "typ": "obliczenia",
+  "tresc": "Po ilu latach kapitał potroi się przy stopie 8% i kapitalizacji rocznej?",
+  "odpowiedzi": {
+   "A": "około 14,27 roku",
+   "B": "około 37,50 roku",
+   "C": "25,00 lat",
+   "D": "około 9,01 roku"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$n=\\ln3/\\ln1{,}08$. Podwojenie trwa krócej, a 25 lat to wynik dla procentu prostego ($2/0{,}08$).",
+  "podstawa": "Zakres KNF 4.1.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-006",
+  "dzial": "Matematyka finansowa",
+  "temat": "Stopy zwrotu i dyskonto",
+  "typ": "obliczenia",
+  "tresc": "Nominalna stopa zwrotu wyniosła 12%, a inflacja 5%. Realna stopa zwrotu wynosi:",
+  "odpowiedzi": {
+   "A": "17,60%",
+   "B": "7,00%",
+   "C": "6,67%",
+   "D": "6,25%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$1{,}12/1{,}05-1$. Wynik 7% to tylko przybliżenie z odejmowania.",
+  "podstawa": "Zakres KNF 4.1.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-007",
+  "dzial": "Matematyka finansowa",
+  "temat": "Stopy zwrotu i dyskonto",
+  "typ": "obliczenia",
+  "tresc": "Inwestycja przyniosła w kolejnych latach stopy zwrotu +30% i −20%. Średnioroczna geometryczna stopa zwrotu wynosi:",
+  "odpowiedzi": {
+   "A": "1,98%",
+   "B": "4,00%",
+   "C": "5,00%",
+   "D": "2,00%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$\\sqrt{1{,}30\\cdot0{,}80}-1$. Wartość 5% to średnia arytmetyczna, a 4% to stopa za całe dwa lata.",
+  "podstawa": "Zakres KNF 4.1.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-008",
+  "dzial": "Matematyka finansowa",
+  "temat": "Stopy zwrotu i dyskonto",
+  "typ": "teoria",
+  "tresc": "Które zdanie o średniej arytmetycznej i geometrycznej tych samych stóp zwrotu jest prawdziwe?",
+  "odpowiedzi": {
+   "A": "Średnia geometryczna nigdy nie jest większa od arytmetycznej",
+   "B": "Średnia arytmetyczna nigdy nie jest większa od geometrycznej",
+   "C": "Relacja zależy od znaku stóp zwrotu",
+   "D": "Obie średnie są zawsze równe"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Równość zachodzi tylko przy jednakowych stopach. Im większa zmienność, tym większa różnica.",
+  "podstawa": "Zakres KNF 4.1.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-009",
+  "dzial": "Matematyka finansowa",
+  "temat": "Stopy zwrotu i dyskonto",
+  "typ": "obliczenia",
+  "tresc": "Bon o wartości nominalnej 10 000 zł i terminie 182 dni sprzedano ze stopą dyskonta 4% (rok = 360 dni). Cena bonu wynosi:",
+  "odpowiedzi": {
+   "A": "9 797,78 zł",
+   "B": "9 600,00 zł",
+   "C": "9 801,79 zł",
+   "D": "9 615,38 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$10\\,000\\,(1-0{,}04\\cdot182/360)$. Wartość 9 801,79 zł powstaje, gdy 4% potraktuje się jako stopę rentowności, a nie dyskonta.",
+  "podstawa": "Zakres KNF 4.1.6",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-010",
+  "dzial": "Matematyka finansowa",
+  "temat": "Stopy zwrotu i dyskonto",
+  "typ": "obliczenia",
+  "tresc": "Cena 90-dniowego bonu o nominale 10 000 zł wynosi 9 880 zł. Stopa rentowności w skali roku (rok = 360 dni, procent prosty) wynosi:",
+  "odpowiedzi": {
+   "A": "4,80%",
+   "B": "4,95%",
+   "C": "1,21%",
+   "D": "4,86%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$\\frac{120}{9880}\\cdot\\frac{360}{90}$. Dzielenie przez nominał daje stopę dyskonta, a potęgowanie stopę efektywną.",
+  "podstawa": "Zakres KNF 4.1.6",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-011",
+  "dzial": "Matematyka finansowa",
+  "temat": "Stopy zwrotu i dyskonto",
+  "typ": "obliczenia",
+  "tresc": "Lokata roczna ma oprocentowanie 7%, podatek od odsetek wynosi 19%, a inflacja 3%. Realna stopa zwrotu po opodatkowaniu wynosi:",
+  "odpowiedzi": {
+   "A": "3,88%",
+   "B": "2,67%",
+   "C": "3,15%",
+   "D": "2,59%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Najpierw podatek od zysku nominalnego: $7\\%\\cdot0{,}81=5{,}67\\%$, potem $1{,}0567/1{,}03-1$. Podatek nie jest liczony od zysku realnego.",
+  "podstawa": "Zakres KNF 4.1.4, 4.1.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-012",
+  "dzial": "Matematyka finansowa",
+  "temat": "Stopy zwrotu i dyskonto",
+  "typ": "obliczenia",
+  "tresc": "Akcję kupiono za 80 zł, otrzymano 3 zł dywidendy, a po 6 miesiącach sprzedano ją za 85 zł. Stopa zwrotu za okres posiadania wynosi:",
+  "odpowiedzi": {
+   "A": "10,00%",
+   "B": "6,25%",
+   "C": "21,00%",
+   "D": "9,41%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$(85-80+3)/80=10\\%$. Pominięcie dywidendy daje 6,25%, a 21% to stopa roczna przy reinwestycji.",
+  "podstawa": "Zakres KNF 4.1.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-013",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "obliczenia",
+  "tresc": "Inwestor wpłaca 1 000 zł na koniec każdego kwartału przez 4 lata. Stopa wynosi 8% rocznie, a kapitalizacja jest kwartalna. Zgromadzi:",
+  "odpowiedzi": {
+   "A": "19 012,07 zł",
+   "B": "18 639,29 zł",
+   "C": "13 577,71 zł",
+   "D": "18 024,45 zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$1\\,000\\cdot\\frac{1{,}02^{16}-1}{0{,}02}$. Wyższa kwota dotyczy wpłat na początku kwartału, a najniższa to wartość bieżąca.",
+  "podstawa": "Zakres KNF 4.2.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-014",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "obliczenia",
+  "tresc": "Jaką kwotę trzeba wpłacać na koniec każdego kwartału, aby po 5 latach mieć 100 000 zł przy stopie 6% i kapitalizacji kwartalnej?",
+  "odpowiedzi": {
+   "A": "5 824,57 zł",
+   "B": "4 324,57 zł",
+   "C": "5 000,00 zł",
+   "D": "4 434,91 zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$A = 100\\,000\\cdot\\frac{0{,}015}{1{,}015^{20}-1}$. Większa z błędnych kwot to rata kredytu na 100 000 zł.",
+  "podstawa": "Zakres KNF 4.2.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-015",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "obliczenia",
+  "tresc": "Renta wieczysta wypłaca 500 zł na koniec każdego półrocza. Nominalna stopa roczna wynosi 10%, a kapitalizacja jest półroczna. Wartość bieżąca renty to:",
+  "odpowiedzi": {
+   "A": "5 000,00 zł",
+   "B": "4 878,05 zł",
+   "C": "20 000,00 zł",
+   "D": "10 000,00 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Stopa za półrocze to 5%, więc $500/0{,}05=10\\,000$ zł. Podzielenie przez 10% to typowy błąd.",
+  "podstawa": "Zakres KNF 4.2.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-016",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "obliczenia",
+  "tresc": "Fundacja chce wypłacać co rok stypendium. Pierwsza wypłata 20 000 zł nastąpi za rok, a kolejne będą rosły o 2% rocznie bez końca. Stopa wynosi 6%. Potrzebny kapitał to:",
+  "odpowiedzi": {
+   "A": "250 000,00 zł",
+   "B": "500 000,00 zł",
+   "C": "333 333,33 zł",
+   "D": "510 000,00 zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$20\\,000/(0{,}06-0{,}02)$. Kwota 510 000 zł powstaje, gdy bez potrzeby powiększy się pierwszą wypłatę o 2%.",
+  "podstawa": "Zakres KNF 4.2.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-017",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "teoria",
+  "tresc": "Wartość bieżąca renty z góry w porównaniu z rentą z dołu o tych samych płatnościach i dodatniej stopie jest:",
+  "odpowiedzi": {
+   "A": "niższa, bo pierwsza płatność nie podlega dyskontowaniu",
+   "B": "wyższa, bo każda płatność następuje o okres wcześniej",
+   "C": "wyższa tylko wtedy, gdy renta jest wieczysta",
+   "D": "taka sama, bo suma płatności jest identyczna"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Każda płatność jest dyskontowana o jeden okres krócej, więc wartość rośnie $(1+i)$ razy.",
+  "podstawa": "Zakres KNF 4.2.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-018",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "obliczenia",
+  "tresc": "Ile wynosi dziś wartość 5 rocznych płatności po 10 000 zł, z których pierwsza nastąpi za 3 lata, przy stopie 7%?",
+  "odpowiedzi": {
+   "A": "33 469,82 zł",
+   "B": "41 001,97 zł",
+   "C": "35 812,71 zł",
+   "D": "40 814,89 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Wzór na rentę z dołu daje wartość na koniec 2. roku (rok przed pierwszą płatnością), dlatego dyskontujemy o 2 lata, a nie o 3.",
+  "podstawa": "Zakres KNF 4.2.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-019",
+  "dzial": "Matematyka finansowa",
+  "temat": "Kredyty",
+  "typ": "obliczenia",
+  "tresc": "Kredyt 120 000 zł spłacany jest w 120 miesięcznych ratach o równych częściach kapitałowych. Oprocentowanie wynosi 9% rocznie. Odsetki w 61. racie wyniosą:",
+  "odpowiedzi": {
+   "A": "442,50 zł",
+   "B": "450,00 zł",
+   "C": "457,50 zł",
+   "D": "900,00 zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Po 60 ratach saldo to 60 000 zł. Odsetki: $60\\,000\\cdot0{,}0075=450$ zł. Kwota 442,50 zł dotyczy raty 62., a 457,50 zł raty 60.",
+  "podstawa": "Zakres KNF 4.3.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-020",
+  "dzial": "Matematyka finansowa",
+  "temat": "Kredyty",
+  "typ": "obliczenia",
+  "tresc": "Kredyt 300 000 zł na 25 lat jest spłacany w równych ratach miesięcznych przy stopie 6% rocznie. Rata wynosi:",
+  "odpowiedzi": {
+   "A": "1 500,00 zł",
+   "B": "1 932,90 zł",
+   "C": "1 955,67 zł",
+   "D": "2 500,00 zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$300\\,000\\cdot\\frac{0{,}005}{1-1{,}005^{-300}}$. Kwota 2 500 zł to pierwsza rata malejąca, a 1 500 zł to same odsetki z pierwszej raty.",
+  "podstawa": "Zakres KNF 4.3.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-021",
+  "dzial": "Matematyka finansowa",
+  "temat": "Kredyty",
+  "typ": "teoria",
+  "tresc": "Dwa kredyty mają tę samą kwotę, stopę i okres. Pierwszy jest spłacany w ratach równych, drugi w ratach malejących (równe części kapitałowe). Suma zapłaconych odsetek jest:",
+  "odpowiedzi": {
+   "A": "wyższa przy ratach malejących",
+   "B": "wyższa przy ratach równych",
+   "C": "jednakowa",
+   "D": "zależna wyłącznie od waluty kredytu"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Przy ratach równych kapitał na początku spłaca się wolniej, więc odsetki naliczają się od wyższego salda.",
+  "podstawa": "Zakres KNF 4.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-022",
+  "dzial": "Matematyka finansowa",
+  "temat": "Kredyty",
+  "typ": "teoria",
+  "tresc": "W kredycie spłacanym w równych ratach (annuitetowych) o stałej stopie, z każdą kolejną ratą:",
+  "odpowiedzi": {
+   "A": "część kapitałowa rośnie, a odsetkowa maleje",
+   "B": "część kapitałowa maleje, a odsetkowa rośnie",
+   "C": "część kapitałowa jest stała, a odsetkowa maleje",
+   "D": "obie części są stałe"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Rata jest stała, saldo maleje, więc odsetki są coraz niższe i zostaje więcej na kapitał. „część kapitałowa jest stała, a odsetkowa maleje” to opis rat malejących.",
+  "podstawa": "Zakres KNF 4.3.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-023",
+  "dzial": "Matematyka finansowa",
+  "temat": "Kredyty",
+  "typ": "obliczenia",
+  "tresc": "Kredytobiorca może płacić 6 000 zł na koniec każdego kwartału przez 8 lat. Stopa wynosi 8% rocznie, a kapitalizacja jest kwartalna. Maksymalna kwota kredytu to:",
+  "odpowiedzi": {
+   "A": "140 810,01 zł",
+   "B": "192 000,00 zł",
+   "C": "137 919,33 zł",
+   "D": "265 362,18 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$6\\,000\\cdot\\frac{1-1{,}02^{-32}}{0{,}02}$. Kwota 192 000 zł to zwykła suma rat.",
+  "podstawa": "Zakres KNF 4.3.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-024",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "obliczenia",
+  "tresc": "Projekt wymaga nakładu 200 000 zł i przyniesie po 80 000 zł na koniec każdego z 3 lat. Koszt kapitału wynosi 9%. NPV wynosi:",
+  "odpowiedzi": {
+   "A": "40 000,00 zł",
+   "B": "2 296,86 zł",
+   "C": "2 503,57 zł",
+   "D": "202 503,57 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$80\\,000\\cdot\\frac{1-1{,}09^{-3}}{0{,}09}-200\\,000$. Nakładu z chwili zero nie dyskontujemy.",
+  "podstawa": "Zakres KNF 4.4.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-025",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "obliczenia",
+  "tresc": "NPV projektu wynosi 6 000 zł przy stopie 12% i −4 000 zł przy stopie 14%. Przybliżona IRR to:",
+  "odpowiedzi": {
+   "A": "12,80%",
+   "B": "14,80%",
+   "C": "13,20%",
+   "D": "13,00%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$12\\%+\\frac{6000}{6000+4000}\\cdot2\\%=13{,}2\\%$. IRR leży bliżej stopy, przy której NPV jest bliższe zera.",
+  "podstawa": "Zakres KNF 4.4.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-026",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "obliczenia",
+  "tresc": "Nakład wynosi 50 000 zł, a wpływy 30 000 zł po roku i 40 000 zł po 2 latach. Koszt kapitału to 10%. MIRR wynosi:",
+  "odpowiedzi": {
+   "A": "24,34%",
+   "B": "46,00%",
+   "C": "20,83%",
+   "D": "18,32%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Wartość przyszła wpływów: $30\\,000\\cdot1{,}1+40\\,000=73\\,000$ zł. $MIRR=\\sqrt{73/50}-1$. Wartość 24,34% to zwykła IRR.",
+  "podstawa": "Zakres KNF 4.4.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-027",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "teoria",
+  "tresc": "Dwa projekty wzajemnie się wykluczają. Projekt A ma wyższe NPV, a projekt B wyższą IRR. Obie wartości IRR przekraczają koszt kapitału. Należy wybrać:",
+  "odpowiedzi": {
+   "A": "projekt B, bo ma wyższą rentowność",
+   "B": "oba projekty, bo IRR obu przekracza koszt kapitału",
+   "C": "żaden, bo sprzeczność kryteriów oznacza błąd w danych",
+   "D": "projekt A, bo NPV mierzy przyrost wartości w złotych"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Sprzeczność wynika ze skali lub rozkładu przepływów w czasie. Rozstrzyga NPV.",
+  "podstawa": "Zakres KNF 4.4.1, 4.4.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-028",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "teoria",
+  "tresc": "Równanie na wewnętrzną stopę zwrotu może mieć więcej niż jedno rozwiązanie, gdy:",
+  "odpowiedzi": {
+   "A": "projekt trwa dłużej niż 10 lat",
+   "B": "nakład początkowy jest większy od pierwszego wpływu",
+   "C": "znak przepływów pieniężnych zmienia się więcej niż raz",
+   "D": "koszt kapitału jest wyższy od inflacji"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Liczba dodatnich rozwiązań nie przekracza liczby zmian znaku. Projekt konwencjonalny ma jedną zmianę i jedną IRR.",
+  "podstawa": "Zakres KNF 4.4.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-029",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "obliczenia",
+  "tresc": "Wartość bieżąca wpływów z projektu wynosi 575 000 zł, a nakład początkowy 500 000 zł. Indeks rentowności i NPV wynoszą odpowiednio:",
+  "odpowiedzi": {
+   "A": "0,87 i 75 000 zł",
+   "B": "1,15 i 575 000 zł",
+   "C": "0,15 i 75 000 zł",
+   "D": "1,15 i 75 000 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$PI=575/500=1{,}15$, a $NPV=575\\,000-500\\,000$.",
+  "podstawa": "Zakres KNF 4.4.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-030",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "teoria",
+  "tresc": "Wadą prostego okresu zwrotu, której **nie** usuwa jego zdyskontowana wersja, jest:",
+  "odpowiedzi": {
+   "A": "konieczność podania nakładu początkowego",
+   "B": "brak uwzględnienia kosztu kapitału",
+   "C": "pomijanie wartości pieniądza w czasie",
+   "D": "pomijanie przepływów po momencie zwrotu nakładu"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Wersja zdyskontowana uwzględnia koszt kapitału i czas, ale nadal ignoruje wszystko, co następuje po zwrocie nakładu.",
+  "podstawa": "Zakres KNF 4.4.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-031",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "teoria",
+  "tresc": "Opcja odroczenia projektu inwestycyjnego odpowiada opcji:",
+  "odpowiedzi": {
+   "A": "amerykańskiej sprzedaży",
+   "B": "europejskiej sprzedaży",
+   "C": "amerykańskiej kupna",
+   "D": "europejskiej kupna o cenie wykonania zero"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Firma ma prawo, a nie obowiązek zainwestować w dowolnej chwili do końca okresu, czyli kupić wpływy z projektu za cenę nakładu.",
+  "podstawa": "Zakres KNF 4.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-032",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "teoria",
+  "tresc": "W odniesieniu do opcji realnych nie jest prawdą, że:",
+  "odpowiedzi": {
+   "A": "są zwykle trudniejsze do wyceny niż opcje finansowe",
+   "B": "są to najczęściej opcje typu amerykańskiego",
+   "C": "większa niepewność wpływów z projektu obniża ich wartość",
+   "D": "nakład inwestycyjny pełni rolę ceny wykonania"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Posiadacz opcji korzysta z dobrych scenariuszy, a złe odrzuca. Dlatego większa zmienność podnosi wartość opcji.",
+  "podstawa": "Zakres KNF 4.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-033",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "teoria",
+  "tresc": "Optymalny budżet kapitałowy wyznacza przecięcie:",
+  "odpowiedzi": {
+   "A": "linii SML i CML",
+   "B": "harmonogramu możliwości inwestycyjnych (IOS) i krańcowego kosztu kapitału (MCC)",
+   "C": "średniego kosztu długu i stopy podatkowej",
+   "D": "profili NPV dwóch projektów wykluczających się"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Projekty uporządkowane od najwyższej IRR realizuje się tak długo, jak ich stopa przewyższa rosnący krańcowy koszt kapitału.",
+  "podstawa": "Zakres KNF 4.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-034",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "teoria",
+  "tresc": "Rozważ stwierdzenia. I. Konflikt między NPV i IRR może wynikać z różnej skali projektów; II. Konflikt może wynikać z różnego rozłożenia wpływów w czasie; III. Przy konflikcie projektów wykluczających się należy kierować się IRR. Prawdziwe są stwierdzenia:",
+  "odpowiedzi": {
+   "A": "I, II, III",
+   "B": "II, III",
+   "C": "I, III",
+   "D": "I, II"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Skala i czas to dwie przyczyny konfliktu. Rozstrzyga NPV, bo pokazuje przyrost majątku właścicieli w złotych.",
+  "podstawa": "Zakres KNF 4.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-035",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "teoria",
+  "tresc": "W metodzie równoważnika pewności ryzyko projektu uwzględnia się przez:",
+  "odpowiedzi": {
+   "A": "skrócenie okresu analizy do okresu zwrotu",
+   "B": "zmniejszenie przepływów i dyskontowanie stopą wolną od ryzyka",
+   "C": "powiększenie stopy dyskontowej o premię za ryzyko",
+   "D": "zwiększenie nakładu początkowego o rezerwę"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Niepewne przepływy zamienia się na mniejsze, ale pewne kwoty. Premii za ryzyko nie dodaje się już do stopy.",
+  "podstawa": "Zakres KNF 4.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-036",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "obliczenia",
+  "tresc": "Indeks rentowności projektu wynosi 1,2, a jego NPV 60 000 zł. Wartość bieżąca wpływów z projektu wynosi:",
+  "odpowiedzi": {
+   "A": "360 000 zł",
+   "B": "72 000 zł",
+   "C": "300 000 zł",
+   "D": "240 000 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$NPV=(PI-1)\\cdot I$, więc nakład to $60\\,000/0{,}2=300\\,000$ zł, a wpływy są warte $1{,}2\\cdot300\\,000=360\\,000$ zł.",
+  "podstawa": "Zakres KNF 4.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-037",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "teoria",
+  "tresc": "Zarząd ustalił limit wydatków inwestycyjnych, choć bank jest gotów pożyczyć więcej. To przykład racjonowania kapitału:",
+  "odpowiedzi": {
+   "A": "miękkiego",
+   "B": "syntetycznego",
+   "C": "twardego",
+   "D": "marginalnego"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Ograniczenie narzuciła sama firma, więc jest wewnętrzne, czyli miękkie. Twarde wynika z braku dostępu do rynku kapitału.",
+  "podstawa": "Zakres KNF 4.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "matematyka-finansowa-038",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "obliczenia",
+  "tresc": "Projekt M wymaga nakładu 100 i daje po roku 126. Projekt N wymaga nakładu 160 i daje po roku 195. Stopa, przy której NPV obu projektów są równe, wynosi:",
+  "odpowiedzi": {
+   "A": "26%",
+   "B": "21,9%",
+   "C": "10%",
+   "D": "15%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Różnica przepływów (N minus M) to $-60$ i $+69$. Stopa przecięcia: $69/60-1=15\\%$.",
+  "podstawa": "Zakres KNF 4.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ }
+]

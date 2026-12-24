@@ -1,0 +1,322 @@
+[
+ {
+  "slug": "prawo",
+  "dzial": "Zagadnienia prawne",
+  "punkt_zakresu": "1",
+  "tematy": [
+   {
+    "temat": "Prawo cywilne",
+    "punkt_zakresu": "1.1"
+   },
+   {
+    "temat": "Kodeks spółek handlowych",
+    "punkt_zakresu": "1.2"
+   },
+   {
+    "temat": "Podatki i dewizy",
+    "punkt_zakresu": "1.3"
+   },
+   {
+    "temat": "Papiery wartościowe i instrumenty finansowe",
+    "punkt_zakresu": "1.4"
+   },
+   {
+    "temat": "Obligacje (ustawa)",
+    "punkt_zakresu": "1.4.4"
+   },
+   {
+    "temat": "Oferta publiczna i prospekt",
+    "punkt_zakresu": "1.5.1-1.5.6"
+   },
+   {
+    "temat": "Znaczne pakiety akcji i wezwania",
+    "punkt_zakresu": "1.5.7"
+   },
+   {
+    "temat": "Obrót instrumentami finansowymi",
+    "punkt_zakresu": "1.6"
+   },
+   {
+    "temat": "Firmy inwestycyjne i działalność maklerska",
+    "punkt_zakresu": "1.6.7-1.6.16"
+   },
+   {
+    "temat": "Nadużycia na rynku (MAR)",
+    "punkt_zakresu": "1.6.6, 1.6.18, 1.6.20"
+   },
+   {
+    "temat": "Nadzór nad rynkiem i KNF",
+    "punkt_zakresu": "1.7"
+   },
+   {
+    "temat": "Fundusze inwestycyjne",
+    "punkt_zakresu": "1.8"
+   },
+   {
+    "temat": "Giełdy towarowe",
+    "punkt_zakresu": "1.9"
+   },
+   {
+    "temat": "KDPW i KDPW_CCP",
+    "punkt_zakresu": "1.10"
+   },
+   {
+    "temat": "Komercjalizacja i prywatyzacja",
+    "punkt_zakresu": "1.11"
+   }
+  ]
+ },
+ {
+  "slug": "rachunkowosc-finansowa",
+  "dzial": "Rachunkowość finansowa",
+  "punkt_zakresu": "2",
+  "tematy": [
+   {
+    "temat": "Zasady rachunkowości i księgi",
+    "punkt_zakresu": "2.1-2.4, 2.10-2.11"
+   },
+   {
+    "temat": "Wycena aktywów i pasywów",
+    "punkt_zakresu": "2.5"
+   },
+   {
+    "temat": "Zagadnienia szczegółowe rachunkowości",
+    "punkt_zakresu": "2.6, 2.12"
+   },
+   {
+    "temat": "Sprawozdania finansowe",
+    "punkt_zakresu": "2.7"
+   },
+   {
+    "temat": "Konsolidacja",
+    "punkt_zakresu": "2.8"
+   },
+   {
+    "temat": "Badanie i ogłaszanie sprawozdań",
+    "punkt_zakresu": "2.9"
+   }
+  ]
+ },
+ {
+  "slug": "rynki-i-instrumenty",
+  "dzial": "Rynki i instrumenty finansowe",
+  "punkt_zakresu": "3",
+  "tematy": [
+   {
+    "temat": "Rynki finansowe",
+    "punkt_zakresu": "3.1"
+   },
+   {
+    "temat": "Akcje i prawa z akcji",
+    "punkt_zakresu": "3.1"
+   },
+   {
+    "temat": "Fundusze i ETF",
+    "punkt_zakresu": "3.1"
+   },
+   {
+    "temat": "Produkty strukturyzowane i warranty",
+    "punkt_zakresu": "3.1"
+   }
+  ]
+ },
+ {
+  "slug": "matematyka-finansowa",
+  "dzial": "Matematyka finansowa",
+  "punkt_zakresu": "4",
+  "tematy": [
+   {
+    "temat": "Procent i kapitalizacja",
+    "punkt_zakresu": "4.1.1-4.1.2"
+   },
+   {
+    "temat": "Stopy zwrotu i dyskonto",
+    "punkt_zakresu": "4.1.3-4.1.6"
+   },
+   {
+    "temat": "Wartość pieniądza w czasie",
+    "punkt_zakresu": "4.2"
+   },
+   {
+    "temat": "Kredyty",
+    "punkt_zakresu": "4.3"
+   },
+   {
+    "temat": "Ocena inwestycji",
+    "punkt_zakresu": "4.4"
+   }
+  ]
+ },
+ {
+  "slug": "instrumenty-dluzne",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "punkt_zakresu": "5",
+  "tematy": [
+   {
+    "temat": "Rodzaje instrumentów dłużnych",
+    "punkt_zakresu": "5.3"
+   },
+   {
+    "temat": "Wycena i stopy zwrotu z obligacji",
+    "punkt_zakresu": "5.2, 5.5.1"
+   },
+   {
+    "temat": "Ryzyka instrumentów dłużnych",
+    "punkt_zakresu": "5.1"
+   },
+   {
+    "temat": "Struktura terminowa stóp procentowych",
+    "punkt_zakresu": "5.4"
+   },
+   {
+    "temat": "Duration i convexity",
+    "punkt_zakresu": "5.5.2-5.5.5"
+   }
+  ]
+ },
+ {
+  "slug": "analiza-i-wycena-akcji",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "punkt_zakresu": "6",
+  "tematy": [
+   {
+    "temat": "Analiza wskaźnikowa",
+    "punkt_zakresu": "6.1.1-6.1.3, 6.1.5"
+   },
+   {
+    "temat": "Dźwignie i struktura kapitału",
+    "punkt_zakresu": "6.1.4, 6.1.6"
+   },
+   {
+    "temat": "Metody wyceny przedsiębiorstw",
+    "punkt_zakresu": "6.2.1-6.2.2, 6.2.6-6.2.7"
+   },
+   {
+    "temat": "Modele dywidendowe",
+    "punkt_zakresu": "6.2.3"
+   },
+   {
+    "temat": "Wycena DCF i koszt kapitału",
+    "punkt_zakresu": "6.2.4"
+   },
+   {
+    "temat": "Wycena porównawcza",
+    "punkt_zakresu": "6.2.5"
+   }
+  ]
+ },
+ {
+  "slug": "instrumenty-pochodne",
+  "dzial": "Analiza instrumentów pochodnych",
+  "punkt_zakresu": "7",
+  "tematy": [
+   {
+    "temat": "Podstawy instrumentów pochodnych",
+    "punkt_zakresu": "7.1"
+   },
+   {
+    "temat": "Kontrakty futures i forward",
+    "punkt_zakresu": "7.2"
+   },
+   {
+    "temat": "Opcje",
+    "punkt_zakresu": "7.3.1-7.3.4"
+   },
+   {
+    "temat": "Strategie opcyjne",
+    "punkt_zakresu": "7.3.5"
+   },
+   {
+    "temat": "Modele wyceny opcji",
+    "punkt_zakresu": "7.3.6"
+   }
+  ]
+ },
+ {
+  "slug": "strategie-inwestycyjne",
+  "dzial": "Strategie inwestycyjne",
+  "punkt_zakresu": "8",
+  "tematy": [
+   {
+    "temat": "Ryzyko i stopa zwrotu",
+    "punkt_zakresu": "8.1"
+   },
+   {
+    "temat": "Dywersyfikacja i teoria portfela",
+    "punkt_zakresu": "8.2"
+   },
+   {
+    "temat": "Model Sharpe'a i CAPM",
+    "punkt_zakresu": "8.3-8.4"
+   },
+   {
+    "temat": "Cele klienta i strategie zarządzania",
+    "punkt_zakresu": "8.5-8.6"
+   },
+   {
+    "temat": "Ocena wyników zarządzania",
+    "punkt_zakresu": "8.7"
+   }
+  ]
+ },
+ {
+  "slug": "obrot-gieldowy",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "punkt_zakresu": "9",
+  "tematy": [
+   {
+    "temat": "Dopuszczenie i wprowadzenie do obrotu",
+    "punkt_zakresu": "9.1.1-9.1.2, 9.1.21"
+   },
+   {
+    "temat": "Członkowie giełdy, maklerzy i animatorzy",
+    "punkt_zakresu": "9.1.4-9.1.8"
+   },
+   {
+    "temat": "Zlecenia maklerskie",
+    "punkt_zakresu": "9.1.9-9.1.10"
+   },
+   {
+    "temat": "Fazy sesji i wyznaczanie kursu",
+    "punkt_zakresu": "9.1.11-9.1.12"
+   },
+   {
+    "temat": "Transakcje pakietowe i szczególne",
+    "punkt_zakresu": "9.1.13-9.1.17"
+   },
+   {
+    "temat": "Obrót instrumentami pochodnymi na GPW",
+    "punkt_zakresu": "9.1.3"
+   },
+   {
+    "temat": "BondSpot i rynki pozagiełdowe",
+    "punkt_zakresu": "9.2-9.3"
+   }
+  ]
+ },
+ {
+  "slug": "etyka-i-aml",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "punkt_zakresu": "10",
+  "tematy": [
+   {
+    "temat": "Etyka zawodowa maklera",
+    "punkt_zakresu": "10.1"
+   },
+   {
+    "temat": "Kodeks Dobrej Praktyki Domów Maklerskich",
+    "punkt_zakresu": "10.2"
+   },
+   {
+    "temat": "Przeciwdziałanie praniu pieniędzy",
+    "punkt_zakresu": "10.3"
+   }
+  ]
+ },
+ {
+  "slug": "dodatkowe",
+  "dzial": "Materiały dodatkowe (spoza egzaminu)",
+  "punkt_zakresu": "",
+  "tematy": []
+ }
+]

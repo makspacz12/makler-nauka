@@ -1,0 +1,178 @@
+[
+ {
+  "id": "f-analiza-i-wycena-akcji-001",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "przod": "**Złota** reguła bilansowa?",
+  "tyl": "**Kapitał własny** pokrywa aktywa trwałe.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-002",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "przod": "**Srebrna** reguła bilansowa?",
+  "tyl": "**Kapitał stały** (własny i zobowiązania długoterminowe) pokrywa aktywa trwałe.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-003",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "przod": "Analiza **pionowa** a **pozioma** bilansu?",
+  "tyl": "Pionowa: udziały w sumie bilansowej. Pozioma: relacja **majątku i źródeł** finansowania.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-004",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "przod": "Przepływy operacyjne +, inwestycyjne −, finansowe −: jaka to firma?",
+  "tyl": "**Dojrzała i zdrowa**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-005",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "przod": "Co wyłącza wskaźnik **szybkiej** płynności względem bieżącej?",
+  "tyl": "Przede wszystkim **zapasy**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-006",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Dźwignie i struktura kapitału",
+  "przod": "Z czego wynika dźwignia **operacyjna**, a z czego **finansowa**?",
+  "tyl": "Operacyjna z **kosztów stałych**, finansowa z **odsetek**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-007",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Dźwignie i struktura kapitału",
+  "przod": "Kiedy dług **podnosi** ROE?",
+  "tyl": "Gdy rentowność aktywów jest **wyższa** od kosztu długu.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-008",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Dźwignie i struktura kapitału",
+  "przod": "Modigliani i Miller **bez podatków**: czy struktura kapitału zmienia wartość firmy?",
+  "tyl": "**Nie**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-009",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Dźwignie i struktura kapitału",
+  "przod": "Modigliani i Miller **z podatkiem**: co dzieje się z wartością firmy, gdy rośnie dług?",
+  "tyl": "**Rośnie**, dzięki tarczy podatkowej.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-010",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Metody wyceny przedsiębiorstw",
+  "przod": "Która metoda majątkowa daje zwykle **dolną granicę** wartości?",
+  "tyl": "**Likwidacyjna**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-011",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Metody wyceny przedsiębiorstw",
+  "przod": "Kiedy EVA jest dodatnia?",
+  "tyl": "Gdy **ROIC przewyższa WACC**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-012",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Metody wyceny przedsiębiorstw",
+  "przod": "Opcja **porzucenia** projektu: call czy put?",
+  "tyl": "**Put**. Opcja rozbudowy i odroczenia to call.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-013",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Metody wyceny przedsiębiorstw",
+  "przod": "Metoda **pośrednia** (niemiecka): co uśrednia?",
+  "tyl": "Wartość **majątkową** i **dochodową**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-014",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Modele dywidendowe",
+  "przod": "Jaki warunek musi spełniać model **Gordona**?",
+  "tyl": "Stopa wymagana musi być **wyższa** od tempa wzrostu dywidendy.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-015",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena DCF i koszt kapitału",
+  "przod": "Jakie wagi stosuje się w **WACC**: księgowe czy rynkowe?",
+  "tyl": "Co do zasady **rynkowe**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-016",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena DCF i koszt kapitału",
+  "przod": "Jaką stopą dyskontuje się przepływy **FCFF**, a jaką **FCFE**?",
+  "tyl": "FCFF: **WACC**. FCFE: **koszt kapitału własnego**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-017",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena porównawcza",
+  "przod": "Które mnożniki dają od razu wartość **akcji**, a które **firmy**?",
+  "tyl": "P/E, P/BV, P/CF: akcji. EV/EBIT, EV/EBITDA: firmy.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-018",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena porównawcza",
+  "przod": "Czemu w wycenie porównawczej używa się **mediany**?",
+  "tyl": "Jest odporna na **wartości skrajne**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-019",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena porównawcza",
+  "przod": "Kiedy wskaźnik **P/E** nie ma sensu?",
+  "tyl": "Gdy spółka ma **stratę**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-020",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Modele dywidendowe",
+  "przod": "**Leading** a **trailing** P/E?",
+  "tyl": "Leading: zysk **prognozowany**. Trailing: zysk **ostatni osiągnięty**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-021",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena DCF i koszt kapitału",
+  "przod": "Co w **APV** odejmuje się od wartości firmy?",
+  "tyl": "Wartość bieżącą **kosztów trudności finansowych**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-analiza-i-wycena-akcji-022",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Metody wyceny przedsiębiorstw",
+  "przod": "Co to jest **economic spread**?",
+  "tyl": "**ROIC minus WACC**. Pomnożony przez kapitał daje EVA.",
+  "zrodlo": "teoria finansów"
+ }
+]

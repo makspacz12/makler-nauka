@@ -1,0 +1,439 @@
+[
+ {
+  "id": "rynki-i-instrumenty-001",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "typ": "teoria",
+  "tresc": "Na rynku pierwotnym:",
+  "odpowiedzi": {
+   "A": "inwestorzy odsprzedają sobie wcześniej wyemitowane papiery",
+   "B": "giełda kupuje akcje na własny rachunek",
+   "C": "emitent pozyskuje kapitał ze sprzedaży nowych papierów wartościowych",
+   "D": "zawiera się wyłącznie transakcje pochodne"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Odsprzedaż między inwestorami to rynek wtórny.",
+  "podstawa": "Zakres KNF 3.1.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-002",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "typ": "teoria",
+  "tresc": "Rynek, na którym ceny kupna i sprzedaży podają dealerzy zobowiązani do zawierania transakcji, to rynek:",
+  "odpowiedzi": {
+   "A": "kierowany zleceniami",
+   "B": "aukcyjny",
+   "C": "pierwotny",
+   "D": "kierowany cenami"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Na rynku kierowanym zleceniami cena powstaje z zestawienia zleceń inwestorów w arkuszu.",
+  "podstawa": "Zakres KNF 3.1.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-003",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "typ": "teoria",
+  "tresc": "Rynkiem regulowanym w Polsce **nie** jest:",
+  "odpowiedzi": {
+   "A": "rynek regulowany prowadzony przez BondSpot",
+   "B": "NewConnect",
+   "C": "rynek równoległy GPW",
+   "D": "rynek podstawowy GPW"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "NewConnect jest alternatywnym systemem obrotu prowadzonym przez GPW.",
+  "podstawa": "Zakres KNF 3.1.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-004",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "typ": "obliczenia",
+  "tresc": "Najlepsza oferta kupna wynosi 49,75 zł, a sprzedaży 50,25 zł. Spread względem ceny środkowej to:",
+  "odpowiedzi": {
+   "A": "2,00%",
+   "B": "0,50%",
+   "C": "0,25%",
+   "D": "1,00%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$0{,}50/50=1\\%$.",
+  "podstawa": "Zakres KNF 3.1.6",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-005",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "typ": "teoria",
+  "tresc": "Zdolność rynku do szybkiego powrotu ceny po dużym zleceniu to:",
+  "odpowiedzi": {
+   "A": "kapitalizacja rynku",
+   "B": "odporność rynku",
+   "C": "głębokość rynku",
+   "D": "szerokość rynku"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Szerokość opisuje spread, a głębokość wielkość zleceń w arkuszu.",
+  "podstawa": "Zakres KNF 3.1.6",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-006",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "typ": "teoria",
+  "tresc": "Według stanu na grudzień 2026 r. standardowy cykl rozrachunku transakcji akcjami na GPW to:",
+  "odpowiedzi": {
+   "A": "T+3, a od 11 października 2027 r. T+2",
+   "B": "T+2, a od 11 października 2027 r. T+1",
+   "C": "T+2, bez planowanych zmian",
+   "D": "T+1, a od 11 października 2027 r. T+0"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Skrócenie cyklu wynika z rozporządzenia (UE) 2025/2075.",
+  "podstawa": "Zakres KNF 3.1.3; rozporządzenie (UE) 2025/2075",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-007",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "typ": "teoria",
+  "tresc": "Zasada DvP (delivery versus payment) oznacza, że:",
+  "odpowiedzi": {
+   "A": "transakcja nie wymaga zapłaty",
+   "B": "papiery i pieniądze są przenoszone jednocześnie, jedno pod warunkiem drugiego",
+   "C": "rozliczenie odbywa się bez udziału depozytu",
+   "D": "papiery są przenoszone dzień przed zapłatą"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Eliminuje to ryzyko, że jedna strona spełni świadczenie, a druga nie.",
+  "podstawa": "Zakres KNF 3.1.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-008",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "typ": "teoria",
+  "tresc": "Dzień dywidendy przypada w środę, a w tym tygodniu nie ma świąt. Ostatnia sesja, na której przy rozrachunku T+2 można kupić akcje z prawem do dywidendy, to:",
+  "odpowiedzi": {
+   "A": "wtorek",
+   "B": "piątek poprzedniego tygodnia",
+   "C": "poniedziałek",
+   "D": "środa"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Akcje kupione w poniedziałek trafią na rachunek w środę.",
+  "podstawa": "Zakres KNF 3.1.3, 9.1.17.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-009",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Akcje i prawa z akcji",
+  "typ": "obliczenia",
+  "tresc": "Kurs akcji z prawem poboru wynosi 45 zł, a cena emisyjna 25 zł. Do objęcia jednej nowej akcji potrzeba 4 praw. Teoretyczna wartość prawa poboru to:",
+  "odpowiedzi": {
+   "A": "20,00 zł",
+   "B": "4,00 zł",
+   "C": "6,67 zł",
+   "D": "5,00 zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$(45-25)/(4+1)=4$. Dzielenie przez 4 stosuje się, gdy dany jest kurs już bez prawa.",
+  "podstawa": "Zakres KNF 9.1.17.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-010",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Akcje i prawa z akcji",
+  "typ": "obliczenia",
+  "tresc": "Spółka mająca 20 mln akcji emituje 5 mln nowych z prawem poboru po 12 zł. Kurs zamknięcia z prawem poboru to 22 zł. Teoretyczny kurs po odcięciu prawa wynosi:",
+  "odpowiedzi": {
+   "A": "20,00 zł",
+   "B": "21,50 zł",
+   "C": "19,50 zł",
+   "D": "17,00 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$(20\\cdot22+5\\cdot12)/25=20$ zł. Wartość prawa to 2 zł.",
+  "podstawa": "Zakres KNF 9.1.17.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-011",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Akcje i prawa z akcji",
+  "typ": "obliczenia",
+  "tresc": "Akcje są już notowane bez prawa poboru po 36 zł. Cena emisyjna wynosi 24 zł, a na jedną nową akcję potrzeba 3 praw. Teoretyczna wartość prawa to:",
+  "odpowiedzi": {
+   "A": "12,00 zł",
+   "B": "4,00 zł",
+   "C": "9,00 zł",
+   "D": "3,00 zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Kurs jest już po odcięciu, więc $(36-24)/3=4$. Dzielenie przez $n+1$ dotyczy kursu z prawem.",
+  "podstawa": "Zakres KNF 9.1.17.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-012",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Akcje i prawa z akcji",
+  "typ": "teoria",
+  "tresc": "Sąd odmówił rejestracji podwyższenia kapitału. Inwestor, który kupił na giełdzie prawa do akcji (PDA) po 15 zł przy cenie emisyjnej 10 zł, otrzyma od spółki:",
+  "odpowiedzi": {
+   "A": "15 zł za każde PDA",
+   "B": "akcje istniejących serii",
+   "C": "5 zł za każde PDA",
+   "D": "10 zł za każde PDA"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Spółka zwraca wpłaconą cenę emisyjną. Różnica 5 zł jest stratą inwestora.",
+  "podstawa": "Zagadnienie z zakresu 9.1.1; konstrukcja PDA",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-013",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Akcje i prawa z akcji",
+  "typ": "obliczenia",
+  "tresc": "Inwestor ma 60 akcji po 350 zł. Spółka przeprowadza split 1:7. Po operacji (bez zmian rynkowych) inwestor ma:",
+  "odpowiedzi": {
+   "A": "420 akcji po 50 zł",
+   "B": "60 akcji po 50 zł",
+   "C": "420 akcji po 350 zł",
+   "D": "67 akcji po 343 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Liczba akcji rośnie 7 razy, a kurs maleje 7 razy.",
+  "podstawa": "Zakres KNF 9.1.17.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-014",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Akcje i prawa z akcji",
+  "typ": "teoria",
+  "tresc": "Akcjonariusz, który nie wykona ani nie sprzeda swojego prawa poboru, przy cenie emisyjnej niższej od kursu:",
+  "odpowiedzi": {
+   "A": "poniesie stratę z powodu rozwodnienia",
+   "B": "otrzyma od spółki równowartość prawa",
+   "C": "zachowa niezmienioną wartość majątku",
+   "D": "otrzyma nowe akcje automatycznie"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Kurs akcji obniża się o wartość prawa, a samo prawo wygasa bez zapłaty.",
+  "podstawa": "Zakres KNF 9.1.17.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-015",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Fundusze i ETF",
+  "typ": "teoria",
+  "tresc": "Papierem wartościowym, który może być notowany na giełdzie, jest:",
+  "odpowiedzi": {
+   "A": "jednostka uczestnictwa specjalistycznego funduszu otwartego",
+   "B": "rejestr uczestnika funduszu",
+   "C": "jednostka uczestnictwa funduszu otwartego",
+   "D": "certyfikat inwestycyjny funduszu zamkniętego"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Jednostek uczestnictwa nie można zbyć osobie trzeciej. Odkupuje je i umarza fundusz.",
+  "podstawa": "Zakres KNF 1.8 i 3.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-016",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Fundusze i ETF",
+  "typ": "obliczenia",
+  "tresc": "Wpłata wynosi 20 000 zł, opłata za nabycie 1,5%, a wartość aktywów netto na jednostkę 98,50 zł. Inwestor otrzyma:",
+  "odpowiedzi": {
+   "A": "203,05 jednostki",
+   "B": "200,05 jednostki",
+   "C": "197,00 jednostek",
+   "D": "200,00 jednostek"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$20\\,000\\cdot0{,}985/98{,}50=200$.",
+  "podstawa": "Konstrukcja opłat funduszy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-017",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Fundusze i ETF",
+  "typ": "obliczenia",
+  "tresc": "Indeks w pierwszym dniu spadł o 5%, a w drugim wzrósł o 5%. Wynik ETF z dzienną dźwignią 3x (bez kosztów) to:",
+  "odpowiedzi": {
+   "A": "−0,75%",
+   "B": "0,00%",
+   "C": "−0,25%",
+   "D": "−2,25%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$0{,}85\\cdot1{,}15-1=-2{,}25\\%$. Trzykrotność dwudniowej zmiany indeksu dałaby −0,75%.",
+  "podstawa": "Konstrukcja ETF lewarowanych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-018",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Fundusze i ETF",
+  "typ": "teoria",
+  "tresc": "Mechanizm, który utrzymuje cenę ETF blisko wartości jego aktywów netto, to:",
+  "odpowiedzi": {
+   "A": "obowiązek skupu przez emitenta indeksu",
+   "B": "codzienne ustalanie ceny przez KNF",
+   "C": "tworzenie i umarzanie jednostek przez uprawnionych uczestników",
+   "D": "zakaz sprzedaży poniżej wartości aktywów"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Różnica ceny i wartości aktywów daje okazję do arbitrażu, który ją likwiduje.",
+  "podstawa": "Konstrukcja ETF",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-019",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Produkty strukturyzowane i warranty",
+  "typ": "teoria",
+  "tresc": "Certyfikat dyskontowy odpowiada ekonomicznie pozycji:",
+  "odpowiedzi": {
+   "A": "posiadanie instrumentu bazowego i wystawiona opcja call",
+   "B": "posiadanie instrumentu bazowego i kupiona opcja put",
+   "C": "krótka sprzedaż instrumentu i kupiona opcja call",
+   "D": "obligacja zerokuponowa i kupiona opcja call"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Premia z wystawionej opcji daje dyskonto, a zysk jest ograniczony, tak jak w covered call. „obligacja zerokuponowa i kupiona opcja call” to opis produktu z ochroną kapitału.",
+  "podstawa": "Konstrukcja certyfikatów; zakres KNF 7.3.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-020",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Produkty strukturyzowane i warranty",
+  "typ": "obliczenia",
+  "tresc": "Certyfikat turbo long na indeks o wartości 2 400 pkt ma poziom finansowania 2 160 pkt i mnożnik 0,1. Indeks wzrósł o 2%. Cena certyfikatu wzrosła o:",
+  "odpowiedzi": {
+   "A": "48,00%",
+   "B": "2,00%",
+   "C": "10,00%",
+   "D": "20,00%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Cena: $240\\cdot0{,}1=24$ zł. Po wzroście: $(2\\,448-2\\,160)\\cdot0{,}1=28{,}80$ zł, czyli +20%. Dźwignia to 10.",
+  "podstawa": "Konstrukcja certyfikatów turbo",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-021",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Produkty strukturyzowane i warranty",
+  "typ": "teoria",
+  "tresc": "Warrant subskrypcyjny w odróżnieniu od warrantu opcyjnego:",
+  "odpowiedzi": {
+   "A": "uprawnia tylko do rozliczenia pieniężnego",
+   "B": "uprawnia do objęcia nowych akcji emitowanych przez spółkę",
+   "C": "nie wpływa na liczbę akcji spółki",
+   "D": "jest emitowany przez dom maklerski na istniejące akcje"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Wykonanie warrantu subskrypcyjnego podwyższa kapitał i rozwadnia akcjonariuszy.",
+  "podstawa": "Konstrukcja warrantów",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-022",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Produkty strukturyzowane i warranty",
+  "typ": "obliczenia",
+  "tresc": "Produkt o nominale 1 000 zł i 100% ochronie kapitału trwa 2 lata. Stopa wynosi 6%, a koszty 10 zł. Budżet na zakup opcji to:",
+  "odpowiedzi": {
+   "A": "120,00 zł",
+   "B": "50,00 zł",
+   "C": "110,00 zł",
+   "D": "100,00 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$1\\,000-1\\,000/1{,}06^2-10$. Resztę zajmuje obligacja zerokuponowa, która zapewni zwrot nominału.",
+  "podstawa": "Konstrukcja produktów strukturyzowanych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-023",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Produkty strukturyzowane i warranty",
+  "typ": "teoria",
+  "tresc": "Inwestor posiada certyfikat ze 100% ochroną kapitału w dniu wykupu. Emitent ogłasza upadłość. Inwestor:",
+  "odpowiedzi": {
+   "A": "odzyska 100% kapitału od giełdy",
+   "B": "odzyska 100% kapitału z ochrony wbudowanej w certyfikat",
+   "C": "otrzyma instrument bazowy",
+   "D": "może stracić część lub całość kapitału"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Ochrona jest zobowiązaniem emitenta, więc zależy od jego wypłacalności.",
+  "podstawa": "Konstrukcja produktów strukturyzowanych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ }
+]

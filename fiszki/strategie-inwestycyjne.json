@@ -1,0 +1,274 @@
+[
+ {
+  "id": "f-strategie-inwestycyjne-001",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ryzyko i stopa zwrotu",
+  "przod": "Odchylenie standardowe a **beta**: jakie ryzyko mierzą?",
+  "tyl": "Odchylenie: **całkowite**. Beta: tylko **systematyczne**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-002",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ryzyko i stopa zwrotu",
+  "przod": "Którego ryzyka nie usunie dywersyfikacja?",
+  "tyl": "**Systematycznego** (rynkowego).",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-003",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ryzyko i stopa zwrotu",
+  "przod": "Co oznacza korelacja **zero**?",
+  "tyl": "Brak zależności **liniowej**. Nie oznacza niezależności.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-004",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Dywersyfikacja i teoria portfela",
+  "przod": "Od jakiej korelacji dywersyfikacja zmniejsza ryzyko?",
+  "tyl": "Od każdej **mniejszej niż 1**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-005",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Dywersyfikacja i teoria portfela",
+  "przod": "Kiedy z dwóch ryzykownych akcji można zbudować portfel bez ryzyka?",
+  "tyl": "Gdy korelacja wynosi **−1**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-006",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Dywersyfikacja i teoria portfela",
+  "przod": "Co to jest **granica efektywna**?",
+  "tyl": "Zbiór portfeli, których **żaden inny nie dominuje**. Zaczyna się od portfela minimalnej wariancji.",
+  "zrodlo": "teoria Markowitza"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-007",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Dywersyfikacja i teoria portfela",
+  "przod": "Na czym polega **nadmierna** dywersyfikacja?",
+  "tyl": "Kolejne składniki prawie nie obniżają ryzyka, a **zwiększają koszty**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-008",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Model Sharpe'a i CAPM",
+  "przod": "**CML** a **SML**: co jest na osi poziomej?",
+  "tyl": "CML: **odchylenie standardowe**. SML: **beta**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-009",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Model Sharpe'a i CAPM",
+  "przod": "Co leży na **CML**?",
+  "tyl": "Tylko portfele **efektywne**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-010",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Model Sharpe'a i CAPM",
+  "przod": "Akcja leży **nad** SML. Kupić czy sprzedać?",
+  "tyl": "**Kupić**: jest niedowartościowana.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-011",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Model Sharpe'a i CAPM",
+  "przod": "Ile wynosi beta rynku i beta aktywa wolnego od ryzyka?",
+  "tyl": "**1** i **0**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-012",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "przod": "Zdolność i skłonność klienta do ryzyka różnią się. Która decyduje?",
+  "tyl": "**Niższa**.",
+  "zrodlo": "teoria zarządzania portfelem"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-013",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "przod": "**Stała relacja** a **CPPI**: co robią po spadku akcji?",
+  "tyl": "Stała relacja **kupuje**, CPPI **sprzedaje** akcje.",
+  "zrodlo": "teoria zarządzania portfelem"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-014",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "przod": "Metoda **stałej kwoty**: co jest stałe?",
+  "tyl": "**Wartość** części akcyjnej.",
+  "zrodlo": "teoria zarządzania portfelem"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-015",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "przod": "Forma **półsilna** efektywności: jaka analiza nie pomaga?",
+  "tyl": "**Techniczna i fundamentalna**. W cenie jest cała informacja publiczna.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-016",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "przod": "**Sztanga** a **pocisk** w portfelu obligacji?",
+  "tyl": "Sztanga: krótkie i długie terminy. Pocisk: jeden termin. Większą wypukłość ma **sztanga**.",
+  "zrodlo": "teoria zarządzania portfelem"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-017",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "przod": "Alokacja **strategiczna** a **taktyczna**?",
+  "tyl": "Strategiczna: długoterminowe proporcje. Taktyczna: **czasowe odchylenia**.",
+  "zrodlo": "teoria zarządzania portfelem"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-018",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "przod": "**Top-down** a **bottom-up**?",
+  "tyl": "Top-down: od gospodarki do spółki. Bottom-up: **od spółki**.",
+  "zrodlo": "teoria zarządzania portfelem"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-019",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "przod": "Czego oczekuje zarządzający, gdy **wydłuża** duration portfela?",
+  "tyl": "**Spadku** stóp procentowych.",
+  "zrodlo": "teoria zarządzania portfelem"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-020",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "przod": "**Sharpe** a **Treynor**: przez co dzielą premię?",
+  "tyl": "Sharpe przez **odchylenie standardowe**, Treynor przez **betę**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-021",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "przod": "**TWR** a **MWR**: co oceniają?",
+  "tyl": "TWR: **zarządzającego**. MWR: wynik **klienta**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-022",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "przod": "Co oznacza dodatnia **alfa Jensena**?",
+  "tyl": "Wynik **powyżej** stopy wymaganej z CAPM.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-023",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "przod": "Kto deklaruje zgodność z **GIPS**?",
+  "tyl": "**Cała firma**, a nie pojedynczy produkt.",
+  "zrodlo": "GIPS"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-024",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "przod": "Czy weryfikacja zgodności z GIPS jest obowiązkowa?",
+  "tyl": "**Nie**, jest zalecana.",
+  "zrodlo": "GIPS"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-025",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "przod": "Co to jest **kompozyt** w GIPS?",
+  "tyl": "Grupa portfeli o **podobnej strategii**.",
+  "zrodlo": "GIPS"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-026",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "przod": "Cztery **fazy życia** inwestora?",
+  "tyl": "**Akumulacji, konsolidacji, wydatków i obdarowywania**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-027",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "przod": "**Full replication** a **sampling**?",
+  "tyl": "Pełna replikacja kupuje **wszystkie** spółki indeksu, próbkowanie tylko **część**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-028",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "przod": "Co to są **completeness funds** (fundusze blankietowe)?",
+  "tyl": "Uzupełniają portfele aktywne o **brakujące części rynku**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-029",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "przod": "**Price momentum** a **earnings momentum**?",
+  "tyl": "Rosnąca **cena** a rosnące ponad oczekiwania **zyski**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-030",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "przod": "Futures i opcje: który instrument działa **asymetrycznie**?",
+  "tyl": "**Opcja**. Ucina stratę i zostawia zysk.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-031",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "przod": "Co mierzy **wskaźnik selektywności** Famy?",
+  "tyl": "Wynik ponad strategię „kup i trzymaj” o **tym samym ryzyku systematycznym**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-032",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "przod": "Co mierzy **wskaźnik dywersyfikacji** Famy?",
+  "tyl": "Dodatkowy zysk wymagany za **niepełną dywersyfikację**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-033",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "przod": "Z czego składa się **management effect** portfela obligacji?",
+  "tyl": "**Anticipation, analysis i trading**. Bez **policy effect**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-strategie-inwestycyjne-034",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "przod": "Efekt **alokacji** a efekt **selekcji**?",
+  "tyl": "Alokacja: **wagi sektorów**. Selekcja: **dobór papierów** w sektorze.",
+  "zrodlo": "teoria finansów"
+ }
+]

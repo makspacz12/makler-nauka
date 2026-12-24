@@ -1,0 +1,724 @@
+[
+ {
+  "id": "strategie-inwestycyjne-001",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ryzyko i stopa zwrotu",
+  "typ": "obliczenia",
+  "tresc": "Akcja da 20% z prawdopodobieństwem 0,4, 5% z prawdopodobieństwem 0,4 i −15% z prawdopodobieństwem 0,2. Oczekiwana stopa i odchylenie standardowe wynoszą:",
+  "odpowiedzi": {
+   "A": "3,33% i 12,88%",
+   "B": "7,00% i 166,00%",
+   "C": "7,00% i 12,88%",
+   "D": "7,00% i 10,40%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$E=8+2-3=7\\%$. Wariancja: $0{,}4\\cdot13^2+0{,}4\\cdot2^2+0{,}2\\cdot22^2=166$, odchylenie to pierwiastek.",
+  "podstawa": "Zakres KNF 8.1.1, 8.1.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-002",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ryzyko i stopa zwrotu",
+  "typ": "obliczenia",
+  "tresc": "Kowariancja stóp zwrotu akcji A i B wynosi 0,012, a ich odchylenia standardowe 15% i 20%. Współczynnik korelacji wynosi:",
+  "odpowiedzi": {
+   "A": "0,60",
+   "B": "0,25",
+   "C": "0,04",
+   "D": "0,40"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$0{,}012/(0{,}15\\cdot0{,}20)=0{,}4$.",
+  "podstawa": "Zakres KNF 8.1.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-003",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ryzyko i stopa zwrotu",
+  "typ": "obliczenia",
+  "tresc": "Korelacja akcji z rynkiem wynosi 0,5, odchylenie standardowe akcji 36%, a rynku 20%. Beta akcji wynosi:",
+  "odpowiedzi": {
+   "A": "0,28",
+   "B": "0,90",
+   "C": "0,50",
+   "D": "1,80"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$\\beta=0{,}5\\cdot36/20$.",
+  "podstawa": "Zakres KNF 8.1.6",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-004",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ryzyko i stopa zwrotu",
+  "typ": "obliczenia",
+  "tresc": "Inwestycja X ma oczekiwany zysk 8% i odchylenie 12%, a Y zysk 14% i odchylenie 18%. Według współczynnika zmienności:",
+  "odpowiedzi": {
+   "A": "korzystniejsza jest X, bo ma niższe odchylenie standardowe",
+   "B": "korzystniejsza jest X, bo jej współczynnik wynosi 1,50",
+   "C": "korzystniejsza jest Y, bo jej współczynnik wynosi 1,29",
+   "D": "obie są równoważne"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$CV_X=1{,}50$, $CV_Y=18/14$. Niższy współczynnik oznacza mniej ryzyka na jednostkę zysku.",
+  "podstawa": "Zakres KNF 8.1.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-005",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ryzyko i stopa zwrotu",
+  "typ": "obliczenia",
+  "tresc": "Dzienne odchylenie standardowe stóp zwrotu wynosi 1,5%. Przy założeniu niezależności roczne odchylenie (252 sesje) to około:",
+  "odpowiedzi": {
+   "A": "23,81%",
+   "B": "5,20%",
+   "C": "31,50%",
+   "D": "378,00%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Zmienność skaluje się z pierwiastkiem czasu: $1{,}5\\%\\cdot\\sqrt{252}$.",
+  "podstawa": "Zakres KNF 8.1.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-006",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Dywersyfikacja i teoria portfela",
+  "typ": "obliczenia",
+  "tresc": "Portfel składa się po połowie z akcji o odchyleniach 20% i 30%. Korelacja wynosi 0. Odchylenie standardowe portfela to:",
+  "odpowiedzi": {
+   "A": "5,00%",
+   "B": "18,03%",
+   "C": "25,00%",
+   "D": "30,00%"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$\\sqrt{0{,}25\\cdot400+0{,}25\\cdot900}$. Wynik 25% odpowiada korelacji 1, a 5% korelacji −1.",
+  "podstawa": "Zakres KNF 8.2.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-007",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Dywersyfikacja i teoria portfela",
+  "typ": "obliczenia",
+  "tresc": "Odchylenia standardowe akcji A i B wynoszą 24% i 16%, a korelacja −1. Udział akcji A w portfelu o zerowym ryzyku to:",
+  "odpowiedzi": {
+   "A": "60%",
+   "B": "67%",
+   "C": "50%",
+   "D": "40%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$w_A=\\sigma_B/(\\sigma_A+\\sigma_B)=16/40$. Bardziej ryzykowna akcja ma mniejszy udział.",
+  "podstawa": "Zakres KNF 8.2.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-008",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Dywersyfikacja i teoria portfela",
+  "typ": "teoria",
+  "tresc": "Zwiększanie liczby spółek w portfelu pozwala ograniczyć:",
+  "odpowiedzi": {
+   "A": "ryzyko niesystematyczne",
+   "B": "ryzyko systematyczne",
+   "C": "całe ryzyko portfela akcji, do zera",
+   "D": "ryzyko zmian stóp procentowych w gospodarce"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Ryzyko systematyczne dotyczy całego rynku i pozostaje w każdym portfelu akcji.",
+  "podstawa": "Zakres KNF 8.2.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-009",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Dywersyfikacja i teoria portfela",
+  "typ": "teoria",
+  "tresc": "Który warunek wystarcza, aby portfel dwóch ryzykownych akcji (dodatnie udziały) miał odchylenie niższe od średniej ważonej odchyleń?",
+  "odpowiedzi": {
+   "A": "jednakowe oczekiwane stopy zwrotu",
+   "B": "współczynnik korelacji równy −1",
+   "C": "współczynnik korelacji mniejszy od 0",
+   "D": "współczynnik korelacji mniejszy od 1"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Dla każdej korelacji poniżej 1 pojawia się korzyść z dywersyfikacji.",
+  "podstawa": "Zakres KNF 8.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-010",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Dywersyfikacja i teoria portfela",
+  "typ": "teoria",
+  "tresc": "Granica efektywna w teorii Markowitza to zbiór portfeli, które:",
+  "odpowiedzi": {
+   "A": "dają najwyższy oczekiwany zysk przy danym ryzyku",
+   "B": "mają betę równą 1",
+   "C": "zawierają wyłącznie aktywa wolne od ryzyka",
+   "D": "mają zerowe ryzyko specyficzne i zerową alfę"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Portfeli efektywnych nie dominuje żaden inny osiągalny portfel.",
+  "podstawa": "Zakres KNF 8.2.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-011",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Dywersyfikacja i teoria portfela",
+  "typ": "teoria",
+  "tresc": "Skutkiem nadmiernej dywersyfikacji **nie** jest:",
+  "odpowiedzi": {
+   "A": "upodobnienie wyników portfela do indeksu",
+   "B": "wzrost kosztów transakcyjnych",
+   "C": "większy nakład pracy na analizę spółek",
+   "D": "znaczne dalsze zmniejszenie ryzyka systematycznego"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Ryzyka systematycznego nie zmniejsza żadna liczba spółek.",
+  "podstawa": "Zakres KNF 8.2.6",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-012",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Model Sharpe'a i CAPM",
+  "typ": "obliczenia",
+  "tresc": "Stopa wolna od ryzyka wynosi 5%, oczekiwana stopa zwrotu z rynku 11%, a beta akcji 0,8. Stopa wymagana według CAPM to:",
+  "odpowiedzi": {
+   "A": "13,80%",
+   "B": "8,80%",
+   "C": "9,80%",
+   "D": "11,80%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$5+0{,}8\\cdot(11-5)$. Wynik 13,8% powstaje, gdy zamiast premii podstawi się całą stopę rynku.",
+  "podstawa": "Zakres KNF 8.4.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-013",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Model Sharpe'a i CAPM",
+  "typ": "obliczenia",
+  "tresc": "Stopa wolna od ryzyka to 4%, premia za ryzyko rynkowe 5%, a beta akcji 1,4. Prognozowana stopa zwrotu wynosi 12%. Akcja jest:",
+  "odpowiedzi": {
+   "A": "wyceniona prawidłowo",
+   "B": "niedowartościowana, a jej alfa wynosi 6,6 pp.",
+   "C": "niedowartościowana, a jej alfa wynosi 1 pp.",
+   "D": "przewartościowana, a jej alfa wynosi −1 pp."
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Stopa wymagana: $4+1{,}4\\cdot5=11\\%$. Prognoza 12% leży nad SML. Podana jest premia, więc nie odejmujemy od niej $R_f$.",
+  "podstawa": "Zakres KNF 8.4.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-014",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Model Sharpe'a i CAPM",
+  "typ": "teoria",
+  "tresc": "Linia rynku kapitałowego (CML) przedstawia zależność między oczekiwaną stopą zwrotu a:",
+  "odpowiedzi": {
+   "A": "ryzykiem specyficznym akcji",
+   "B": "wariancją składnika losowego",
+   "C": "betą dowolnych aktywów",
+   "D": "odchyleniem standardowym portfeli efektywnych"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Beta jest na osi poziomej SML, która dotyczy wszystkich aktywów.",
+  "podstawa": "Zakres KNF 8.4.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-015",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Model Sharpe'a i CAPM",
+  "typ": "obliczenia",
+  "tresc": "Beta akcji wynosi 1,5, odchylenie standardowe rynku 16%, a akcji 30%. Odchylenie składnika specyficznego wynosi:",
+  "odpowiedzi": {
+   "A": "14,00%",
+   "B": "24,00%",
+   "C": "6,00%",
+   "D": "18,00%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Systematyczne: $1{,}5\\cdot16=24\\%$. Specyficzne: $\\sqrt{30^2-24^2}=18\\%$. Odejmujemy wariancje, nie odchylenia.",
+  "podstawa": "Zakres KNF 8.3.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-016",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Model Sharpe'a i CAPM",
+  "typ": "teoria",
+  "tresc": "Linia charakterystyczna papieru wartościowego (SCL) ma nachylenie równe:",
+  "odpowiedzi": {
+   "A": "współczynnikowi beta tego papieru",
+   "B": "współczynnikowi Sharpe'a portfela rynkowego",
+   "C": "stopie wolnej od ryzyka",
+   "D": "premii za ryzyko rynkowe"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "SCL to regresja stóp zwrotu akcji względem stóp zwrotu rynku. Premia za ryzyko rynkowe jest nachyleniem SML.",
+  "podstawa": "Zakres KNF 8.3.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-017",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Model Sharpe'a i CAPM",
+  "typ": "obliczenia",
+  "tresc": "Portfel zawiera 50% akcji o becie 1,2, 30% akcji o becie 0,8 i 20% bonów skarbowych. Beta portfela wynosi:",
+  "odpowiedzi": {
+   "A": "1,00",
+   "B": "1,05",
+   "C": "0,84",
+   "D": "1,04"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$0{,}5\\cdot1{,}2+0{,}3\\cdot0{,}8+0{,}2\\cdot0=0{,}84$. Beta aktywa wolnego od ryzyka to zero.",
+  "podstawa": "Zakres KNF 8.3.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-018",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "typ": "obliczenia",
+  "tresc": "Portfel 200 000 zł ma utrzymywać 50% akcji i 50% obligacji. Akcje spadły o 20%, a obligacje zyskały 5%. Zgodnie z metodą stałej relacji należy:",
+  "odpowiedzi": {
+   "A": "kupić akcje za 25 000 zł",
+   "B": "sprzedać akcje za 12 500 zł",
+   "C": "kupić akcje za 12 500 zł",
+   "D": "kupić akcje za 20 000 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Akcje 80 000 zł, obligacje 105 000 zł, połowa z 185 000 zł to 92 500 zł. Brakuje 12 500 zł.",
+  "podstawa": "Zakres KNF 8.6.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-019",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "typ": "teoria",
+  "tresc": "Zwolennik półsilnej formy efektywności rynku uzna, że ponadprzeciętnych zysków systematycznie **nie** zapewni:",
+  "odpowiedzi": {
+   "A": "tylko analiza techniczna",
+   "B": "tylko analiza fundamentalna",
+   "C": "wykorzystanie informacji poufnej",
+   "D": "ani analiza techniczna, ani fundamentalna"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Ceny zawierają całą informację publiczną, w tym historię notowań i sprawozdania. Informacja poufna nadal dawałaby przewagę, ale jej użycie jest zakazane.",
+  "podstawa": "Zakres KNF 8.6.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-020",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "typ": "obliczenia",
+  "tresc": "W strategii CPPI portfel jest wart 500 000 zł, poziom chroniony 420 000 zł, a mnożnik 4. Kwota inwestowana w akcje wynosi:",
+  "odpowiedzi": {
+   "A": "125 000 zł",
+   "B": "180 000 zł",
+   "C": "80 000 zł",
+   "D": "320 000 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$4\\cdot(500\\,000-420\\,000)$.",
+  "podstawa": "Zakres KNF 8.6.6, 8.6.7",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-021",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "typ": "teoria",
+  "tresc": "Strategiczna alokacja aktywów polega na:",
+  "odpowiedzi": {
+   "A": "ustaleniu długoterminowych udziałów klas aktywów zgodnych z celami klienta",
+   "B": "codziennym kupowaniu akcji o najwyższej stopie zwrotu",
+   "C": "krótkoterminowym odchylaniu udziałów w celu wykorzystania okazji",
+   "D": "odtwarzaniu składu jednego indeksu akcji"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Krótkoterminowe odchylenia to alokacja taktyczna.",
+  "podstawa": "Zakres KNF 8.6.6",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-022",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "typ": "teoria",
+  "tresc": "Portfel obligacji typu „sztanga” (barbell) w porównaniu z portfelem typu „pocisk” (bullet) o tym samym duration ma:",
+  "odpowiedzi": {
+   "A": "wyłącznie obligacje średnioterminowe",
+   "B": "większą wypukłość",
+   "C": "mniejszą wypukłość",
+   "D": "zerowe ryzyko zmiany kształtu krzywej"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Rozproszenie przepływów w czasie zwiększa wypukłość. Sztanga łączy krótkie i długie terminy.",
+  "podstawa": "Zakres KNF 8.6.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-023",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "typ": "teoria",
+  "tresc": "Klient ma wysoką skłonność do ryzyka, ale za rok będzie potrzebował całego kapitału na zakup mieszkania. Odpowiedni portfel powinien mieć:",
+  "odpowiedzi": {
+   "A": "wysokie ryzyko, bo klient je akceptuje",
+   "B": "niskie ryzyko i wysoką płynność",
+   "C": "wyłącznie obligacje o najdłuższych terminach",
+   "D": "wyłącznie akcje małych spółek"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Zdolność do ponoszenia ryzyka jest niska z powodu krótkiego horyzontu i potrzeby płynności, a to ona ogranicza wybór.",
+  "podstawa": "Zakres KNF 8.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-024",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "typ": "obliczenia",
+  "tresc": "Portfel zarobił 14% przy odchyleniu standardowym 25% i becie 1,25. Stopa wolna od ryzyka wynosi 4%. Wskaźniki Sharpe'a i Treynora wynoszą:",
+  "odpowiedzi": {
+   "A": "8,00 oraz 0,40",
+   "B": "0,40 oraz 8,00",
+   "C": "0,56 oraz 11,20",
+   "D": "0,40 oraz 11,20"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$(14-4)/25=0{,}4$ i $(14-4)/1{,}25=8$ (w pp. na jednostkę bety).",
+  "podstawa": "Zakres KNF 8.7.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-025",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "typ": "obliczenia",
+  "tresc": "Portfel o becie 0,9 zarobił 10%. Rynek zarobił 9%, a stopa wolna od ryzyka to 3%. Alfa Jensena wynosi:",
+  "odpowiedzi": {
+   "A": "−1,10 pp.",
+   "B": "1,60 pp.",
+   "C": "1,90 pp.",
+   "D": "1,00 pp."
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$10-[3+0{,}9\\cdot(9-3)]=10-8{,}4$.",
+  "podstawa": "Zakres KNF 8.7.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-026",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "typ": "teoria",
+  "tresc": "Zarządzający nie ma wpływu na terminy wpłat i wypłat klienta. Jego umiejętności najlepiej oceni:",
+  "odpowiedzi": {
+   "A": "suma wpłat podzielona przez wartość końcową",
+   "B": "stopa zwrotu ważona kapitałem",
+   "C": "stopa zwrotu ważona czasem",
+   "D": "wewnętrzna stopa zwrotu przepływów klienta"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Stopa ważona czasem eliminuje wpływ przepływów klienta. Stopa ważona kapitałem to właśnie IRR przepływów.",
+  "podstawa": "Zakres KNF 8.7.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-027",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "typ": "teoria",
+  "tresc": "Zgodność ze standardami GIPS może zadeklarować:",
+  "odpowiedzi": {
+   "A": "firma zarządzająca aktywami jako całość",
+   "B": "pojedynczy fundusz",
+   "C": "pojedynczy zarządzający portfelem",
+   "D": "klient firmy zarządzającej"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Deklaracja obejmuje całą firmę, a wyniki prezentuje się w kompozytach.",
+  "podstawa": "Zakres KNF 8.7.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-028",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "typ": "teoria",
+  "tresc": "Portfel ma najwyższy wskaźnik Treynora, ale niski wskaźnik Sharpe'a w porównaniu z innymi. Najbardziej prawdopodobna przyczyna to:",
+  "odpowiedzi": {
+   "A": "beta równa 1",
+   "B": "pełna dywersyfikacja portfela",
+   "C": "duże ryzyko specyficzne, czyli słaba dywersyfikacja",
+   "D": "zerowa korelacja z aktywem wolnym od ryzyka"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Treynor uwzględnia tylko betę, więc nie widzi ryzyka specyficznego, które podnosi $\\sigma$ w mierniku Sharpe'a.",
+  "podstawa": "Zakres KNF 8.7.2, 8.7.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-029",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "typ": "teoria",
+  "tresc": "Do składników efektu zarządzania (management effect) w ocenie portfela obligacji nie należy:",
+  "odpowiedzi": {
+   "A": "interest rate anticipation effect",
+   "B": "policy effect",
+   "C": "analysis effect",
+   "D": "trading effect"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "policy effect wynika z długoterminowej duration uzgodnionej z klientem, a nie z decyzji zarządzającego w okresie oceny.",
+  "podstawa": "Zakres KNF 8.7",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-030",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "typ": "teoria",
+  "tresc": "Wskaźnik dywersyfikacji w podejściu Famy pokazuje:",
+  "odpowiedzi": {
+   "A": "udział ryzyka systematycznego w ryzyku całkowitym",
+   "B": "dodatkową stopę zwrotu wymaganą za niepełną dywersyfikację portfela",
+   "C": "liczbę spółek potrzebną do usunięcia ryzyka specyficznego",
+   "D": "różnicę między stopą zwrotu portfela a stopą zwrotu benchmarku"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Portfel niezdywersyfikowany niesie ryzyko specyficzne. Wskaźnik mówi, ile powinien za nie dodatkowo zarobić.",
+  "podstawa": "Zakres KNF 8.7",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-031",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "typ": "obliczenia",
+  "tresc": "$R_f=3\\%$, rynek: zysk 9%, $\\sigma_M=12\\%$. Portfel zarobił 14%, $\\beta=1{,}5$, $\\sigma=20\\%$. Selektywność netto według Famy wynosi:",
+  "odpowiedzi": {
+   "A": "11 pp.",
+   "B": "2 pp.",
+   "C": "1 pp.",
+   "D": "5 pp."
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Wymagana stopa przy ryzyku całkowitym: $3+\\frac{20}{12}\\cdot6=13\\%$. Selektywność netto: $14-13=1$ pp. Wynik 2 pp. to selektywność liczona z bety.",
+  "podstawa": "Zakres KNF 8.7",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-032",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "typ": "obliczenia",
+  "tresc": "Wskaźnik Treynora portfela wynosi 8%, beta 0,9, a premia za ryzyko rynkowe 6%. Alfa Jensena wynosi:",
+  "odpowiedzi": {
+   "A": "−1,8 pp.",
+   "B": "7,2 pp.",
+   "C": "2 pp.",
+   "D": "1,8 pp."
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$\\alpha=\\beta\\,(T-(R_M-R_f))=0{,}9\\cdot(8-6)=1{,}8$ pp.",
+  "podstawa": "Zakres KNF 8.7",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-033",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "typ": "teoria",
+  "tresc": "W atrybucji wyników przeważenie sektora, który okazał się lepszy od całego benchmarku, daje dodatni efekt:",
+  "odpowiedzi": {
+   "A": "duration",
+   "B": "alokacji",
+   "C": "skali",
+   "D": "selekcji"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Alokacja dotyczy wag sektorów. Selekcja dotyczy wyboru lepszych papierów wewnątrz sektora.",
+  "podstawa": "Zakres KNF 8.7",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-034",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "typ": "teoria",
+  "tresc": "Do pasywnych technik zarządzania portfelem akcji nie należy:",
+  "odpowiedzi": {
+   "A": "sampling",
+   "B": "full replication",
+   "C": "earnings momentum",
+   "D": "quadratic optimization"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "earnings momentum polega na wyborze spółek, których zyski rosną szybciej od oczekiwań. To aktywna próba pokonania rynku.",
+  "podstawa": "Zakres KNF 8.6",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-035",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "typ": "teoria",
+  "tresc": "Rozważ stwierdzenia. I. Kontrakty futures zmieniają rozkład wyników portfela symetrycznie; II. Kupione opcje put zmieniają go asymetrycznie; III. Kontrakty na indeks służą głównie ograniczaniu ryzyka specyficznego. Prawdziwe są stwierdzenia:",
+  "odpowiedzi": {
+   "A": "II, III",
+   "B": "I, II, III",
+   "C": "I, III",
+   "D": "I, II"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Kontrakty i opcje na indeks ograniczają ryzyko systematyczne. Specyficzne zmniejsza dywersyfikacja.",
+  "podstawa": "Zakres KNF 8.6",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-036",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "typ": "teoria",
+  "tresc": "Strategie dopasowania i immunizacji portfela obligacji stosuje się przede wszystkim, gdy:",
+  "odpowiedzi": {
+   "A": "portfel ma pokonać indeks akcji",
+   "B": "inwestor oczekuje silnego spadku stóp procentowych",
+   "C": "rynek obligacji jest nieefektywny",
+   "D": "zobowiązania inwestora są znane"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Dopasowanie wpływów i duration ma zapewnić pieniądze na konkretne przyszłe wypłaty.",
+  "podstawa": "Zakres KNF 8.6",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-037",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "typ": "teoria",
+  "tresc": "Inwestor na początku kariery ma długi horyzont i mały majątek. Znajduje się w fazie:",
+  "odpowiedzi": {
+   "A": "wydatków",
+   "B": "konsolidacji",
+   "C": "akumulacji",
+   "D": "obdarowywania"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "W fazie akumulacji można przyjąć wyższe ryzyko, bo jest czas na odrobienie strat.",
+  "podstawa": "Zakres KNF 8.6",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-038",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Model Sharpe'a i CAPM",
+  "typ": "teoria",
+  "tresc": "Inwestorzy stali się mniej skłonni do ryzyka, a stopa wolna od ryzyka się nie zmieniła. Linia SML:",
+  "odpowiedzi": {
+   "A": "staje się mniej stroma",
+   "B": "nie zmienia się, a rosną bety spółek",
+   "C": "staje się bardziej stroma",
+   "D": "przesuwa się równolegle w górę"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Rośnie premia za ryzyko rynkowe, czyli nachylenie SML. Przesunięcie równoległe wywołałaby zmiana stopy wolnej od ryzyka.",
+  "podstawa": "Zakres KNF 8.4.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ }
+]

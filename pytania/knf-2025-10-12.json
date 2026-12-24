@@ -1,0 +1,2283 @@
+[
+ {
+  "id": "knf-2025-10-12-001",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "teoria",
+  "tresc": "Zgodnie ze Szczegółowymi Zasadami Obrotu Giełdowego w systemie UTP dokładna wartość minimalnej wielkości zmiany ceny dla poszczególnych akcji (krok notowań), określona jest:",
+  "odpowiedzi": {
+   "A": "w Szczegółowych Zasadach Obrotu Giełdowego w systemie UTP",
+   "B": "w Regulaminie Giełdy",
+   "C": "przez Zarząd Giełdy lub upoważnionego przez Zarząd Giełdy pracownika Giełdy",
+   "D": "przez przewodniczącego sesji"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Zasady opisują, jak ustala się krok notowań, ale konkretną wartość dla danej akcji podaje Zarząd Giełdy lub upoważniony pracownik. Zależy ona od ceny i płynności akcji, więc zmienia się w czasie.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), krok notowań",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 1",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2025-10-12-002",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Wycena i stopy zwrotu z obligacji",
+  "typ": "obliczenia",
+  "tresc": "Ile wynosi stopa zwrotu do wykupu (ang. yield to maturity) obligacji zerokuponowej, jeżeli na czternaście lat przed wykupem jej cena równa jest 555,00 PLN, przy nominale wynoszącym 5.000,00 PLN?",
+  "odpowiedzi": {
+   "A": "14%",
+   "B": "15%",
+   "C": "16%",
+   "D": "17%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "YTM = (5 000 / 555)^(1/14) − 1 = 17,00%.",
+  "podstawa": "Wycena obligacji zerokuponowej",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 2",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-003",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Modele wyceny opcji",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących zagadnienia wyceny opcji jest nieprawdziwe,",
+  "odpowiedzi": {
+   "A": "model Cox’a-Ross’a-Rubinstein’a wykorzystuje zasadę wyceny arbitrażowej",
+   "B": "w przypadku opcji amerykańskich, model Cox’a-Ross’a-Rubinstein’a może być stosowany do wyceny wyłącznie amerykańskiej opcji kupna (call) na instrument bazowy, który nie przynosi dochodów w okresie do wygaśnięcia opcji",
+   "C": "założenie geometrycznego ruchu Browna implikuje podstawową właściwość modelu Black’a-Choles’a-Merton’a, mianowicie to, że rozkład ceny instrumentu bazowego w dowolnym momencie, w szczególności w momencie wygaśnięcia opcji, jest to rozkład logarytmiczno-normalny",
+   "D": "w modelu Black’a-Choles’a-Merton’a powinna być stosowana stopa procentowa uzyskana przy zastosowaniu kapitalizacji ciągłej"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Drzewo dwumianowe pozwala sprawdzić opłacalność wcześniejszego wykonania w każdym węźle, więc nadaje się do każdej opcji amerykańskiej, także put i na instrument z dochodem. Zdanie B niesłusznie to zawęża.",
+  "podstawa": "Modele CRR i Blacka-Scholesa-Mertona",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 3",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-004",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Konsolidacja",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości, przez jednostkę będącą spółką handlową lub przedsiębiorstwem państwowym, sprawującą wraz z innymi udziałowcami współkontrolę nad jednostką współzależną, rozumie się:",
+  "odpowiedzi": {
+   "A": "jednostkę dominującą niższego szczebla",
+   "B": "jednostkę dominującą wyższego szczebla",
+   "C": "wspólnika jednostki współzależnej",
+   "D": "żadna z powyższych"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "To definicja wspólnika jednostki współzależnej. Jednostka dominująca sprawuje kontrolę samodzielnie, a nie wspólnie z innymi.",
+  "podstawa": "Ustawa o rachunkowości, art. 3 ust. 1",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 4",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-005",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Obrót instrumentami pochodnymi na GPW",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Regulaminem Giełdy, podmioty dokonujące obrotu instrumentami pochodnymi zobowiązane są wnosić odpowiednie depozyty, w formie i wysokości określonej przez:",
+  "odpowiedzi": {
+   "A": "Giełdę",
+   "B": "Krajowy Depozyt Papierów Wartościowych S.A",
+   "C": "KDPW_CCP S.A",
+   "D": "Krajową Izbę Rozliczeniową S.A"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Formę i wysokość depozytów ustala KDPW_CCP, bo to on rozlicza transakcje pochodne i gwarantuje ich wykonanie.",
+  "podstawa": "Regulamin Giełdy, depozyty zabezpieczające",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 5",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-006",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "obliczenia",
+  "tresc": "Jaką kwotę powinien odkładać inwestor na koniec każdego kolejnego półrocza na swoje konto oszczędnościowe oprocentowane roczną stopą procentową równą 10% (odsetki kapitalizowane są półrocznie), żeby po 5 latach oszczędzania zgromadzić kwotę równą dokładnie 159.739,33 PLN?",
+  "odpowiedzi": {
+   "A": "9.500 PLN",
+   "B": "10.023 PLN",
+   "C": "12.700 PLN",
+   "D": "26.165 PLN"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Stopa za półrocze 5%, 10 wpłat. Wpłata = 159 739,33 / [(1,05^10 − 1) / 0,05] = 12 700,01 PLN.",
+  "podstawa": "Matematyka finansowa: wartość przyszła renty z dołu",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 6",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-007",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "typ": "obliczenia",
+  "tresc": "W Spółce WWW w 2023 r. średni okres inkasa (average collection period) wyniósł 26 dni, średni okres realizacji obrotu zapasami (average inventory processing turnover) wyniósł 33 dni, zaś okres płatności zobowiązań (payables payment period) wyniósł 28 dni. Przy powyższych danych, cykl konwersji gotówki wyniesie:",
+  "odpowiedzi": {
+   "A": "27",
+   "B": "28",
+   "C": "29",
+   "D": "31"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Cykl = 26 + 33 − 28 = 31,00 dni.",
+  "podstawa": "Cykl konwersji gotówki",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 7",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-008",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "typ": "teoria",
+  "tresc": "W analizie atrybutowej rentowności portfela inwestycji, za pomocą efektu doboru (ang. selection effect) mierzy się:",
+  "odpowiedzi": {
+   "A": "jak bardzo ryzyko systematyczne (współczynnik beta) różni się od ryzyka portfela wzorcowego",
+   "B": "przeinwestowanie lub niedoinwestowanie w określony segment rynku, odnosząc zwroty z portfela inwestycji dokonanych w tym segmencie do całkowitego zwrotu z portfela wzorcowego",
+   "C": "rentowność portfela inwestora z inwestycjami dokonanymi w takie segmenty rynku, które generują wyższe zwroty niż zwroty z portfela wzorcowego",
+   "D": "dodatkowy zwrot z tytułu niepełnej dywersyfikacji portfela"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Efekt doboru pokazuje, ile dały konkretne papiery w segmencie w porównaniu z segmentem portfela wzorcowego. Odpowiedź B opisuje efekt alokacji.",
+  "podstawa": "Analiza atrybutowa portfela",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 8",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-009",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "typ": "teoria",
+  "tresc": "Zgodnie z rozporządzeniem Ministra Finansów z dnia 6 czerwca 2025 r. w sprawie informacji bieżących i okresowych przekazywanych przez emitentów papierów wartościowych oraz warunków uznawania za równoważne informacji wymaganych przepisami prawa państwa niebędącego państwem członkowskim, do raportów okresowych przekazywanych przez emitenta nie zalicza się raportu:",
+  "odpowiedzi": {
+   "A": "miesięcznego",
+   "B": "kwartalnego",
+   "C": "półrocznego",
+   "D": "rocznego"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Raporty okresowe to kwartalne, półroczne i roczne. Raportu miesięcznego przepisy nie przewidują, choć część spółek publikuje takie dane dobrowolnie.",
+  "podstawa": "Rozporządzenie MF z 6 czerwca 2025 r. o informacjach bieżących i okresowych",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 9",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-010",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących opcji realnych jest nieprawdziwe:",
+  "odpowiedzi": {
+   "A": "opcja opóźnienia (ang. option to delay) może być interpretowana jako amerykańska opcja sprzedaży (put), w której cena wykonania opcji to wartość nakładów inwestycyjnych, termin wygaśnięcia opcji to okres, na jaki firma ma wyłączność praw do realizacji, a cena instrumentu bazowego to NPV projektu",
+   "B": "wartość opcji realnej jest tym wyższa, im większa jest niepewność",
+   "C": "z reguły wyróżnia się dwie grupy opcji realnych: opcje „wbudowane” w projekt (wynikające ze specyfiki branży, firmy lub projektu) i opcje „kreowane” przez projekt (takie, które nie istniałyby, gdyby nie realizacja wcześniejszych zamierzeń)",
+   "D": "opcja zmiany skali działalności operacyjnej (ang. option to alter operating scale) polegająca na rozszerzeniu działalności (ang. expand the scale) może być interpretowana jako amerykańska opcja kupna (call)"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Opcja opóźnienia to prawo do zainwestowania później, czyli prawo „kupna\" projektu. Odpowiada amerykańskiej opcji call, a nie put.",
+  "podstawa": "Opcje realne",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 10",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-011",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "typ": "teoria",
+  "tresc": "Zgodnie z rozporządzeniem Ministra Finansów w sprawie trybu i warunków postępowania firm inwestycyjnych, banków państwowych prowadzących działalność maklerską, banków, o których mowa w art. 70 ust. 2 ustawy o obrocie instrumentami finansowymi, oraz banków powierniczych, firma inwestycyjna przekazuje klientowi lub potencjalnemu klientowi informacje o warunkach umowy lub umów zawieranych w ramach sprzedaży krzyżowej w sposób: I. rzetelny, dokładny i niewprowadzający w błąd, II. odpowiedni i zrozumiały dla przeciętnego przedstawiciela grupy, do której są one kierowane lub do której mogą dotrzeć, III. spójny, w szczególności przez jednolite i zbiorcze prezentowanie korzyści, ograniczeń i ryzyk związanych ze sprzedażą krzyżową.",
+  "odpowiedzi": {
+   "A": "I",
+   "B": "II",
+   "C": "I, II, III",
+   "D": "III"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Informacja o sprzedaży krzyżowej musi być rzetelna, zrozumiała dla odbiorcy i spójna. Wszystkie trzy cechy są wymagane jednocześnie.",
+  "podstawa": "Rozporządzenie MF w sprawie trybu i warunków postępowania firm inwestycyjnych",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 11",
+  "trudnosc": 1,
+  "nieaktualne": false,
+  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2025-10-12-012",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących wartości bieżącej renty są nieprawdziwe: I. im niższa stopa procentowa, tym niższa wartość bieżąca renty, II. im niższa wielkość renty, tym niższa wartość bieżąca renty, III. im większa liczba rent, tym niższa wartość bieżąca renty, IV. wartość bieżąca renty płatnej z dołu jest równa wartości bieżącej renty płatnej z góry podzielonej przez czynnik równy 1 plus stopa procentowa. Wersje odpowiedzi:",
+  "odpowiedzi": {
+   "A": "(I, III)",
+   "B": "(I, IV)",
+   "C": "(II, IV)",
+   "D": "(II, III)"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Nieprawdziwe są I i III. Niższa stopa zwiększa wartość bieżącą, a większa liczba rat też ją zwiększa. Zdania II i IV są poprawne.",
+  "podstawa": "Matematyka finansowa: wartość bieżąca renty",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 12",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-013",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą Kodeks spółek handlowych spółką jednoosobową może być:",
+  "odpowiedzi": {
+   "A": "spółka osobowa",
+   "B": "spółka osobowa lub spółka kapitałowa",
+   "C": "spółka komandytowa",
+   "D": "spółka z ograniczoną odpowiedzialnością"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Spółka jednoosobowa to spółka kapitałowa, której wszystkie udziały lub akcje ma jeden wspólnik. Spółka osobowa z natury potrzebuje co najmniej dwóch wspólników.",
+  "podstawa": "Kodeks spółek handlowych, art. 4 § 1 pkt 3",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 13",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-014",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Regulaminem Giełdy, Zarząd Giełdy w przypadku zniesienia dematerializacji instrumentu finansowego:",
+  "odpowiedzi": {
+   "A": "może wykluczyć taki instrument finansowy z obrotu giełdowego",
+   "B": "może zawiesić obrót takim instrumentem finansowym",
+   "C": "zawiesza obrót takim instrumentem finansowym",
+   "D": "żadne z powyższych"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Przy zniesieniu dematerializacji zarząd wyklucza instrument obowiązkowo. Słowo „może\" w A i B oraz zawieszenie w C opisują co innego.",
+  "podstawa": "Regulamin Giełdy, wykluczenie z obrotu",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 14",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-015",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obligacjach, co do zasady uchwały zgromadzenia obligatariuszy w sprawie zmiany postanowień kwalifikowanych warunków emisji zapadają:",
+  "odpowiedzi": {
+   "A": "zwykłą większością głosów",
+   "B": "bezwzględną większością głosów",
+   "C": "większością 2/3 głosów",
+   "D": "większością 3/4 głosów"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Kwalifikowane warunki emisji to najważniejsze prawa, m.in. wysokość i terminy świadczeń. Ich zmiana wymaga co do zasady 3/4 głosów.",
+  "podstawa": "Ustawa o obligacjach, zgromadzenie obligatariuszy",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 15",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-016",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości, nie rzadziej niż na dzień bilansowy, wycenia się:",
+  "odpowiedzi": {
+   "A": "aktywa i pasywa",
+   "B": "tylko aktywa",
+   "C": "tylko pasywa",
+   "D": "tylko zobowiązania"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Nie rzadziej niż na dzień bilansowy wycenia się i aktywa, i pasywa. Wykluczenie którejkolwiek strony bilansu jest błędem.",
+  "podstawa": "Ustawa o rachunkowości, art. 28 ust. 1",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 16",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-017",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości, księgi rachunkowe, z uwzględnieniem techniki ich prowadzenia, powinny być między innymi:",
+  "odpowiedzi": {
+   "A": "wyraźnie oznaczone co do roku obrotowego, okresu sprawozdawczego i daty sporządzenia",
+   "B": "wyraźnie oznaczone wyłącznie co do roku obrotowego i okresu sprawozdawczego",
+   "C": "wyraźnie oznaczone wyłącznie co do roku obrotowego i daty sporządzenia",
+   "D": "wyraźnie oznaczone wyłącznie co do okresu sprawozdawczego i daty sporządzenia"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Księgi muszą mieć oznaczone wszystkie trzy elementy: rok obrotowy, okres sprawozdawczy i datę sporządzenia.",
+  "podstawa": "Ustawa o rachunkowości, art. 13 ust. 4",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 17",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-018",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości, przez aktywa netto rozumie się aktywa jednostki pomniejszone o zobowiązania, odpowiadające wartościowo:",
+  "odpowiedzi": {
+   "A": "zobowiązaniom netto",
+   "B": "zobowiązaniom uwarunkowanym",
+   "C": "kapitałowi (funduszowi) własnemu",
+   "D": "kapitałowi obcemu"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Aktywa minus zobowiązania to kapitał własny. Wynika to wprost z równania bilansowego.",
+  "podstawa": "Ustawa o rachunkowości, art. 3 ust. 1 pkt 29",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 18",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-019",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "obliczenia",
+  "tresc": "Jeżeli inwestor odkłada po 1.980 PLN na koniec każdego kwartału na swoje konto oszczędnościowe z kwartalną kapitalizacją odsetek, to jakie powinno być oprocentowanie tego konta w skali roku, aby po 5 latach oszczędzania suma jego oszczędności na tym koncie była równa 43.597,62 PLN?",
+  "odpowiedzi": {
+   "A": "1%",
+   "B": "2%",
+   "C": "3%",
+   "D": "4%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "43 597,62 / 1 980 = 22,019. Tyle wynosi współczynnik wartości przyszłej renty dla 20 kwartałów przy 1% na kwartał. Rocznie: 4 × 1% = 4%. Odpowiedź A to stopa kwartalna.",
+  "podstawa": "Matematyka finansowa: wartość przyszła renty z dołu",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 19",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-020",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących strategii inwestowania w obligacje jest nieprawdziwe:",
+  "odpowiedzi": {
+   "A": "podstawowym warunkiem stosowania strategii dopasowania przepływów pieniężnych (ang. cash flow matching) jest duża liczba różnych rodzajów obligacji o różnych terminach wykupu na rynku",
+   "B": "istotą strategii immunizacji (ang. immunization) jest niewielka wrażliwość portfela utworzonego według założeń tej strategii na ryzyko stopy procentowej",
+   "C": "strategie pasywne inwestowania w obligacje zakładają efektywność, w tym m.in. brak niedowartościowanych bądź przewartościowanych obligacji",
+   "D": "inwestor wykorzystujący aktywne strategie inwestowania w obligacje, w sytuacji oczekiwanego wzrostu stóp procentowych, powinien zwiększyć duration portfela"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Przy wzroście stóp ceny obligacji spadają, a najmocniej tych z wysokim duration. Inwestor powinien więc skrócić duration, a nie wydłużyć.",
+  "podstawa": "Strategie inwestowania w obligacje",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 20",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-021",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "typ": "teoria",
+  "tresc": "Zgodnie z rozporządzeniem delegowanym Komisji (UE) 2017/565 uzupełniające dyrektywę Parlamentu Europejskiego i Rady 2014/65/UE w odniesieniu do wymogów organizacyjnych i warunków prowadzenia działalności przez firmy inwestycyjne oraz pojęć zdefiniowanych na potrzeby tej dyrektywy, w zakresie obowiązków firm inwestycyjnych nie jest prawdą, że firmy inwestycyjne:",
+  "odpowiedzi": {
+   "A": "ustanawiają, wdrażają i utrzymują systemy i procedury, które zapewniają właściwy stopień bezpieczeństwa, rzetelności i poufności informacji, uwzględniając przy tym charakter danych informacji",
+   "B": "ustanawiają, wdrażają i utrzymują strategie i procedury księgowe, które umożliwiają terminowe dostarczenie właściwemu organowi, na jego wniosek, sprawozdań finansowych, które dają prawdziwy i rzetelny obraz ich sytuacji finansowej oraz są zgodne ze wszystkimi obowiązującymi standardami i regułami rachunkowości",
+   "C": "ustanawiają, wdrażają i utrzymują efektywny system sprawozdawczości wewnętrznej i przekazywania informacji na wszystkich właściwych szczeblach organizacyjnych firmy inwestycyjnej",
+   "D": "monitorują i regularnie oceniają adekwatność i skuteczność stosowanych przez siebie systemów, mechanizmów kontroli wewnętrznej i rozwiązań przyjętych zgodnie z ust. 1–4 oraz podejmują odpowiednie środki w celu wyeliminowania wszelkich nieprawidłowości - w przypadku, gdy uzasadnia to charakter, skala i stopień złożoności prowadzonej przez firmę inwestycyjną działalności gospodarczej, a także charakter i zasięg usług i działań inwestycyjnych wykonywanych w toku takiej działalności"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Monitorowanie i ocena własnych systemów kontroli to obowiązek każdej firmy. Zdanie D uzależnia go od skali i złożoności działalności, dlatego jest nieprawdziwe.",
+  "podstawa": "Rozporządzenie delegowane (UE) 2017/565, art. 21 ust. 5",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 21",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-022",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "teoria",
+  "tresc": "Zgodnie ze Szczegółowymi Zasadami Obrotu Giełdowego w systemie UTP, akcje zakwalifikowane do segmentu rynku regulowanego LISTA ALERTÓW notowane są w:",
+  "odpowiedzi": {
+   "A": "systemie notowań ciągłych",
+   "B": "systemie kursu jednolitego",
+   "C": "systemie animatora rynku",
+   "D": "systemie wskazanym przez przewodniczącego sesji"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Akcje z Listy Alertów notuje się w systemie kursu jednolitego. Rzadsze ustalanie kursu ogranicza gwałtowne ruchy na spółkach o podwyższonym ryzyku.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), Lista Alertów",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 22",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2025-10-12-023",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami finansowymi, agent firmy inwestycyjnej może wykonywać czynności: I. pozyskiwania klientów lub potencjalnych klientów usług maklerskich, w tym informowania o zakresie usług maklerskich świadczonych przez firmę inwestycyjną, II. związane z zawieraniem umów o świadczenie usług maklerskich, III. pozyskiwania posiadaczy lub potencjalnych posiadaczy lokaty strukturyzowanej, IV. odbierania oświadczeń woli klienta dla firmy inwestycyjnej.",
+  "odpowiedzi": {
+   "A": "II",
+   "B": "I, II, III, IV",
+   "C": "I, II",
+   "D": "I"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Agent może pozyskiwać klientów, zawierać umowy, szukać posiadaczy lokat strukturyzowanych i odbierać oświadczenia woli klienta. Wszystkie cztery czynności są dozwolone.",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 79",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 23",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-024",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących NPV jest nieprawdziwe:",
+  "odpowiedzi": {
+   "A": "dodatnia wartość NPV oznacza, że generowane przez projekt przepływy pieniężne są wystarczające do pokrycia nakładów inwestycyjnych uzyskanych po koszcie kapitału równym stopie dyskontowej i do wygenerowania nadwyżki o wartości równej NPV",
+   "B": "wraz ze spadkiem stopy dyskontowej (kosztu kapitału) spada NPV projektu, a zatem efektywność projektu maleje",
+   "C": "ujemna wartość NPV projektu oznacza, że lepszym rozwiązaniem (niż projekt rzeczowy) jest inwestycja na rynku finansowym",
+   "D": "profil NPV to narzędzie szczególnie przydatne przy analizie projektów o niekonwencjonalnych przepływach pieniężnych oraz projektów wzajemnie wykluczających się"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Niższa stopa dyskontowa zwiększa wartość bieżącą przyszłych wpływów, więc NPV typowego projektu rośnie, a nie spada.",
+  "podstawa": "Wartość bieżąca netto",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 24",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-025",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Modele dywidendowe",
+  "typ": "obliczenia",
+  "tresc": "Akcje spółki GH wyceniane są zgodnie z modelem Gordona na 780 PLN, przy wymaganej stopie zwrotu dla akcji tej spółki równej 11,91% oraz stopie zwrotu z kapitału własnego (ROE) równej 19,00%. Ile wynosi stopa zysków zatrzymanych (ang. retention rate), jeżeli prognozowana na koniec roku dywidenda osiąga wartość 27,69 PLN?",
+  "odpowiedzi": {
+   "A": "28%",
+   "B": "32%",
+   "C": "44%",
+   "D": "56%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "k − g = 27,69 / 780 = 3,55%, więc g = 11,91 − 3,55 = 8,36%. Stopa zysków zatrzymanych = 8,36 / 19,00 = 44,00%. Odpowiedź D to stopa wypłaty.",
+  "podstawa": "Model Gordona i zrównoważona stopa wzrostu",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 25",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-026",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Regulaminem Giełdy, pojęcie dostępu sponsorowanego jest rodzajem:",
+  "odpowiedzi": {
+   "A": "handlu algorytmicznego",
+   "B": "handlu wysokich częstotliwości",
+   "C": "bezpośredniego dostępu elektronicznego",
+   "D": "usługi kolokacji"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Dostęp sponsorowany jest odmianą bezpośredniego dostępu elektronicznego (DEA). Kolokacja to umieszczenie serwera w pobliżu systemu giełdy.",
+  "podstawa": "Regulamin Giełdy, definicje",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 26",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-027",
+  "dzial": "Matematyka finansowa",
+  "temat": "Kredyty",
+  "typ": "obliczenia",
+  "tresc": "Inwestor zaciągnął kredyt inwestycyjny na 6 lat spłacany w kwartalnych ratach metodą równych rat kapitałowo-odsetkowych. Jakiej wysokości kwartalną ratę kapitałowo-odsetkową płaci inwestor, jeżeli zaciągnął kredyt w kwocie 66.476,92 PLN, a roczna stopa procentowa kształtuje się na poziomie 16% (raty będą płacone z dołu)?",
+  "odpowiedzi": {
+   "A": "1.268 PLN",
+   "B": "1.804 PLN",
+   "C": "4.360 PLN",
+   "D": "10.947 PLN"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Stopa za kwartał 4%, 24 raty. Rata = 66 476,92 / [(1 − 1,04^−24) / 0,04] = 4 360,01 PLN.",
+  "podstawa": "Matematyka finansowa: kredyt w równych ratach",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 27",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-028",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami finansowymi, firma inwestycyjna wykonuje zlecenia nabycia lub zbycia kontraktów na różnicę, dla których depozyt zabezpieczający nie jest określany przez CCP, złożone przez klienta detalicznego pod warunkiem, że depozyt zabezpieczający wymagany dla danego instrumentu finansowego jest nie mniejszy niż:",
+  "odpowiedzi": {
+   "A": "1% wartości nominalnej tego instrumentu finansowego",
+   "B": "1% wartości transakcji na tym instrumencie finansowym",
+   "C": "5% wartości nominalnej tego instrumentu finansowego",
+   "D": "5% wartości transakcji na tym instrumencie finansowym"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Według klucza minimalny depozyt dla klienta detalicznego to 1% wartości nominalnej instrumentu, a nie wartości transakcji.",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, depozyt przy kontraktach na różnicę",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 28",
+  "trudnosc": 3,
+  "nieaktualne": false,
+  "uwaga": "Decyzje KNF o interwencji produktowej mogą wymagać wyższych depozytów dla poszczególnych klas CFD, sprawdź aktualny stan. Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2025-10-12-029",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości, przez Europejski Obszar Gospodarczy rozumie się:",
+  "odpowiedzi": {
+   "A": "kraje Unii Europejskiej oraz Islandię, Liechtenstein i Norwegię",
+   "B": "wyłącznie kraje Unii Europejskiej",
+   "C": "wyłącznie Norwegię, Islandię, i Liechtenstein",
+   "D": "wyłącznie kraje Unii Europejskiej i Norwegię"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "EOG to państwa Unii Europejskiej oraz Islandia, Liechtenstein i Norwegia. Szwajcaria do niego nie należy.",
+  "podstawa": "Ustawa o rachunkowości, art. 3 ust. 1",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 29",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-030",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Regulaminem Giełdy członek giełdy określa zasady nabywania i zbywania instrumentów finansowych notowanych na giełdzie przez członków swoich organów, pracowników lub inne osoby, których:",
+  "odpowiedzi": {
+   "A": "zatrudnił na podstawie umowy o pracę, ponieważ wówczas ma prawo nadzoru nad pracownikiem",
+   "B": "zakres obowiązków obejmuje czynności związane z obrotem giełdowym",
+   "C": "wskazał w Krajowym Rejestrze Sądowym",
+   "D": "wskazał w Centralnym Rejestrze Beneficjentów Rzeczywistych"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Zasady obejmują osoby, które w pracy mają kontakt z obrotem giełdowym. Decyduje zakres obowiązków, a nie rodzaj umowy.",
+  "podstawa": "Regulamin Giełdy, obowiązki członka giełdy",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 30",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-031",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami finansowymi, okres przechowywania i archiwizacji dokumentów, nagrań rozmów telefonicznych, korespondencji elektronicznej oraz innych informacji sporządzanych, przekazywanych lub otrzymywanych w związku ze świadczonymi usługami maklerskimi wynosi 5 lat. Komisja Nadzoru Finansowego może go wydłużyć o:",
+  "odpowiedzi": {
+   "A": "1 rok",
+   "B": "2 lata",
+   "C": "5 lat",
+   "D": "10 lat"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Podstawowy okres to 5 lat, a KNF może zażądać dłuższego, dodając do 2 lat. Łącznie daje to najwyżej 7 lat.",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 83a",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 31",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-032",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Opcje",
+  "typ": "teoria",
+  "tresc": "Inwestor chcący zbadać wrażliwość współczynnika delta na zmiany ceny instrumentu bazowego, powinien w tym celu wykorzystać współczynnik grecki noszący nazwę:",
+  "odpowiedzi": {
+   "A": "Gamma",
+   "B": "Kappa",
+   "C": "Rho",
+   "D": "Sigma"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Wrażliwość delty na cenę instrumentu bazowego to gamma. Rho dotyczy stopy procentowej, kappa zmienności.",
+  "podstawa": "Współczynniki greckie",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 32",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-033",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Zasadami Etyki Zawodowej Maklerów i Doradców, co do zasady, makler:",
+  "odpowiedzi": {
+   "A": "może posiadać rachunki inwestycyjne umiejscowione w innej firmie inwestycyjnej, jeżeli jest to niezbędne do korzystania z usług, które nie są świadczone przez jego pracodawcę",
+   "B": "nie może posiadać kilku rachunków inwestycyjnych lub rachunków w innych firmach inwestycyjnych, nawet jeżeli wynika to z obowiązujących przepisów prawa lub z praktyki obrotu",
+   "C": "musi posiadać jeden rachunek inwestycyjny",
+   "D": "żadne z powyższych"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Makler powinien inwestować u pracodawcy, ale może mieć rachunek gdzie indziej, jeśli potrzebuje usługi, której pracodawca nie oferuje.",
+  "podstawa": "Zasady Etyki Zawodowej Maklerów i Doradców",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 33",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-034",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą Kodeks cywilny, jeżeli osoba prawna nie może być reprezentowana lub prowadzić swoich spraw ze względu na brak organu albo brak w składzie organu uprawnionego do jej reprezentowania, sąd ustanawia dla niej:",
+  "odpowiedzi": {
+   "A": "likwidatora",
+   "B": "opiekuna",
+   "C": "syndyka",
+   "D": "kuratora"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Przy braku organu sąd ustanawia kuratora. Syndyk pojawia się w upadłości, a likwidator w likwidacji.",
+  "podstawa": "Kodeks cywilny, art. 42",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 34",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-035",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "teoria",
+  "tresc": "Zgodnie ze Szczegółowymi Zasadami Obrotu Giełdowego w systemie UTP, wniosek o dopuszczenie akcji do obrotu giełdowego powinien zawierać w szczególności kod identyfikujący emitenta, nadawany przez uprawnioną do tego instytucję. Kod identyfikujący emitenta to:",
+  "odpowiedzi": {
+   "A": "International Securities Identification Number - ISIN",
+   "B": "Legal Entity Identifier - LEI",
+   "C": "Numer w Rejestrze Urzędu Komisji Nadzoru Finansowego - NRUKNF",
+   "D": "Pozycja z Centralnej Ewidencji i Informacji o Działalności Gospodarczej - CEIDG"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "LEI identyfikuje podmiot, a ISIN konkretny papier wartościowy. To najczęstsza pomyłka w tym pytaniu.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), wniosek o dopuszczenie",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 35",
+  "trudnosc": 1,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2025-10-12-036",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "typ": "teoria",
+  "tresc": "Zgodnie z rozporządzeniem Ministra Finansów w sprawie szczegółowych warunków technicznych i organizacyjnych dla firm inwestycyjnych, banków państwowych prowadzących działalność maklerską, banków, o których mowa w art. 70 ust. 2 ustawy o obrocie instrumentami finansowymi, i banków powierniczych, firma inwestycyjna świadcząca usługi przechowywania lub rejestrowania instrumentów finansowych oraz prowadzenia rachunków pieniężnych: I. przechowuje lub rejestruje aktywa klienta w sposób umożliwiający w każdej chwili wyodrębnienie aktywów przechowywanych na jego rzecz od aktywów innego klienta oraz od aktywów własnych firmy inwestycyjnej, II. regularnie sprawdza stan prowadzonych przez firmę inwestycyjną rachunków, ewidencji i rejestrów z rachunkami, ewidencjami i rejestrami prowadzonymi przez podmiot przechowujący aktywa na zlecenie firmy inwestycyjnej, III. podejmuje działania niezbędne do zapewnienia, że posiadane przez firmę inwestycyjną dane dotyczące rodzaju i liczby instrumentów finansowych oraz wysokości środków pieniężnych należących do klienta są rzetelne, dokładne i zgodne ze stanem faktycznym.",
+  "odpowiedzi": {
+   "A": "I",
+   "B": "III",
+   "C": "II",
+   "D": "I, II, III"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Ochrona aktywów klienta opiera się na wyodrębnieniu, regularnym uzgadnianiu stanów i rzetelności danych. Wszystkie punkty są obowiązkowe.",
+  "podstawa": "Rozporządzenie MF o warunkach technicznych i organizacyjnych firm inwestycyjnych",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 36",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2025-10-12-037",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Regulaminem Giełdy Zarząd Giełdy rozpatrując wniosek o dopuszczenie akcji emitenta do obrotu giełdowego (akcje nie są objęte gwarancjami np. państwowymi czy samorządowymi) ma obowiązek brania pod uwagę doświadczenia oraz kwalifikacji:",
+  "odpowiedzi": {
+   "A": "wszystkich pracowników emitenta",
+   "B": "wyłącznie Prezesa zarządu emitenta",
+   "C": "członków organów zarządzających emitenta, z wyłączeniem osób które były objęte postępowaniem weryfikacyjnym Komisji Nadzoru Finansowego",
+   "D": "członków organów zarządzających i nadzorczych emitenta"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Zarząd Giełdy bierze pod uwagę doświadczenie i kwalifikacje osób z organów zarządzających i nadzorczych. Sam prezes nie wystarcza.",
+  "podstawa": "Regulamin Giełdy, ocena wniosku o dopuszczenie",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 37",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-038",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących analizy projektów inwestycyjnych jest nieprawdziwe:",
+  "odpowiedzi": {
+   "A": "do obliczenia wartości wewnętrznej stopy zwrotu IRR nie musi być znana wartość kapitału (stopy dyskontowej)",
+   "B": "metoda NPV uwzględnia zmienną wartość pieniądza w czasie",
+   "C": "wykres krańcowego kosztu kapitału (MCC – ang. Marginal Cost of Capital) jest malejący, bo przedsiębiorstwo korzysta z coraz droższego kapitału",
+   "D": "w przypadku wyboru projektów wzajemnie wykluczających się o różnych okresach życia można zastosować metodę łańcuchów wymiany (ang. replacement chain), w celu „wyrównania” okresów życia rozpatrywanych projektów"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Skoro kapitał jest coraz droższy, wykres krańcowego kosztu kapitału rośnie. Zdanie C jest wewnętrznie sprzeczne.",
+  "podstawa": "Koszt kapitału i budżet kapitałowy",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 38",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-039",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "typ": "teoria",
+  "tresc": "Zgodnie z rozporządzeniem Ministra Finansów w sprawie trybu i warunków postępowania firm inwestycyjnych, banków państwowych prowadzących działalność maklerską, banków, o których mowa w art. 70 ust. 2 ustawy o obrocie instrumentami finansowymi, oraz banków powierniczych, regulamin świadczenia usługi maklerskiej określa: I. tryb i warunki zawierania umowy, II. sposób, tryb oraz terminy przekazywania klientowi informacji dotyczących świadczonej na jego rzecz usługi maklerskiej oraz zakres tych informacji, III. postanowienia zabezpieczające interesy firmy inwestycyjnej w przypadku niewywiązania się klienta z przyjętych zobowiązań, a także sposoby zaspokajania roszczeń firmy inwestycyjnej.",
+  "odpowiedzi": {
+   "A": "I, II, III",
+   "B": "I, II",
+   "C": "III",
+   "D": "żadne z powyższych"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Regulamin musi określać zawieranie umowy, przekazywanie informacji i zabezpieczenie interesów firmy. Wszystkie trzy punkty są jego elementami.",
+  "podstawa": "Rozporządzenie MF w sprawie trybu i warunków postępowania firm inwestycyjnych",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 39",
+  "trudnosc": 1,
+  "nieaktualne": false,
+  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2025-10-12-041",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "teoria",
+  "tresc": "Zakup opcji kupna (long call) z niską ceną wykonania, przy jednoczesnym wystawieniu opcji kupna (short call) z nieco wyższą ceną wykonania oraz wystawieniu opcji kupna (short call) z jeszcze wyższą ceną wykonania, a także zakup opcji kupna (long call) z najwyższą ceną wykonania (wszystkie pozostałe istotne parametry instrumentów finansowych są tożsame) nazywa się strategią:",
+  "odpowiedzi": {
+   "A": "long condor",
+   "B": "short condor",
+   "C": "long butterfly",
+   "D": "short butterfly"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Cztery różne ceny wykonania, dwie skrajne kupione i dwie środkowe wystawione, to long condor. Butterfly ma tylko trzy ceny wykonania.",
+  "podstawa": "Strategie opcyjne: condor",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 41",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-042",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "typ": "teoria",
+  "tresc": "Zgodnie z rozporządzeniem Ministra Finansów w sprawie szczegółowych warunków technicznych i organizacyjnych dla firm inwestycyjnych, banków państwowych prowadzących działalność maklerską, banków, o których mowa w art. 70 ust. 2 ustawy o obrocie instrumentami finansowymi, i banków powierniczych, firma inwestycyjna co do zasady rejestruje odrębnie instrumenty finansowe: I. służące jako zabezpieczenie wykonania zobowiązań wynikających z instrumentów pochodnych dopuszczonych do obrotu zorganizowanego, II. będące przedmiotem blokady, III. będące przedmiotem zastawu, IV. będące przedmiotem zabezpieczenia finansowego.",
+  "odpowiedzi": {
+   "A": "II, III",
+   "B": "II, III, IV",
+   "C": "I, IV",
+   "D": "I, II, III, IV"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Instrumenty obciążone lub zablokowane rejestruje się osobno, żeby klient nie mógł nimi swobodnie rozporządzać. Dotyczy to wszystkich czterech przypadków.",
+  "podstawa": "Rozporządzenie MF o warunkach technicznych i organizacyjnych firm inwestycyjnych",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 42",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2025-10-12-043",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "typ": "teoria",
+  "tresc": "Zgodnie z rozporządzeniem Ministra Finansów w sprawie trybu i warunków postępowania firm inwestycyjnych, banków państwowych prowadzących działalność maklerską, banków, o których mowa w art. 70 ust. 2 ustawy o obrocie instrumentami finansowymi, oraz banków powierniczych, w procesie określania przez firmę inwestycyjną (firma) grupy docelowej w odniesieniu do każdego emitowanego lub wystawianego przez nią instrumentu finansowego: I. firma określa także negatywną grupę docelową, II. firma bierze pod uwagę m.in. wiedzę i doświadczenie w odniesieniu do rodzaju danego instrumentu finansowego, jego właściwości lub zagadnień związanych z danym instrumentem, które powinien posiadać klient docelowy, aby zrozumieć cechy i ryzyka związane z tym instrumentem finansowym, III. firma bierze pod uwagę m.in. sytuację finansową klienta docelowego uwzględniającą wartość procentową straty, jaką klient docelowy jest w stanie ponieść.",
+  "odpowiedzi": {
+   "A": "II",
+   "B": "I, II, III",
+   "C": "III",
+   "D": "II, III"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Firma określa, komu instrument pasuje i komu nie pasuje (negatywna grupa docelowa). Uwzględnia wiedzę klienta i jego zdolność do poniesienia straty.",
+  "podstawa": "Rozporządzenie MF w sprawie trybu i warunków postępowania firm inwestycyjnych",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 43",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2025-10-12-044",
+  "dzial": "Matematyka finansowa",
+  "temat": "Kredyty",
+  "typ": "obliczenia",
+  "tresc": "Jakiej wysokości kredyt zaciągnął inwestor w chwili obecnej, jeżeli odsetki, jakie zapłaci wraz z 29 ratą, wynoszą 2.865,72 PLN, natomiast nominalna roczna stopa procentowa wynosi 13,20%, a kredyt spłacany jest wraz z odsetkami w 84 ratach płatnych na koniec każdego miesiąca metodą równych rat kapitałowych?",
+  "odpowiedzi": {
+   "A": "32.565 PLN",
+   "B": "383.924 PLN",
+   "C": "390.780 PLN",
+   "D": "629.590 PLN"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Stopa miesięczna 1,1%. Dług przed 29. ratą = 2 865,72 / 0,011 = 260 520. Zostało 84 − 28 = 56 rat, więc kredyt = 260 520 × 84 / 56 = 390 780,00 PLN.",
+  "podstawa": "Matematyka finansowa: kredyt w równych ratach kapitałowych",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 44",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-045",
+  "dzial": "Matematyka finansowa",
+  "temat": "Procent i kapitalizacja",
+  "typ": "obliczenia",
+  "tresc": "Jeżeli realna stopa procentowa wynosi 7%, a stopa inflacji kształtuje się na poziomie 15%, to nominalna stopa procentowa równa jest:",
+  "odpowiedzi": {
+   "A": "7%",
+   "B": "8%",
+   "C": "22%",
+   "D": "23%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "(1,07 × 1,15) − 1 = 23,00%, w zaokrągleniu 23%. Zwykłe dodawanie daje mylące 22%.",
+  "podstawa": "Równanie Fishera",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 45",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-046",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadużycia na rynku (MAR)",
+  "typ": "teoria",
+  "tresc": "Członek Zarządu spółki publicznej X (emitenta) notowanej na rynku regulowanym prowadzonym przez Giełdę Papierów Wartościowych w Warszawie SA kupił w dniu 29 sierpnia 2025 r. na swój rachunek akcje spółki publicznej X za kwotę o równowartości 9900 EUR. Zgodnie z harmonogramem przekazanym do publicznej wiadomości emitent miał opublikować raport półroczny za 2025 r w dniu 30 września 2025 r. Zgodnie z rozporządzeniem Parlamentu Europejskiego i Rady (UE) nr 596/2014 z dnia 16 kwietnia 2014 r. w sprawie nadużyć na rynku (rozporządzenie w sprawie nadużyć na rynku) oraz uchylającym dyrektywę 2003/6/WE Parlamentu Europejskiego i Rady i dyrektywy Komisji 2003/124/WE, 2003/125/WE i 2004/72/WE, wskaż, które z poniższych stwierdzeń jest poprawne w odniesieniu do transakcji członka Zarządu emitenta:",
+  "odpowiedzi": {
+   "A": "członek Zarządu mógł dokonać tej transakcji, ponieważ była ona dokonana poza okresem zamkniętym",
+   "B": "członek Zarządu mógł dokonać tej transakcji, ponieważ jej wartość nie przekraczała równowartości 10 000 Euro",
+   "C": "członek Zarządu nie mógł dokonać tej transakcji, ponieważ dotyczy go określony przepisami zakaz zawierania transakcji na akcjach emitenta w okresie pełnienia funkcji członka Zarządu",
+   "D": "członek Zarządu nie mógł dokonać tej transakcji, ponieważ nie miał zgody emitenta"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Zakaz działa tylko w okresie zamkniętym, czyli 30 dni kalendarzowych przed publikacją raportu okresowego. Transakcja była wcześniej, więc była dozwolona. Wartość transakcji nie ma tu znaczenia.",
+  "podstawa": "MAR, art. 19 ust. 11",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 46",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-047",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami finansowymi, w zakresie świadectw depozytowych prawdą jest, że: I. świadectwo zawiera m.in. firmę (nazwę), siedzibę i adres emitenta, II. od chwili wystawienia świadectwa, papiery wartościowe w liczbie wskazanej w treści świadectwa nie mogą być przedmiotem obrotu do m.in. chwili utraty jego ważności, III. te same papiery wartościowe mogą być wskazane w treści kilku świadectw, pod warunkiem że cel wystawienia każdego ze świadectw jest odmienny, IV. utratę ważności świadectwa powoduje m.in. przeniesienie papierów wartościowych w trybie postępowania egzekucyjnego na podstawie odrębnych przepisów - w przypadku świadectwa dotyczącego papierów wartościowych objętych egzekucją, wystawionego dłużnikowi.",
+  "odpowiedzi": {
+   "A": "II, III",
+   "B": "I, II, III, IV",
+   "C": "I",
+   "D": "II, IV"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Świadectwo blokuje papiery do czasu utraty ważności. Te same papiery można jednak wskazać w kilku świadectwach, jeśli służą różnym celom, np. udziałowi w walnym i dochodzeniu roszczeń.",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 9-12",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 47",
+  "trudnosc": 3,
+  "nieaktualne": false,
+  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2025-10-12-048",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena DCF i koszt kapitału",
+  "typ": "obliczenia",
+  "tresc": "Ile wynosi średni ważony koszt kapitału (WACC) Spółki RFD, jeżeli stopa podatku dochodowego od zysków spółek dla tej Spółki wynosi 20%, stosunek wartości kapitału obcego do kapitału własnego (D/E) równy jest 0,48, koszt kapitału obcego dla Spółki RFD równy jest stopie wolnej od ryzyka wynoszącej 7,40%, natomiast koszt kapitału własnego to 9,25%?",
+  "odpowiedzi": {
+   "A": "6,73%",
+   "B": "8,17%",
+   "C": "9,73%",
+   "D": "10,15%"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Udział długu = 0,48 / 1,48 = 32,43%. WACC = 0,3243 × 7,40% × 0,8 + 0,6757 × 9,25% = 8,17%.",
+  "podstawa": "WACC",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 48",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-049",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi, roczne sprawozdanie finansowe funduszu inwestycyjnego otwartego podlega zatwierdzeniu przez:",
+  "odpowiedzi": {
+   "A": "depozytariusza funduszu",
+   "B": "radę inwestorów",
+   "C": "towarzystwo funduszy inwestycyjnych",
+   "D": "żadne z powyższych"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Sprawozdanie funduszu otwartego zatwierdza walne zgromadzenie towarzystwa, a nie towarzystwo jako takie, depozytariusz czy rada inwestorów.",
+  "podstawa": "Ustawa o funduszach inwestycyjnych, sprawozdania finansowe funduszy",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 49",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-050",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Modele dywidendowe",
+  "typ": "obliczenia",
+  "tresc": "Jeżeli stopa zysków zatrzymanych (ang. retention rate) spółki S równa jest 38%, oczekiwana stopa wzrostu dywidendy wynosi 4%, a wymagana stopa zwrotu z akcji tej spółki kształtuje się na poziomie 5,60%, to wsteczny wskaźnik cena/zysk (ang. trailing P/E, liczony, jako bieżąca cena akcji do bieżącego zysku na akcję) równy jest:",
+  "odpowiedzi": {
+   "A": "24,70",
+   "B": "38,60",
+   "C": "40,30",
+   "D": "62,40"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "P/E wsteczne = (1 − 0,38) × 1,04 / (0,056 − 0,04) = 40,30.",
+  "podstawa": "Model Gordona i wskaźnik P/E",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 50",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-051",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń odnoszących się do Przewodniczącego Komisji Nadzoru Finansowego nie jest zgodne z ustawą o nadzorze nad rynkiem finansowym:",
+  "odpowiedzi": {
+   "A": "Przewodniczący Komisji jest organem Urzędu Komisji",
+   "B": "Przewodniczący Komisji kieruje pracami Komisji i reprezentuje ją na zewnątrz",
+   "C": "Przewodniczącego Komisji powołuje Prezes Rady Ministrów na pięcioletnią kadencję",
+   "D": "Przewodniczący w zakresie swojej właściwości wydaje uchwały"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Uchwały podejmuje Komisja jako organ kolegialny, a nie jej Przewodniczący. On kieruje pracami i ma pięcioletnią kadencję.",
+  "podstawa": "Ustawa o nadzorze nad rynkiem finansowym, art. 11",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 51",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-052",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Metody wyceny przedsiębiorstw",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących wyceny przedsiębiorstw jest nieprawdziwe:",
+  "odpowiedzi": {
+   "A": "metoda skorygowanej wartości księgowej różni się od metody wartości księgowej tym, że zastępuje w wycenie wartości księgowe wartościami rynkowymi",
+   "B": "metody porównawcze nazywane są inaczej metodami mnożnikowymi",
+   "C": "mieszane metody wycen są wynikiem swoistego kompromisu, ponieważ z jednej strony mamy do czynienia z wyceną statyczną aktywów przedsiębiorstwa, z drugiej zaś z próbą obliczenia wartości, którą wygeneruje ono w przyszłości",
+   "D": "jeśli wycena przedsiębiorstwa dokonywana jest na podstawie modeli finansowo- matematycznych to jest ona wyceną obiektywną"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Model matematyczny nie czyni wyceny obiektywną, bo założenia (wzrost, stopa dyskontowa) dobiera człowiek.",
+  "podstawa": "Wycena przedsiębiorstw",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 52",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-053",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "obliczenia",
+  "tresc": "Jaką kwotę powinien odkładać inwestor na koniec każdego następnego półrocza na swoje konto oszczędnościowe oprocentowane 6% w skali roku, z półroczną kapitalizacją odsetek, żeby po 3 latach zgromadzić kwotę równą 35.252,78 PLN?",
+  "odpowiedzi": {
+   "A": "5.054 PLN",
+   "B": "5.450 PLN",
+   "C": "11.073 PLN",
+   "D": "11.405 PLN"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Stopa za półrocze 3%, 6 wpłat. Wpłata = 35 252,78 / [(1,03^6 − 1) / 0,03] = 5 449,99 PLN.",
+  "podstawa": "Matematyka finansowa: wartość przyszła renty z dołu",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 53",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-054",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "typ": "obliczenia",
+  "tresc": "W spółce AGGH stopa zwrotu z kapitału własnego (ROE) wynosi 18%, zwrot z kapitału (ROC) wynosi 14%, wartość księgowa kapitału obcego (D) wynosi 60.000 PLN, wartość księgowa kapitału własnego (E) wynosi 100.000 PLN a stopa podatku dochodowego 10%. Przy powyższych danych, koszt kapitału obcego jest równy w zaokrągleniu:",
+  "odpowiedzi": {
+   "A": "8%",
+   "B": "6%",
+   "C": "4%",
+   "D": "2%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Zysk netto = 18% × 100 000 = 18 000. Zwrot dla całego kapitału = 14% × 160 000 = 22 400. Różnica 4 400 to odsetki po podatku, więc 4 400 / 0,9 / 60 000 = 8,00%, w zaokrągleniu 8%.",
+  "podstawa": "Wskaźniki ROE i ROC",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 54",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-055",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami finansowymi, stroną transakcji zawieranych na rynku regulowanym nie może być:",
+  "odpowiedzi": {
+   "A": "firma inwestycyjna",
+   "B": "zagraniczna osoba prawna z siedzibą na terytorium państwa należącego do OECD nieprowadząca działalności maklerskiej na terytorium Rzeczypospolitej Polskiej",
+   "C": "bank państwowy prowadzący działalność maklerską",
+   "D": "bank, o którym mowa w art. 70 ust. 2"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Bank z art. 70 ust. 2 świadczy usługi maklerskie w ograniczonym zakresie i ustawa nie wymienia go wśród stron transakcji. Pozostałe podmioty są wymienione.",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, strony transakcji na rynku regulowanym",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 55",
+  "trudnosc": 3,
+  "nieaktualne": false,
+  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2025-10-12-056",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadużycia na rynku (MAR)",
+  "typ": "teoria",
+  "tresc": "Członek Rady Nadzorczej spółki publicznej X (emitenta) notowanej na rynku regulowanym prowadzonym przez Giełdę Papierów Wartościowych w Warszawie SA (dalej giełda) kupił w dniu 15 maja 2025 r. (po raz pierwszy w 2025 r) na swój rachunek akcje spółki publicznej X za kwotę o równowartości 4900 EUR. Następnie 5 sierpnia 2025 r. dokupił na giełdzie akcje spółki publicznej X za kwotę o równowartości 5100 EUR, a 8 sierpnia 2025 r. dokupił jeszcze akcje spółki publicznej X za kwotę równowartości 10100 EUR. Wskaż, zgodnie z rozporządzeniem Parlamentu Europejskiego i Rady (UE) nr 596/2014 z dnia 16 kwietnia 2014 r. w sprawie nadużyć na rynku (rozporządzenie w sprawie nadużyć na rynku) oraz uchylającym dyrektywę 2003/6/WE Parlamentu Europejskiego i Rady i dyrektywy Komisji 2003/124/WE, 2003/125/WE i 2004/72/WE, czy a jeżeli tak, to kiedy powstał obowiązek zawiadomienia w związku z transakcjami na akcjach emitenta przez członka Rady Nadzorczej?",
+  "odpowiedzi": {
+   "A": "w przypadku tych transakcji członek Rady Nadzorczej nie miał obowiązku dokonania powiadomień emitenta ani Komisji Nadzoru Finansowego",
+   "B": "członek Rady Nadzorczej miał obowiązek dokonania powiadomienia emitenta oraz Komisji Nadzoru Finansowego jedynie po trzeciej transakcji kupna akcji spółki publicznej X za kwotę o równowartości 10100 EUR",
+   "C": "członek Rady Nadzorczej miał obowiązek dokonania powiadomienia emitenta oraz Komisji Nadzoru Finansowego po każdej z tych transakcji",
+   "D": "członek Rady Nadzorczej miał obowiązek dokonania powiadomienia emitenta oraz Komisji Nadzoru Finansowego po drugiej transakcji kupna akcji spółki publicznej X za kwotę o równowartości 5100 EUR oraz po trzeciej transakcji kupna akcji spółki publicznej X za kwotę o równowartości 10100 EUR"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Transakcje z roku się sumuje. Próg został przekroczony dopiero po trzecim zakupie, więc dopiero on wymagał powiadomienia.",
+  "podstawa": "MAR, art. 19 ust. 8",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 56",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-057",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "typ": "teoria",
+  "tresc": "Akcjonariusz X posiada od roku akcje spółki publicznej Y wprowadzone do alternatywnego systemu obrotu organizowanego przez GPW w Warszawie SA stanowiące 12,01% ogólnej liczby głosów w tej spółce. W dniu 4 września 2025r. akcjonariusz X dokupił pakiet akcji stanowiący 2,01 % ogólnej liczby głosów w spółce publicznej Y. Wskaż, zgodnie z ustawą o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, czy w wyniku kupna akcji spółki publicznej Y, po stronie akcjonariusza X powstał obowiązek zawiadomienia, a jeśli tak to wobec kogo:",
+  "odpowiedzi": {
+   "A": "akcjonariusz X powinien zawiadomić o zwiększeniu udziału w ogólnej liczbie głosów w spółce publicznej Y Komisję Nadzoru Finansowego oraz spółkę publiczną Y",
+   "B": "akcjonariusz X powinien zawiadomić o zwiększeniu udziału w ogólnej liczbie głosów w spółce publicznej Y wyłącznie Komisję Nadzoru Finansowego",
+   "C": "nie powstał obowiązek powiadomienia po stronie akcjonariusza X",
+   "D": "w przypadku spółek wprowadzonych do alternatywnego systemu obrotu brak jest obowiązku powiadamiania o nabyciu/ zbyciu znacznych pakietów akcji"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Udział wzrósł z 12,01% do 14,02%, bez przekroczenia progu 15%. Reguła „zmiana o co najmniej 2%\" dotyczy rynku oficjalnych notowań, a nie NewConnect. Odpowiedź D jest zbyt szeroka, bo progi 5%, 10%, 15% itd. obowiązują też w ASO.",
+  "podstawa": "Ustawa o ofercie publicznej, art. 69",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 57",
+  "trudnosc": 3,
+  "nieaktualne": false,
+  "uwaga": "18 grudnia 2026 r. Sejm uchwalił ustawę o usprawnieniu rynku kapitałowego (druk 3298), która zmienia m.in. przepisy o rynku oficjalnych notowań i zawiadomieniach o znacznych pakietach. Ustawa czeka na Senat i jeszcze nie obowiązuje. Przed egzaminem sprawdź, czy weszła w życie."
+ },
+ {
+  "id": "knf-2025-10-12-058",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "obliczenia",
+  "tresc": "Który z poniższych przepływów pieniężnych ma w chwili obecnej największą wartość?",
+  "odpowiedzi": {
+   "A": "652 PLN za 11 lat dyskontowane roczną stopą procentową równą 8%",
+   "B": "654 PLN za 13 lat dyskontowane roczną stopą procentową równą 7%",
+   "C": "656 PLN za 18 lat dyskontowane roczną stopą procentową równą 5%",
+   "D": "658 PLN za 22 lata dyskontowane roczną stopą procentową równą 4%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "A: 652 / 1,08^11 = 279,63. B: 654 / 1,07^13 = 271,38. C: 656 / 1,05^18 = 272,58. D: 658 / 1,04^22 = 277,65. Największa jest A.",
+  "podstawa": "Matematyka finansowa: wartość bieżąca",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 58",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-059",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obligacjach wartość nominalna obligacji kapitałowej:",
+  "odpowiedzi": {
+   "A": "wynosi co najmniej 100 000 zł",
+   "B": "wynosi co najmniej 400 000 zł",
+   "C": "wynosi co najmniej 500 000 zł",
+   "D": "jest dowolna"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Nominał obligacji kapitałowej to co najmniej 400 000 zł. Wysoki próg chroni drobnych inwestorów, bo takie obligacje mogą pokrywać straty emitenta.",
+  "podstawa": "Ustawa o obligacjach, obligacje kapitałowe",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 59",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-060",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, prawo żądania od pozostałych akcjonariuszy sprzedaży wszystkich posiadanych przez nich akcji (przymusowy wykup) przysługuje akcjonariuszowi spółki publicznej, który samodzielnie lub wspólnie z podmiotami od niego zależnymi lub wobec niego dominującymi oraz podmiotami będącymi stronami porozumienia, o którym mowa w ustawie:",
+  "odpowiedzi": {
+   "A": "osiągnął lub przekroczył 85% ogólnej liczby głosów w tej spółce",
+   "B": "osiągnął lub przekroczył 90% ogólnej liczby głosów w tej spółce",
+   "C": "osiągnął lub przekroczył 95% ogólnej liczby głosów w tej spółce",
+   "D": "osiągnął lub przekroczył 99% ogólnej liczby głosów w tej spółce"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Przymusowy wykup przysługuje od 95% ogólnej liczby głosów. Próg 90% obowiązywał w przeszłości.",
+  "podstawa": "Ustawa o ofercie publicznej, art. 82",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 60",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-061",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Duration i convexity",
+  "typ": "teoria",
+  "tresc": "Dane są dwie obligacje A i B o tym samym oprocentowaniu i tej samej stopie dochodu, przy czym obligacja A ma dłuższy termin wykupu niż obligacja B. Mając powyższe na uwadze można stwierdzić, że wypukłość (ang. convexity) obligacji B jest:",
+  "odpowiedzi": {
+   "A": "niższa niż wypukłość obligacji A",
+   "B": "wyższa niż wypukłość obligacji A",
+   "C": "taka sama jak wypukłość obligacji A",
+   "D": "nie do ustalenia"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Dłuższy termin wykupu oznacza wyższą wypukłość. Obligacja B jest krótsza, więc jej wypukłość jest niższa.",
+  "podstawa": "Wypukłość obligacji",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 61",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-062",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "typ": "teoria",
+  "tresc": "Podstawową strategią pasywną inwestowania w obligacje jest strategia:",
+  "odpowiedzi": {
+   "A": "immunizacji",
+   "B": "wykorzystująca brak efektywności rynku",
+   "C": "wynikająca z oczekiwania braku zmian stóp procentowych",
+   "D": "indeksowania (ang. indexing)"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Podstawowa strategia pasywna to indeksowanie, czyli odwzorowanie indeksu obligacji. Immunizacja należy do strategii dopasowania, a B i C są aktywne.",
+  "podstawa": "Strategie inwestowania w obligacje",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 62",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-063",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "typ": "teoria",
+  "tresc": "Zgodnie ze Szczegółowymi Zasadami Obrotu Giełdowego w systemie UTP prawo dostępu maklerów giełdowych członka giełdy do systemu transakcyjnego Giełdy, przyznawane jest przez:",
+  "odpowiedzi": {
+   "A": "wskazanego przez Zarząd Giełdy pracownika Giełdy",
+   "B": "przewodniczącego sesji",
+   "C": "maklera nadzorującego członka giełdy",
+   "D": "maklera papierów wartościowych, który zdał egzamin organizowany przez Przewodniczącego Komisji Nadzoru Finansowego"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Dostęp przyznaje makler nadzorujący członka giełdy, a nie pracownik giełdy czy przewodniczący sesji.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), dostęp do systemu",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 63",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2025-10-12-064",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami finansowymi, klientem profesjonalnym jest: I. Bank Gospodarstwa Krajowego, II. towarzystwo funduszy inwestycyjnych, III. fundusz inwestycyjny otwarty, IV. zakład ubezpieczeń.",
+  "odpowiedzi": {
+   "A": "III, IV",
+   "B": "I, III",
+   "C": "I, II, III, IV",
+   "D": "IV"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Instytucje finansowe są klientami profesjonalnymi z mocy ustawy. Dotyczy to BGK, TFI, funduszy i ubezpieczycieli.",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 3 pkt 39b",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 64",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-065",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami finansowymi, w zakresie rachunków derywatów nie jest prawdą, że:",
+  "odpowiedzi": {
+   "A": "są na nich zapisywane instrumenty pochodne dopuszczone do obrotu zorganizowanego",
+   "B": "mogą być prowadzone przez domy maklerskie i banki prowadzące działalność maklerską, banki powiernicze, banki państwowe prowadzące działalność maklerską i banki, o których mowa w art. 70 ust. 2, zagraniczne firmy inwestycyjne i zagraniczne osoby prawne prowadzące działalność maklerską na terytorium Rzeczypospolitej Polskiej w formie oddziału",
+   "C": "podmiot prowadzący rachunki derywatów dokonuje zapisów na rachunku derywatów i rachunku pieniężnym klienta po rozliczeniu transakcji przez właściwy podmiot rozliczający",
+   "D": "podmiot prowadzący rachunki derywatów dokonuje zapisów na rachunku derywatów i rachunku pieniężnym klienta po rozrachowaniu transakcji przez właściwy podmiot dokonujący rozrachunku"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Zapisów na rachunku derywatów dokonuje się po rozliczeniu, a nie po rozrachunku. Zdanie D zamienia te dwa pojęcia.",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 8a",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 65",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-066",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami finansowymi, obowiązek dokonania przez firmę inwestycyjną na podstawie uzyskanych od klienta lub potencjalnego klienta adekwatnych informacji dotyczących jego wiedzy i doświadczenia w zakresie inwestowania na rynku finansowym, oceny, czy usługa lub instrument finansowy będące jej przedmiotem są dla niego odpowiednie, nie występuje w przypadku usługi:",
+  "odpowiedzi": {
+   "A": "przyjmowania i przekazywania zleceń nabycia lub zbycia instrumentów finansowych",
+   "B": "wykonywania zleceń nabycia lub zbycia instrumentów finansowych na rachunek dającego zlecenie",
+   "C": "doradztwa inwestycyjnego",
+   "D": "oferowania instrumentów finansowych"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Ocena samej wiedzy i doświadczenia (adekwatność) dotyczy przyjmowania i wykonywania zleceń oraz oferowania. Doradztwo wymaga szerszego testu, który obejmuje też sytuację finansową i cele klienta.",
+  "podstawa": "Ustawa o obrocie, test odpowiedniości i adekwatności; MiFID II, art. 25",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 66",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-067",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "teoria",
+  "tresc": "Inwestor chce zainwestować w opcje na akcje spółki zajmującej się produkcją systemów antydronowych. Ze względu na obecną sytuację geopolityczną, inwestor spodziewa się, że w przewidywalnej przyszłości ceny akcji tej spółki powinny mocno wzrosnąć. Jaką strategię powinien zastosować inwestor o dużym apetycie na ryzyko, chcący zmaksymalizować swój zysk w przypadku realizacji jego oczekiwań oraz akceptujący poniesienie straty w przypadku nie zrealizowania się założonego przez niego scenariusza (należy pominąć koszty transakcyjne)?",
+  "odpowiedzi": {
+   "A": "rotated bear spread",
+   "B": "long butterfly",
+   "C": "call ratio spread",
+   "D": "long strap"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Long strap daje podwójny, nieograniczony zysk przy wzroście. Rotated bear spread zarabia na spadku, a butterfly i call ratio spread na małych ruchach ceny.",
+  "podstawa": "Strategie opcyjne: strap",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 67",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-068",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Regulaminem Giełdy, członkiem giełdy jest:",
+  "odpowiedzi": {
+   "A": "podmiot dopuszczony do działania na giełdzie",
+   "B": "firma inwestycyjna",
+   "C": "KDPW S.A",
+   "D": "Krajowa Izba Rozliczeniowa S.A"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Członkiem jest podmiot dopuszczony do działania na giełdzie. Firma inwestycyjna może się o to ubiegać, ale nie jest członkiem automatycznie.",
+  "podstawa": "Regulamin Giełdy, członkostwo",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 68",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-069",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "teoria",
+  "tresc": "Strategia call calendar spread polega na:",
+  "odpowiedzi": {
+   "A": "wystawieniu opcji kupna (short call) z krótszym terminem wygaśnięcia oraz zakup opcji kupna (long call) z dłuższym terminem wygaśnięcia, przy czym obie opcje mają tę samą cenę wykonania",
+   "B": "wystawieniu opcji kupna (short call) z krótszym terminem wygaśnięcia oraz zakup opcji kupna (long call) z dłuższym terminem wygaśnięcia, przy czym obie opcje mają różną cenę wykonania",
+   "C": "wystawieniu opcji sprzedaży (short put) z krótszym terminem wygaśnięcia oraz zakup opcji sprzedaży (long put) z dłuższym terminem wygaśnięcia, przy czym obie opcje mają tę samą cenę wykonania",
+   "D": "wystawieniu opcji sprzedaży (short put) z krótszym terminem wygaśnięcia oraz zakup opcji sprzedaży (long put) z dłuższym terminem wygaśnięcia, przy czym obie opcje mają różną cenę wykonania"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Calendar spread: ta sama cena wykonania, różne terminy. Wystawiasz opcję krótszą, kupujesz dłuższą. Gdy różnią się i cena, i termin, mówimy o diagonal spread.",
+  "podstawa": "Strategie opcyjne: call calendar spread",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 69",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-070",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą Kodeks spółek handlowych, spółka powiązana oznacza:",
+  "odpowiedzi": {
+   "A": "spółkę osobową lub spółkę kapitałową, w której inna spółka handlowa albo spółdzielnia dysponuje bezpośrednio lub pośrednio co najmniej 10% głosów na zgromadzeniu wspólników albo na walnym zgromadzeniu, także jako zastawnik lub użytkownik, albo na podstawie porozumień z innymi osobami lub która posiada bezpośrednio co najmniej 20% udziałów albo akcji w innej spółce kapitałowej",
+   "B": "spółkę kapitałową, w której inna spółka handlowa albo spółdzielnia dysponuje bezpośrednio lub pośrednio co najmniej 10% głosów na zgromadzeniu wspólników albo na walnym zgromadzeniu, także jako zastawnik lub użytkownik, albo na podstawie porozumień z innymi osobami lub która posiada bezpośrednio co najmniej 10% udziałów albo akcji w innej spółce kapitałowej",
+   "C": "spółkę kapitałową, w której inna spółka handlowa albo spółdzielnia dysponuje bezpośrednio lub pośrednio co najmniej 20% głosów na zgromadzeniu wspólników albo na walnym zgromadzeniu, także jako zastawnik lub użytkownik, albo na podstawie porozumień z innymi osobami lub która posiada bezpośrednio co najmniej 20% udziałów albo akcji w innej spółce kapitałowej",
+   "D": "spółkę kapitałową, w której inna spółka handlowa albo spółdzielnia dysponuje bezpośrednio lub pośrednio co najmniej 30% głosów na zgromadzeniu wspólników albo na walnym zgromadzeniu, także jako zastawnik lub użytkownik, albo na podstawie porozumień z innymi osobami lub która posiada bezpośrednio co najmniej 30% udziałów albo akcji w innej spółce kapitałowej"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Spółka powiązana to spółka kapitałowa, a oba progi wynoszą 20%: głosów albo udziałów lub akcji.",
+  "podstawa": "Kodeks spółek handlowych, art. 4 § 1 pkt 5",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 70",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-071",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ocena wyników zarządzania",
+  "typ": "obliczenia",
+  "tresc": "Portfel H osiągnął w badanym okresie wartość miernika Jensen’a na poziomie 3,63%, przy przeciętnej wartości stopy zwrotu z tego portfela równej 8,26% oraz stopie wolnej od ryzyka równej 3,42%. Jaka jest wartość miernika Treynor’a dla portfela H w badanym okresie, jeżeli przeciętna wartość stopy zwrotu portfela rynkowego osiągnęła poziom 7,68%?",
+  "odpowiedzi": {
+   "A": "4,84%",
+   "B": "11,68%",
+   "C": "17,04%",
+   "D": "28,40%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "3,63 = 8,26 − 3,42 − beta × (7,68 − 3,42), więc beta = 1,21 / 4,26 = 0,284. Treynor = 4,84% / 0,284 = 17,04%. Odpowiedź A to sama nadwyżka portfela.",
+  "podstawa": "Mierniki Jensena i Treynora",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 71",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-072",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Przepisy ustawy o rachunkowości stosuje się, z zastrzeżeniami wskazanymi w ustawie, do mających siedzibę lub miejsce sprawowania zarządu na terytorium Rzeczypospolitej Polskiej:",
+  "odpowiedzi": {
+   "A": "wyłącznie spółek osobowych z wyłączeniem spółek osobowych w organizacji",
+   "B": "wyłącznie spółek kapitałowych z wyłączeniem spółek osobowych w organizacji",
+   "C": "wyłącznie spółek handlowych, spółek jawnych osób fizycznych oraz spółek partnerskich",
+   "D": "żadna z powyższych"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Ustawa obejmuje znacznie szerszy krąg: spółki osobowe i kapitałowe, także w organizacji, inne osoby prawne, oddziały zagraniczne. Każde „wyłącznie\" jest tu błędne.",
+  "podstawa": "Ustawa o rachunkowości, art. 2 ust. 1",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 72",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-073",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "obliczenia",
+  "tresc": "Jeżeli inwestor zainwestuje w chwili obecnej 258.200 PLN w lokatę bankową z kwartalną kapitalizacją odsetek, to jaką roczną stopą procentową powinna być ta lokata oprocentowana, żeby inwestor uzyskał wieczny kwartalny przepływ gotówki w wysokości 8.662,61 PLN?",
+  "odpowiedzi": {
+   "A": "3,36%",
+   "B": "6,71%",
+   "C": "10,07%",
+   "D": "13,42%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Stopa za kwartał = 8 662,61 / 258 200 = 3,355%. Rocznie: 4 × 3,355% = 13,42%. Odpowiedź A to stopa kwartalna.",
+  "podstawa": "Matematyka finansowa: renta wieczysta",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 73",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-074",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Regulaminem Giełdy, Zarząd Giełdy lub przewodniczący sesji może zawiesić na czas określony przyjmowanie zleceń maklerskich. Zawieszenie przyjmowania zleceń maklerskich następuje na wniosek:",
+  "odpowiedzi": {
+   "A": "Prezesa Narodowego Banku Polskiego",
+   "B": "Dyrektora Departamentu Infrastruktury i Obrotu Giełdowego Urzędu Komisji Nadzoru Finansowego",
+   "C": "Krajowej Izby Rozliczeniowej S.A",
+   "D": "żadne z powyższych"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Żaden z podanych podmiotów nie jest uprawniony do takiego wniosku.",
+  "podstawa": "Regulamin Giełdy, zawieszenie przyjmowania zleceń",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 74",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2025-10-12-075",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "teoria",
+  "tresc": "Zgodnie ze Szczegółowymi Zasadami Obrotu Giełdowego w systemie UTP, zlecenia maklerskie z oznaczeniem „Ważne do oznaczonego dnia” (WDD), jest ważne nie dłużej niż do końca dnia oznaczonego jako data ważności zlecenia, jednak nie dłużej niż:",
+  "odpowiedzi": {
+   "A": "30 dni od dnia złożenia na giełdę",
+   "B": "60 dni od dnia złożenia na giełdę",
+   "C": "180 dni od dnia złożenia na giełdę",
+   "D": "365 dni od dnia złożenia na giełdę"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Zlecenie WDD może być ważne najwyżej 365 dni od złożenia.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), ważność zleceń",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 75",
+  "trudnosc": 1,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2025-10-12-076",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Model Sharpe'a i CAPM",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących linii rynku papierów wartościowych (ang. Security Market Line - SML) jest nieprawdziwe:",
+  "odpowiedzi": {
+   "A": "jakakolwiek zmiana aktywów, wpływająca na podstawowe rodzaje ryzyka lub ryzyko systematyczne (współczynnik beta), wywołuje ruch aktywów na SML",
+   "B": "rynkowa premia za ryzyko jest stała, gdyż nachylenie SML nie zmienia się w czasie",
+   "C": "nachylenie krzywej rynku papierów wartościowych wskazuje zwrot na jednostkę ryzyka wymaganą przez wszystkich inwestorów",
+   "D": "zmiana położenia SML odzwierciedla zmiany oczekiwanej realnej stopy wzrostu gospodarczego, warunków funkcjonowania rynku kapitałowego (np. słaby lub silny pieniądz) lub oczekiwanej stopy inflacji"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Nachylenie SML to premia za ryzyko i zmienia się wraz z awersją inwestorów do ryzyka. Zdanie B twierdzi, że jest stałe.",
+  "podstawa": "Linia rynku papierów wartościowych (SML)",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 76",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-077",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości, przez format danych, przy użyciu którego dokument elektroniczny jest zapisany w taki sposób, że możliwe jest posłużenie się ogólnie dostępnym oprogramowaniem, przeznaczonym do odczytu lub edycji dokumentów zapisanych w tym formacie, w celu skutecznego przeszukania oraz skopiowania ciągu znaków alfanumerycznych zawartych w treści tego dokumentu, rozumie się:",
+  "odpowiedzi": {
+   "A": "format przeszukiwalny",
+   "B": "format ogólny",
+   "C": "format algorytmiczny",
+   "D": "format elastyczny"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "To definicja formatu przeszukiwalnego: tekst da się wyszukać i skopiować. Nazwy z pozostałych odpowiedzi nie występują w ustawie.",
+  "podstawa": "Ustawa o rachunkowości, art. 3 ust. 1",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 77",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-078",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Analiza wskaźnikowa",
+  "typ": "obliczenia",
+  "tresc": "W spółce AAA zysk netto wynosi 5.000 PLN, wskaźnik zwrotu z kapitału (ROC) wynosi 10% a stopa zwrotu z kapitału własnego (ROE) wynosi 12%. Przy powyższych wielkościach, wartość księgowa kapitału obcego (D) wynosi w zaokrągleniu:",
+  "odpowiedzi": {
+   "A": "8.333 PLN",
+   "B": "9.333 PLN",
+   "C": "10.333 PLN",
+   "D": "12.333 PLN"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Kapitał całkowity = 5 000 / 0,10 = 50 000. Kapitał własny = 5 000 / 0,12 = 41 667. Kapitał obcy = 8 333,33 PLN.",
+  "podstawa": "Wskaźniki rentowności ROE i ROC",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 78",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-079",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Opcje",
+  "typ": "obliczenia",
+  "tresc": "Jeżeli cena instrumentu bazowego wynosiła przed zmianą 53,36 PLN, to ile wynosi cena tego samego instrumentu bazowego po zmianie, jeżeli cena opcji na ten instrument bazowy wzrosła w tym samym czasie z poziomu 12,21 PLN do poziomu 13,47 PLN, przy czym współczynnik delta tej opcji równy jest -0,42?",
+  "odpowiedzi": {
+   "A": "13,05 PLN",
+   "B": "39,89 PLN",
+   "C": "50,36 PLN",
+   "D": "56,36 PLN"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Zmiana instrumentu = zmiana opcji / delta = 1,26 / −0,42 = −3,00. Nowa cena: 53,36 − 3,00 = 50,36 PLN. Odpowiedź D pomija ujemny znak delty.",
+  "podstawa": "Współczynnik delta",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 79",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-080",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadużycia na rynku (MAR)",
+  "typ": "teoria",
+  "tresc": "Zgodnie z rozporządzeniem Parlamentu Europejskiego i Rady (UE) nr 596/2014 z dnia 16 kwietnia 2014 r. w sprawie nadużyć na rynku (rozporządzenie w sprawie nadużyć na rynku) oraz uchylającym dyrektywę 2003/6/WE Parlamentu Europejskiego i Rady i dyrektywy Komisji 2003/124/WE, 2003/125/WE i 2004/72/WE, zakaz dokonywania manipulacji na rynku lub usiłowania dokonywania manipulacji na rynku dotyczy:",
+  "odpowiedzi": {
+   "A": "wyłącznie osób posiadających rachunki maklerskie",
+   "B": "wyłącznie pracowników firm inwestycyjnych",
+   "C": "wyłącznie maklerów papierów wartościowych i doradców inwestycyjnych",
+   "D": "każdej osoby"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Zakaz manipulacji i jej usiłowania dotyczy każdej osoby, także spoza branży i bez rachunku maklerskiego.",
+  "podstawa": "MAR, art. 12 i 15",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 80",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-081",
+  "dzial": "Matematyka finansowa",
+  "temat": "Wartość pieniądza w czasie",
+  "typ": "obliczenia",
+  "tresc": "Jaką kwotę powinien wpłacić inwestor w chwili obecnej na swoje konto oszczędnościowe oprocentowane roczną stopą równą 8% z kwartalną kapitalizacją odsetek, aby mógł wybierać kwotę 3.360 PLN na koniec każdego kwartału przez 2 kolejne lata?",
+  "odpowiedzi": {
+   "A": "5.991,89 PLN",
+   "B": "6.523,78 PLN",
+   "C": "19.308,58 PLN",
+   "D": "24.613,68 PLN"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Stopa za kwartał 2%, 8 wypłat. PV = 3 360 × [(1 − 1,02^−8) / 0,02] = 24 613,62 PLN.",
+  "podstawa": "Matematyka finansowa: wartość bieżąca renty",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 81",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-082",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "teoria",
+  "tresc": "Inwestor, który zainwestował w strategię synthetic short call (używając minimalnej liczby naturalnej instrumentów niezbędnych do zbudowania tej strategii, przy czym wszystkie instrumenty wchodzące w skład tej strategii miały taką samą cenę wykonania), postanowił dodatkowo zająć długą pozycję w kontrakcie terminowym (long forward) z taką samą ceną wykonania jak dotychczas posiadane instrumenty oraz długą pozycję w dwóch opcjach sprzedaży (long put) z niższą ceną wykonania jak dotychczas posiadane instrumenty, przy czym wszystkie pozostałe istotne parametry instrumentów, o które wzbogacił się portfel inwestora, są identyczne jak instrumentów wchodzących w skład strategii synthetic short call inwestora. Jaką strategię uzyskał inwestor wskutek powyższej transakcji?",
+  "odpowiedzi": {
+   "A": "short strip",
+   "B": "put ratio spread",
+   "C": "put ratio backspread",
+   "D": "long butterfly"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Synthetic short call to krótki forward (lub instrument) i wystawiona put. Długi forward znosi krótki, zostaje wystawiona put. Po dokupieniu dwóch put z niższą ceną wykonania powstaje put ratio backspread.",
+  "podstawa": "Strategie opcyjne: pozycje syntetyczne",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 82",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-083",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Regulaminem Giełdy, transakcje giełdowe zawierane są z chwilą dokonania odpowiedniego zapisu w systemie informatycznym:",
+  "odpowiedzi": {
+   "A": "członka giełdy",
+   "B": "KDPW_CCP S.A",
+   "C": "KDPW S.A",
+   "D": "Giełdy"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Transakcja powstaje z chwilą zapisu w systemie giełdy. KDPW i KDPW_CCP działają dopiero na etapie rozliczenia i rozrachunku.",
+  "podstawa": "Regulamin Giełdy, zawarcie transakcji",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 83",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-084",
+  "dzial": "Matematyka finansowa",
+  "temat": "Ocena inwestycji",
+  "typ": "obliczenia",
+  "tresc": "Jeżeli suma wartości bieżących wszystkich ujemnych przepływów występujących w danym projekcie równa jest 22.657 PLN, przy jego indeksie zyskowności (ang. Profitability Index) na poziomie 1,73, to ile wynosi NPV tego projektu?",
+  "odpowiedzi": {
+   "A": "16.539,61 PLN",
+   "B": "18.096,53 PLN",
+   "C": "31.036,99 PLN",
+   "D": "39.196,61 PLN"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "NPV = nakłady × (PI − 1) = 22 657 × 0,73 = 16 539,61 PLN. Odpowiedź D to wartość bieżąca wpływów.",
+  "podstawa": "Indeks zyskowności",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 84",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-085",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Transakcje pakietowe i szczególne",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Regulaminem Giełdy, stroną transakcji giełdowej jest:",
+  "odpowiedzi": {
+   "A": "Urząd Komisji Nadzoru Finansowego w celu zarządzania przypadkami manipulacji obrotu na giełdzie",
+   "B": "Komisja Nadzoru Finansowego w celu zarządzania przypadkami manipulacji obrotu na giełdzie",
+   "C": "spółka prowadząca izbę rozrachunkową – w przypadku o którym mowa w art. 68c ust. 3 Ustawy o obrocie instrumentami finansowymi",
+   "D": "spółka prowadząca izbę rozliczeniową – w przypadku o którym mowa w art. 68c ust. 3 Ustawy o obrocie instrumentami finansowymi"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Stroną może być spółka prowadząca izbę rozliczeniową, gdy wchodzi w rolę kontrahenta centralnego. „Rozrachunkowa\" w odpowiedzi C to celowa podmiana słowa.",
+  "podstawa": "Regulamin Giełdy; ustawa o obrocie, art. 68c ust. 3",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 85",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-086",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Obrót instrumentami pochodnymi na GPW",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Regulaminem Giełdy, wprowadzenia instrumentu pochodnego do obrotu giełdowego dokonuje:",
+  "odpowiedzi": {
+   "A": "emitent tego instrumentu pochodnego",
+   "B": "dom maklerski obsługujący emisję tego instrumentu pochodnego",
+   "C": "wskazany w umowie z emitentem Autoryzowany Doradca",
+   "D": "organ spółki, który określił standard tego instrumentu pochodnego"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Instrument pochodny wprowadza ten organ, który ustalił jego standard. Pochodna giełdowa nie ma emitenta w takim sensie jak akcja.",
+  "podstawa": "Regulamin Giełdy, wprowadzanie instrumentów pochodnych",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 86",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-087",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "teoria",
+  "tresc": "Zgodnie ze Szczegółowymi Zasadami Obrotu Giełdowego w systemie UTP, w systemie notowań ciągłych obowiązują:",
+  "odpowiedzi": {
+   "A": "wyłącznie statyczne ograniczenia wahań kursu",
+   "B": "wyłącznie dynamiczne ograniczenia wahań kursu",
+   "C": "statyczne i dynamiczne ograniczenia wahań kursu",
+   "D": "ograniczenia wahań kursów takie same jak w systemie kursu jednolitego"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "W notowaniach ciągłych działają oba rodzaje widełek: statyczne i dynamiczne. W kursie jednolitym tylko statyczne.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), ograniczenia wahań kursów",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 87",
+  "trudnosc": 1,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2025-10-12-088",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości, dla zapewnienia współmierności przychodów i związanych z nimi kosztów, do aktywów lub pasywów danego okresu sprawozdawczego zaliczane są:",
+  "odpowiedzi": {
+   "A": "rezerwy na koszty zapadłe",
+   "B": "koszty przeszukiwalne",
+   "C": "koszty lub przychody dotyczące przyszłych okresów oraz przypadające na ten okres sprawozdawczy koszty, które jeszcze nie zostały poniesione",
+   "D": "żadna z powyższych"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Zasada współmierności każe dopasować koszty do przychodów tego samego okresu. Służą temu rozliczenia międzyokresowe czynne i bierne, opisane w odpowiedzi C.",
+  "podstawa": "Ustawa o rachunkowości, art. 6 ust. 2",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 88",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-089",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi, fundusz inwestycyjny może być utworzony przez:",
+  "odpowiedzi": {
+   "A": "towarzystwo funduszy inwestycyjnych",
+   "B": "depozytariusza",
+   "C": "trzech inwestorów działających łącznie, przy czym przynajmniej jeden z nich jest osobą prawną",
+   "D": "żadne z powyższych"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Fundusz inwestycyjny może utworzyć tylko towarzystwo funduszy inwestycyjnych, które potem nim zarządza i go reprezentuje.",
+  "podstawa": "Ustawa o funduszach inwestycyjnych, art. 4 i 14",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 89",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-090",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń odnoszących się do postępowania wyjaśniającego nie jest zgodne z ustawą o nadzorze nad rynkiem finansowym:",
+  "odpowiedzi": {
+   "A": "Przewodniczący Komisji może zarządzić przeprowadzenie postępowania wyjaśniającego w celu ustalenia, czy istnieją podstawy do złożenia zawiadomienia o podejrzeniu popełnienia przestępstwa w zakresie określonym w ustawie lub do wszczęcia postępowania administracyjnego w sprawie naruszenia przepisów prawa w zakresie podlegającym nadzorowi Komisji",
+   "B": "w toku postępowania Przewodniczący Komisji lub Zastępca Przewodniczącego Komisji może wydać postanowienie o zajęciu dokumentu lub innego nośnika informacji niezbędnego dla dalszego postępowania",
+   "C": "w toku postępowania Przewodniczący Komisji może złóżyć wniosek o założenie podsłuchu",
+   "D": "poszczególne czynności postępowania mogą być podejmowane również w miejscu prowadzenia działalności przez podmiot, w związku z działalnością którego wszczęte zostało postępowanie, w szczególności w lokalu jego centrali, oddziału lub przedstawicielstwa, w dniach i godzinach pracy tego podmiotu lub w miejscu albo miejscach, gdzie wystąpiły okoliczności, w związku z którymi zostało wszczęte postępowanie"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Przewodniczący KNF nie ma prawa wnioskować o podsłuch. To środek z postępowania karnego i operacyjnego służb.",
+  "podstawa": "Ustawa o nadzorze nad rynkiem finansowym, postępowanie wyjaśniające",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 90",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-091",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Zasadami Etyki Zawodowej Maklerów i Doradców, maklerzy i doradcy mogą decydować o sposobie i terminie realizacji zleceń składanych przez klienta w granicach określonych przez:",
+  "odpowiedzi": {
+   "A": "Związek Maklerów i Doradców",
+   "B": "klienta oraz przez przepisy prawa",
+   "C": "wyłącznie przepisy prawa cywilnego i handlowego",
+   "D": "żadne z powyższych"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Swobodę maklera przy realizacji zlecenia wyznaczają klient i przepisy prawa, a nie Związek.",
+  "podstawa": "Zasady Etyki Zawodowej Maklerów i Doradców",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 91",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-092",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena DCF i koszt kapitału",
+  "typ": "obliczenia",
+  "tresc": "Ile wynosi współczynnik Beta spółki EYQ, jeżeli rynkowa wartość długu to 540 PLN, rynkowa wartość kapitału własnego to 960 PLN, koszt długu kształtuje się na poziomie 11,00%, stopa wolna od ryzyka równa jest 4,20%, zwrot z portfela rynkowego to 9,20%, średni ważony koszt kapitału tej spółki równy jest 10,33%, a stawka podatku dochodowego od zysków spółek równa jest 25%?",
+  "odpowiedzi": {
+   "A": "1,34",
+   "B": "1,46",
+   "C": "1,62",
+   "D": "1,97"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Udział długu 540 / 1 500 = 36%. kE = (10,33 − 0,36 × 11 × 0,75) / 0,64 = 11,5%. Beta = (11,5 − 4,2) / (9,2 − 4,2) = 1,46.",
+  "podstawa": "WACC i CAPM",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 92",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-093",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "teoria",
+  "tresc": "Zgodnie ze Szczegółowymi Zasadami Obrotu Giełdowego w systemie UTP, wniosek o wprowadzenie akcji do obrotu giełdowego powinien zawierać w szczególności kod, pod jakim dane akcje będą rejestrowane w systemie:",
+  "odpowiedzi": {
+   "A": "Krajowego Depozytu Papierów Wartościowych S.A",
+   "B": "KDPW_CCP S.A",
+   "C": "Giełdy",
+   "D": "Krajowej Izby Rozliczeniowej S.A"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Akcje rejestruje Krajowy Depozyt Papierów Wartościowych. KDPW_CCP rozlicza transakcje, ale nie prowadzi rejestracji papierów.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), wniosek o wprowadzenie",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 93",
+  "trudnosc": 1,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2025-10-12-094",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "typ": "teoria",
+  "tresc": "Walne Zgromadzenie spółki publicznej zostało zwołane na dzień 12 czerwca 2025 r. Zgodnie z ustawą Kodeks spółek handlowych, wskaż na jaki dzień najpóźniej, osoby będące akcjonariuszami spółki publicznej mają prawo uczestniczenia w walnym zgromadzeniu spółki publicznej (dzień rejestracji uczestnictwa w walnym zgromadzeniu):",
+  "odpowiedzi": {
+   "A": "27 maja 2025 r",
+   "B": "29 maja 2025 r",
+   "C": "5 czerwca 2025 r",
+   "D": "9 czerwca 2025 r"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Dzień rejestracji to 16 dni przed walnym zgromadzeniem: 12 czerwca minus 16 dni to 27 maja.",
+  "podstawa": "Kodeks spółek handlowych, art. 406(1)",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 94",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-095",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "teoria",
+  "tresc": "Zgodnie ze Szczegółowymi Zasadami Obrotu Giełdowego w systemie UTP, w trakcie fazy otwarcia / fazy zamknięcia w systemie notowań ciągłych:",
+  "odpowiedzi": {
+   "A": "nowe zlecenia maklerskie są przyjmowane do arkusza zleceń",
+   "B": "zlecenia istniejące w arkuszu zleceń mogą być modyfikowane",
+   "C": "zlecenia istniejące w arkuszu zleceń nie mogą być anulowane",
+   "D": "zlecenia maklerskie są traktowane jak podczas fazy notowań ciągłych"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "W samym momencie ustalania kursu arkusz jest zamrożony: nie można składać, zmieniać ani anulować zleceń.",
+  "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), fazy sesji",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 95",
+  "trudnosc": 2,
+  "nieaktualne": false,
+  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+ },
+ {
+  "id": "knf-2025-10-12-096",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Cele klienta i strategie zarządzania",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących strategii zarządzania portfelem akcji jest nieprawdziwe:",
+  "odpowiedzi": {
+   "A": "kontrakty futures mają asymetryczny wpływ na stopy zwrotu z portfela akcji, co oznacza, że ich oddziaływanie na najniższe i najwyższe stopy zysku jest różne",
+   "B": "podstawą konstruowania strategii pasywnego zarządzania portfelem jest stworzenie repliki indeksu giełdowego",
+   "C": "przewagą portfela pasywnego zbudowanego w oparciu o technikę portfela próbnego (ang. sampling), w porównaniu z portfelem pasywnym zbudowanym w oparciu o technikę pełnego odwzorowania (ang. full replication) jest to, że problematyka wpływu dywidend na zmianę jego wartości ma mniejsze znaczenie",
+   "D": "strategia rotacji sektorowej (ang. sector rotation strategy) jest na ogół stosowana przez inwestujących w krajowe aktywa finansowe"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Futures działają symetrycznie: tak samo na zyski i straty. Asymetrię dają opcje. Zdanie A myli te instrumenty.",
+  "podstawa": "Strategie zarządzania portfelem akcji",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 96",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-097",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Regulaminem Giełdowym, wniosek o dopuszczenie instrumentów finansowych do obrotu giełdowego, z wyjątkiem instrumentów pochodnych, składa:",
+  "odpowiedzi": {
+   "A": "emitent tego instrumentu finansowego",
+   "B": "dom maklerski obsługujący emisję tego instrumentu finansowego",
+   "C": "wskazany w umowie z emitentem Autoryzowany Doradca",
+   "D": "organ spółki, który określił standard tego instrumentu finansowego"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Wniosek składa emitent. Autoryzowany Doradca działa na NewConnect, a organ ustalający standard dotyczy instrumentów pochodnych.",
+  "podstawa": "Regulamin Giełdy, wniosek o dopuszczenie",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 97",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-098",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obrót instrumentami finansowymi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami finansowymi, handel algorytmiczny dużych częstotliwości to handel algorytmiczny w którym: I. są wykorzystywane systemy teleinformatyczne umożliwiające skrócenie czasu przesłania zlecenia do systemu jego wykonania, z wykorzystaniem np. usługi kolokacji lub bezpośredniego dostępu elektronicznego o wysokiej prędkości przesyłu, II. są wykorzystywane systemy teleinformatyczne analizujące dane z rynku finansowego oraz powodujące niezwłoczne wykorzystanie algorytmu komputerowego bez udziału człowieka, III. występuje duża liczba komunikatów wysyłanych w dniu obrotu do systemu obrotu instrumentami finansowymi, dotyczących przekazania, modyfikowania, anulowania lub kwotowania zlecenia nabycia lub zbycia instrumentu finansowego.",
+  "odpowiedzi": {
+   "A": "I, II, III",
+   "B": "I, III",
+   "C": "III",
+   "D": "I, II"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Handel dużych częstotliwości musi spełniać wszystkie trzy cechy: szybka infrastruktura, decyzje bez człowieka i duża liczba komunikatów w ciągu dnia.",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 3 (definicja HFT)",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 98",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-099",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Fundusze inwestycyjne",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi, w przypadku gdy nie można dokonać wiarygodnej wyceny istotnej części aktywów funduszu z przyczyn niezależnych od funduszu, fundusz inwestycyjny może zawiesić zbywanie jednostek uczestnictwa na:",
+  "odpowiedzi": {
+   "A": "10 dni",
+   "B": "2 tygodnie",
+   "C": "1 miesiąc",
+   "D": "w takim przypadku fundusz może zawiesić zbywanie wyłącznie za zgodą Komisji Nadzoru Finansowego, na okres wskazany przez Komisję"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Fundusz sam może zawiesić zbywanie na 2 tygodnie. Dłuższe zawieszenie wymaga zgody KNF.",
+  "podstawa": "Ustawa o funduszach inwestycyjnych, zawieszenie zbywania jednostek",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 99",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-100",
+  "dzial": "Matematyka finansowa",
+  "temat": "Stopy zwrotu i dyskonto",
+  "typ": "obliczenia",
+  "tresc": "Inwestor dysponował na początku okresu inwestycyjnego środkami równymi 6.000 PLN, które postanowił ulokować na 2 lata w dwóch inwestycjach. Na inwestycję A przeznaczył 2.750 PLN, natomiast na inwestycję B pozostałe 3.250 PLN. Jakimi środkami dysponował inwestor po zakończeniu inwestycji A i B oraz jaki średnioroczny zwrot z zainwestowanych 6.000 PLN uzyskał, jeżeli inwestycja A przyniosła -2% zwrotu w pierwszym roku inwestycji oraz 25% zwrotu w drugim roku inwestycji, natomiast inwestycja B przyniosła 20% zwrotu w pierwszym roku inwestycji oraz -18% zwrotu w drugim roku?",
+  "odpowiedzi": {
+   "A": "środki w wysokości 6.566,75 PLN, a średnioroczna stopa zwrotu równa -3,84%",
+   "B": "środki w wysokości 6.566,75 PLN, a średnioroczna stopa zwrotu równa 4,62%",
+   "C": "środki w wysokości 5.547,74 PLN, a średnioroczna stopa zwrotu równa -3,84%",
+   "D": "środki w wysokości 5.547,74 PLN, a średnioroczna stopa zwrotu równa 4,62%"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "A: 2 750 × 0,98 × 1,25 = 3 368,75. B: 3 250 × 1,20 × 0,82 = 3 198,00. Razem 6 566,75 PLN. Średniorocznie: (6 566,75 / 6 000)^(1/2) − 1 = 4,62%.",
+  "podstawa": "Średnia geometryczna stopa zwrotu",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 100",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-101",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Znaczne pakiety akcji i wezwania",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń odnoszących się do wezwania do zapisywania się na sprzedaż akcji spółki publicznej nie jest zgodne z ustawą o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych:",
+  "odpowiedzi": {
+   "A": "podmiot pośredniczący jest obowiązany do przekazania Komisji Nadzoru Finansowego, w postaci elektronicznej opatrzonej kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym, zawiadomienia o zamiarze ogłoszenia wezwania. Do zawiadomienia podmiot pośredniczący załącza treść wezwania oraz zaświadczenie o ustanowieniu zabezpieczenia",
+   "B": "odstąpienie od ogłoszonego wezwania jest niedopuszczalne, chyba że po jego ogłoszeniu inny podmiot ogłosił po wyższej cenie wezwanie do zapisywania się na sprzedaż lub zamianę wszystkich pozostałych akcji spółki publicznej i w wezwaniu tym nie zastrzeżono żadnego warunku",
+   "C": "transakcja nabycia akcji objętych zapisami złożonymi w ramach wezwania następuje nie później niż w terminie 3 dni roboczych od dnia zakończenia przyjmowania zapisów",
+   "D": "przekazanie Komisji Nadzoru Finansowego oraz do publicznej wiadomości stanowiska Zarządu spółki publicznej, której akcje są przedmiotem wezwania do zapisywania się na sprzedaż lub zamianę wszystkich pozostałych akcji, dotyczące ogłoszonego wezwania, nie jest obligatoryjne"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Zarząd spółki ma obowiązek przedstawić stanowisko wobec wezwania. Zdanie D mówi, że to nieobowiązkowe, dlatego jest niezgodne z ustawą.",
+  "podstawa": "Ustawa o ofercie publicznej, wezwania",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 101",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-102",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Kodeks spółek handlowych",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z niżej wymienionych stwierdzeń odnoszących się do spółki akcyjnej, nie jest zgodne z ustawą Kodeks spółek handlowych:",
+  "odpowiedzi": {
+   "A": "wobec spółki uważa się za akcjonariusza tylko tę osobę, która jest wpisana do rejestru akcjonariuszy, z uwzględnieniem ustawy o obrocie instrumentami finansowymi",
+   "B": "wpłaty na akcje powinny być dokonane, bezpośrednio lub za pośrednictwem firmy inwestycyjnej, na rachunek spółki prowadzony przez bank na terytorium Unii Europejskiej lub państwa będącego stroną umowy o Europejskim Obszarze Gospodarczym",
+   "C": "do powstania spółki akcyjnej wymaga się m.in. wpisu do rejestru",
+   "D": "akcjonariusze odpowiadają za zobowiązania spółki"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Akcjonariusze nie odpowiadają za zobowiązania spółki. Ryzykują tylko wniesiony wkład.",
+  "podstawa": "Kodeks spółek handlowych, art. 301 § 5",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 102",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-103",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Nadzór nad rynkiem i KNF",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń odnoszących się do Komisji Nadzoru Finansowego nie jest zgodne z ustawą o nadzorze nad rynkiem finansowym:",
+  "odpowiedzi": {
+   "A": "Komisja posiada prawo używania pieczęci z godłem państwowym",
+   "B": "w skład Komisji wchodzą Przewodniczący, trzech Zastępców Przewodniczącego i dziewięciu członków",
+   "C": "Komisja prowadzi wykaz osób objętych zakazem pełnienia funkcji członka zarządu lub funkcji kierowniczych na podstawie decyzji Komisji",
+   "D": "Komisja ma prawo wszczęcia postępowania karnego w zakresie określontyym w ustawie"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "KNF może zawiadomić prokuraturę, ale sama nie wszczyna postępowania karnego.",
+  "podstawa": "Ustawa o nadzorze nad rynkiem finansowym",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 103",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-104",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości, zdarzenia, w tym operacje gospodarcze, ujmuje się w księgach rachunkowych i wykazuje w sprawozdaniu finansowym zgodnie z ich treścią:",
+  "odpowiedzi": {
+   "A": "prawną",
+   "B": "ekonomiczną",
+   "C": "księgową",
+   "D": "zarządczą"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "To zasada przewagi treści ekonomicznej nad formą prawną. Dlatego np. leasing finansowy ujmuje korzystający, choć nie jest właścicielem.",
+  "podstawa": "Ustawa o rachunkowości, art. 4 ust. 2",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 104",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-105",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Model Sharpe'a i CAPM",
+  "typ": "obliczenia",
+  "tresc": "Oczekiwany zwrot z akcji spółki AJ równy jest 8,78%, podczas gdy zwrot z portfela rynkowego kształtuje się na poziomie 7,94%. Ile wynosi stopa wolna od ryzyka, jeżeli kowariancja pomiędzy zwrotami z akcji spółki AJ a zwrotami z portfela rynkowego wynosi 0,068 natomiast wariancja zwrotów z portfela rynkowego równa jest 0,054?",
+  "odpowiedzi": {
+   "A": "4,70%",
+   "B": "6,50%",
+   "C": "8,08%",
+   "D": "12,02%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Beta = 0,068 / 0,054 = 1,2593. 8,78 = rf + 1,2593 × (7,94 − rf), więc rf = (1,2593 × 7,94 − 8,78) / 0,2593 = 4,70%.",
+  "podstawa": "CAPM i współczynnik beta",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 105",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-106",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena DCF i koszt kapitału",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych składników tworzą wzór na wartość firmy w ramach metody skorygowanej wartości bieżącej (APV – ang. Adjusted Present Value): I. zdyskontowana wartość tarczy podatkowej, II. zdyskontowana wartość kosztów trudności finansowych, III. wartość przedsiębiorstwa finansowanego wyłącznie kapitałem własnym, IV. wartość przedsiębiorstwa finansowanego wyłącznie kapitałem obcym. Wersje odpowiedzi:",
+  "odpowiedzi": {
+   "A": "(I, II, III, IV)",
+   "B": "(I, II, III)",
+   "C": "(I, II, IV)",
+   "D": "(III, IV)"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "APV = wartość firmy bez długu + tarcza podatkowa − koszty trudności finansowych. Składnik IV jest błędny, bo punktem wyjścia jest finansowanie kapitałem własnym.",
+  "podstawa": "Metoda skorygowanej wartości bieżącej (APV)",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 106",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-107",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Firmy inwestycyjne i działalność maklerska",
+  "typ": "teoria",
+  "tresc": "Zgodnie z rozporządzeniem delegowanym Komisji (UE) 2017/565 uzupełniające dyrektywę Parlamentu Europejskiego i Rady 2014/65/UE w odniesieniu do wymogów organizacyjnych i warunków prowadzenia działalności przez firmy inwestycyjne oraz pojęć zdefiniowanych na potrzeby tej dyrektywy, w zakresie rekomendacji osobistej do celów definicji,,doradztwa inwestycyjnego'': I. rekomendacja ta jest skierowana do osoby występującej w charakterze inwestora lub potencjalnego inwestora albo w charakterze agenta inwestora lub potencjalnego inwestora, II. rekomendacji nie uznaje się za osobistą rekomendację, jeżeli jest wydawana wyłącznie dla ogółu społeczeństwa, III. rekomendacja ta jest przedstawiona jako odpowiednia dla danej osoby lub oparta na analizie jej indywidualnej sytuacji, IV. rekomendacja ta skłania do np. zakupu, sprzedaży, subskrypcji, wymiany, wykupu, przechowywania danego instrumentu finansowego.",
+  "odpowiedzi": {
+   "A": "I, II",
+   "B": "I, II, III, IV",
+   "C": "III, IV",
+   "D": "I"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Rekomendacja osobista jest skierowana do konkretnego inwestora, oparta na jego sytuacji i dotyczy konkretnego działania. Treść wyłącznie dla ogółu nią nie jest. Wszystkie punkty są prawdziwe.",
+  "podstawa": "Rozporządzenie delegowane (UE) 2017/565, art. 9",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 107",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-108",
+  "dzial": "Matematyka finansowa",
+  "temat": "Stopy zwrotu i dyskonto",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących miar stóp zwrotu z inwestycji jest nieprawdziwe:",
+  "odpowiedzi": {
+   "A": "wartość historycznej (oszacowanej) stopy zwrotu z pojedynczej inwestycji za cały okres jej posiadania (HPR, ang. Holding Period Return) większa od 1,0 świadczy o osiągnięciu dodatniej stopy zwrotu z inwestycji za dany okres",
+   "B": "średnia arytmetyczna jest dobrym miernikiem oczekiwanej stopy zwrotu z inwestycji jednorocznych, daje jednak wartości zaniżone w przypadku próby pomiaru rentowności lokat długoterminowych",
+   "C": "stopę zwrotu ważoną w czasie (TWRR – ang. Time Weighted Rate of Return) stosuje się zazwyczaj jako wskaźnik rentowności portfela inwestycji",
+   "D": "średnia geometryczna stopa zwrotu z inwestycji wydaje się być lepszą miarą długookresowej średniej stopy zwrotu, gdyż wskazuje potęgującą się roczną stopę, opartą na końcowej wartości inwestycji względem jej wartości początkowej"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Przy lokatach wieloletnich średnia arytmetyczna zawyża, a nie zaniża wynik. Im większe wahania stóp, tym większa różnica.",
+  "podstawa": "Średnia arytmetyczna i geometryczna",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 108",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-109",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących zabezpieczania się przed ryzykiem za pomocą kontraktów terminowych jest nieprawdziwe:",
+  "odpowiedzi": {
+   "A": "optymalna stopa zabezpieczenia (ang. hedge ratio) może być interpretowana jako stosunek odchyleń standardowych cen na rynku kasowym i rynku terminowym pomnożony przez współczynnik korelacji między tymi wielkościami",
+   "B": "kontrakty futures na indeksy giełdowe są kontraktami zapewniającymi otrzymanie w przyszłości nabywanych aktywów",
+   "C": "zabezpieczanie portfela akcji kontraktami futures na indeks giełdowy ogranicza ryzyko niesystematyczne (specyficzne) związane z danymi papierami wartościowymi",
+   "D": "w strategiach określanych jako arbitraż pokrycia odsetek (ang. covered interest arbitrage) arbitrażysta będzie zawsze utrzymywał swoje inwestycje w walorach finansowych denominowanych w tej walucie, której otrzymanie jest mniej kosztowne na rynku terminowym"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Kontrakty na indeksy rozlicza się pieniężnie. Nikt nie dostarcza koszyka akcji, dlatego zdanie B jest nieprawdziwe.",
+  "podstawa": "Kontrakty futures na indeksy, hedging",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 109",
+  "trudnosc": 3,
+  "nieaktualne": false,
+  "uwaga": "Zdanie C także budzi wątpliwości: według standardowej teorii futures na indeks ograniczają ryzyko systematyczne, a nie specyficzne. Klucz KNF wskazuje B."
+ },
+ {
+  "id": "knf-2025-10-12-110",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Dźwignie i struktura kapitału",
+  "typ": "obliczenia",
+  "tresc": "W Spółce AAAA w 2023 r., w wyniku spadku popytu, sprzedaż produktu spadła do poziomu 100.000 szt., przy cenie jednostkowej 20 PLN, jednostkowym koszcie zmiennym 10 PLN oraz całkowitych kosztach stałych 40.000 PLN. Przy powyższych danych wskaźnik dźwigni operacyjnej wyniósł:",
+  "odpowiedzi": {
+   "A": "1.04",
+   "B": "1.06",
+   "C": "1.07",
+   "D": "1.09"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Marża pokrycia = 100 000 × (20 − 10) = 1 000 000. Zysk operacyjny = 960 000. DOL = 1 000 000 / 960 000 = 1,04.",
+  "podstawa": "Stopień dźwigni operacyjnej",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 110",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-111",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o obrocie instrumentami finansowymi, akcjonariusz Krajowego Depozytu Papierów Wartościowych SA jest uprawniony do wykonywania nie więcej niż:",
+  "odpowiedzi": {
+   "A": "10% ogólnej liczby głosów",
+   "B": "20% ogólnej liczby głosów",
+   "C": "40% ogólnej liczby głosów",
+   "D": "nie ma takiego ograniczenia"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Jeden akcjonariusz KDPW może wykonywać najwyżej 40% ogólnej liczby głosów, niezależnie od liczby posiadanych akcji.",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, akcjonariat KDPW",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 111",
+  "trudnosc": 3,
+  "nieaktualne": false,
+  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+ },
+ {
+  "id": "knf-2025-10-12-112",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Regulaminem Giełdy, członek giełdy obowiązany jest do naprawy szkody wynikłej z tytułu:",
+  "odpowiedzi": {
+   "A": "niewywiązania się z wykonania przyjętego zlecenia",
+   "B": "zawinionego niewykonania lub nienależytego wykonania przyjętego zlecenia",
+   "C": "wadliwego wykonania przyjętego zlecenia wskutek działania siły wyższej",
+   "D": "błędnego wykonania przyjętego zlecenia wskutek błędu systemu transakcyjnego Giełdy"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Odpowiedzialność opiera się na winie. Siła wyższa i błąd systemu giełdy jej nie rodzą, a odpowiedź A pomija warunek winy.",
+  "podstawa": "Regulamin Giełdy, odpowiedzialność członka giełdy",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 112",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-113",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Obligacje (ustawa)",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń odnoszących się do obligacji nie jest zgodne z ustawą o obligacjach:",
+  "odpowiedzi": {
+   "A": "obligacje nie mogą być wydawane przed ustanowieniem zabezpieczeń przewidzianych w warunkach emisji, chyba że z warunków emisji wynika, że zabezpieczenia zostaną ustanowione po wydaniu obligacji",
+   "B": "jeżeli cel emisji został określony, emitent nie może przeznaczyć środków pochodzących z emisji obligacji na inny cel",
+   "C": "każda obligacja daje prawo do jednego głosu na zgromadzeniu obligatariuszy",
+   "D": "obligacje mają formę dokumentu"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Obligacje nie mają formy dokumentu, są zapisem w ewidencji lub depozycie. Forma papierowa zniknęła w 2019 r.",
+  "podstawa": "Ustawa o obligacjach, art. 8",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 113",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-114",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości, księgi rachunkowe powinny być prowadzone:",
+  "odpowiedzi": {
+   "A": "wyłącznie bezbłędnie, sprawdzalnie i bieżąco",
+   "B": "zarówno rzetelnie, bezbłędnie, sprawdzalnie jak i bieżąco",
+   "C": "wyłącznie rzetelnie, bezbłędnie i sprawdzalnie",
+   "D": "wyłącznie rzetelnie"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Księgi mają spełniać cztery cechy naraz: rzetelne, bezbłędne, sprawdzalne i bieżące. Odpowiedzi ze słowem „wyłącznie\" gubią jedną z nich.",
+  "podstawa": "Ustawa o rachunkowości, art. 24 ust. 1",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 114",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-115",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Regulaminem Giełdy, Zarząd Giełdy może uchylić uchwałę o dopuszczenie instrumentów finansowych do obrotu giełdowego, jeżeli w terminie X od dnia jej wydania nie zostanie złożony wniosek o wprowadzenie do obrotu giełdowego tych instrumentów finansowych. Termin X to:",
+  "odpowiedzi": {
+   "A": "1 miesiąc",
+   "B": "3 miesiące",
+   "C": "4 miesięce",
+   "D": "6 miesięcy"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Po dopuszczeniu emitent ma 6 miesięcy na wniosek o wprowadzenie. Potem zarząd może uchylić uchwałę.",
+  "podstawa": "Regulamin Giełdy, dopuszczenie i wprowadzenie",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 115",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-116",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych stwierdzeń dotyczących prokury nie jest zgodne z ustawą Kodeks cywilny:",
+  "odpowiedzi": {
+   "A": "utrata przez przedsiębiorcę zdolności do czynności prawnych nie powoduje wygaśnięcia prokury",
+   "B": "prokura wygasa ze śmiercią prokurenta",
+   "C": "prokura wygasa wskutek wykreślenia przedsiębiorcy z Centralnej Ewidencji i Informacji o Działalności Gospodarczej albo z rejestru przedsiębiorców Krajowego Rejestru Sądowego, a także ogłoszenia upadłości, otwarcia likwidacji oraz przekształcenia przedsiębiorcy",
+   "D": "prokura może być przeniesiona"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Prokury nie można przenieść. Pozostałe zdania są zgodne z kodeksem, także to, że utrata zdolności przez przedsiębiorcę nie kończy prokury.",
+  "podstawa": "Kodeks cywilny, art. 109(6) i 109(7)",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 116",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-117",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Regulaminem Giełdy, dopuszczane do obrotu giełdowego akcji powinny spełniać między innymi warunek minimalnej wartości. Wartość ta jest liczona w walucie PLN lub EUR i stanowi iloczyn liczby wszystkich akcji emitenta i prognozowanej ceny rynkowej tych akcji. W przypadku gdy akcje emitenta nie były wcześniej notowane i nie jest możliwe określenie prognozowanej ceny rynkowej, uwzględniane są wyłącznie kapitały:",
+  "odpowiedzi": {
+   "A": "zakładowe emitenta",
+   "B": "zapasowe emitenta",
+   "C": "rezerwowe emitenta",
+   "D": "własne emitenta"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Gdy nie da się oszacować ceny, zamiast kapitalizacji liczą się kapitały własne, czyli szersza kategoria niż sam kapitał zakładowy.",
+  "podstawa": "Regulamin Giełdy, warunki dopuszczenia akcji",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 117",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-118",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "typ": "teoria",
+  "tresc": "Wskaż, które z poniższych typów obligacji są głównymi typami obligacji municypalnych: I. obligacje o zobowiązaniu ogólnym (ang. general obligation bonds), II. obligacje zabezpieczone umową powierniczą (ang. collateral trust bonds), III. obligacje zabezpieczone wyposażeniem (ang. equipment trust certificates), IV. obligacje zabezpieczone i spłacane z dochodów z określonego źródła (ang. revenue bonds). Wersje odpowiedzi:",
+  "odpowiedzi": {
+   "A": "(II, III, IV)",
+   "B": "(I, III)",
+   "C": "(I, III, IV)",
+   "D": "(I, IV)"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Samorządy emitują obligacje o ogólnym zobowiązaniu (spłacane z całego budżetu) i przychodowe. Collateral trust i equipment trust to typowe obligacje przedsiębiorstw.",
+  "podstawa": "Rodzaje obligacji municypalnych",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 118",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-119",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Prawo cywilne",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą Kodeks cywilny, jeżeli pełnomocnik po wygaśnięciu umocowania dokona w imieniu mocodawcy czynności prawnej w granicach pierwotnego umocowania, czynność prawna:",
+  "odpowiedzi": {
+   "A": "jest nieważna",
+   "B": "jest ważna, chyba że druga strona o wygaśnięciu umocowania wiedziała lub z łatwością mogła się dowiedzieć",
+   "C": "jest zawsze ważna",
+   "D": "wymaga zatwierdzenia przez sąd"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Kodeks chroni drugą stronę działającą w dobrej wierze. Czynność jest ważna, chyba że wiedziała ona o wygaśnięciu umocowania albo łatwo mogła się dowiedzieć.",
+  "podstawa": "Kodeks cywilny, art. 105",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 119",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "knf-2025-10-12-120",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Regulaminem Giełdy spółka, której akcje są dopuszczone do obrotu giełdowego, nie wprowadziła do obrotu giełdowego akcji nowej emisji, jest zobowiązana podać do wiadomości publicznej informację o przyczynach takiej decyzji, jeśli od zakończenia subskrypcji tych akcji upłynęło:",
+  "odpowiedzi": {
+   "A": "30 dni",
+   "B": "90 dni",
+   "C": "6 miesięcy",
+   "D": "12 miesięcy"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Jeśli w 6 miesięcy od zakończenia subskrypcji spółka nie wprowadziła nowych akcji do obrotu, musi publicznie wyjaśnić dlaczego.",
+  "podstawa": "Regulamin Giełdy, akcje nowej emisji",
+  "zrodlo": "KNF, egzamin 2025-10-12, pytanie 120",
+  "trudnosc": 3,
+  "nieaktualne": false
+ }
+]

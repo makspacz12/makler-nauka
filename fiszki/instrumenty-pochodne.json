@@ -1,0 +1,346 @@
+[
+ {
+  "id": "f-instrumenty-pochodne-001",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Podstawy instrumentów pochodnych",
+  "przod": "Kto ma prawo, a kto obowiązek: w **opcji** i w **kontrakcie**?",
+  "tyl": "Opcja: nabywca ma prawo, wystawca obowiązek. Kontrakt: **obie strony** mają obowiązek.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-002",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Podstawy instrumentów pochodnych",
+  "przod": "Masz akcje i boisz się spadku. Kontrakt kupujesz czy sprzedajesz?",
+  "tyl": "**Sprzedajesz** (hedging krótki).",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-003",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Podstawy instrumentów pochodnych",
+  "przod": "Kontrakt jest **za drogi** wobec wyceny. Jak wygląda arbitraż?",
+  "tyl": "Kup instrument bazowy, **sprzedaj kontrakt** (cash-and-carry).",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-004",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Podstawy instrumentów pochodnych",
+  "przod": "Kto zyskuje na wzroście stóp: **kupujący FRA** czy sprzedający?",
+  "tyl": "**Kupujący**, bo płaci stopę stałą.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-005",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Podstawy instrumentów pochodnych",
+  "przod": "Co oznacza zapis FRA **3x6**?",
+  "tyl": "Stopa **trzymiesięczna** na okres od 3. do 6. miesiąca.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-006",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Podstawy instrumentów pochodnych",
+  "przod": "Kto zyskuje na wzroście stóp w **IRS**?",
+  "tyl": "**Płatnik stopy stałej**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-007",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Podstawy instrumentów pochodnych",
+  "przod": "**Cap** a **floor**: przed czym chronią?",
+  "tyl": "Cap przed **wzrostem** stóp, floor przed **spadkiem**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-008",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "przod": "**Futures** a **forward**: rozliczenie i ryzyko kontrahenta?",
+  "tyl": "Futures: codziennie, ryzyko przejmuje izba. Forward: zwykle na końcu, ryzyko ponoszą strony.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-009",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "przod": "Do jakiego poziomu uzupełnia się depozyt po **margin call**?",
+  "tyl": "Do depozytu **wstępnego**, a nie minimalnego.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-010",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "przod": "Co to jest **równanie do rynku**?",
+  "tyl": "**Codzienne** rozliczanie zysków i strat między stronami.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-011",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "przod": "Czy depozyt jest najwyższą możliwą stratą na kontrakcie?",
+  "tyl": "**Nie**. Strata może go przekroczyć.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-012",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Opcje",
+  "przod": "Opcja **europejska** a **amerykańska**: kiedy można wykonać?",
+  "tyl": "Europejska: tylko w dniu wygaśnięcia. Amerykańska: **w dowolnym dniu** do wygaśnięcia.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-013",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Opcje",
+  "przod": "Kiedy opcja **put** jest in the money?",
+  "tyl": "Gdy cena instrumentu jest **niższa** od ceny wykonania.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-014",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Opcje",
+  "przod": "Z czego składa się premia opcji **OTM**?",
+  "tyl": "Tylko z wartości **czasowej**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-015",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Opcje",
+  "przod": "Rośnie **zmienność**. Co z premią call i put?",
+  "tyl": "**Obie rosną**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-016",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Opcje",
+  "przod": "Rośnie stopa wolna od ryzyka. Co z premią call i put?",
+  "tyl": "Call **rośnie**, put **maleje**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-017",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Opcje",
+  "przod": "Rośnie dywidenda. Co z premią call i put?",
+  "tyl": "Call **maleje**, put **rośnie**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-018",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Opcje",
+  "przod": "Najwyższa strata **wystawcy call** bez pokrycia?",
+  "tyl": "**Nieograniczona**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-019",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Opcje",
+  "przod": "Kto wnosi depozyt przy opcji?",
+  "tyl": "**Wystawca**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-020",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "przod": "Zasada spreadu **bull**: którą cenę wykonania kupujesz?",
+  "tyl": "Kupujesz **niższą**, sprzedajesz wyższą. Tak samo dla call i put.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-021",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "przod": "**Long straddle**: budowa i oczekiwanie?",
+  "tyl": "Long call + long put z **tą samą** ceną wykonania. Duży ruch w dowolną stronę.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-022",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "przod": "**Straddle** a **strangle**?",
+  "tyl": "Straddle: jedna cena wykonania. Strangle: **dwie różne**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-023",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "przod": "**Strip** a **strap**?",
+  "tyl": "Strip: 1 call i **2 put**. Strap: **2 call** i 1 put.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-024",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "przod": "**Protective put**: budowa i jaki profil?",
+  "tyl": "Akcja + **long put**. Profil long call.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-025",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "przod": "**Covered call**: budowa i jaki profil?",
+  "tyl": "Akcja + **short call**. Profil short put.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-026",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "przod": "**Long butterfly**: kiedy daje największy zysk?",
+  "tyl": "Gdy cena skończy blisko **środkowej** ceny wykonania.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-027",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "przod": "**Short straddle**: na co liczy wystawca?",
+  "tyl": "Na to, że cena **stoi w miejscu**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-028",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "przod": "Long call + short put z tym samym kursem wykonania i terminem to syntetyczny…?",
+  "tyl": "**Long futures**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-029",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Modele wyceny opcji",
+  "przod": "**Delta** long call i long put: jakie zakresy?",
+  "tyl": "Call od **0 do 1**, put od **−1 do 0**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-030",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Modele wyceny opcji",
+  "przod": "Co mierzy **gamma**?",
+  "tyl": "Tempo zmiany **delty**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-031",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Modele wyceny opcji",
+  "przod": "Co mierzy **theta** i jaki ma zwykle znak dla nabywcy?",
+  "tyl": "Wpływ **upływu czasu**. Zwykle **ujemny**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-032",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Modele wyceny opcji",
+  "przod": "Co mierzy **vega**?",
+  "tyl": "Wpływ zmiany **zmienności**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-033",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Modele wyceny opcji",
+  "przod": "Czy w modelu Blacka-Scholesa-Mertona występuje oczekiwana stopa zwrotu akcji?",
+  "tyl": "**Nie**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-034",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Modele wyceny opcji",
+  "przod": "Czy opłaca się wcześniej wykonać amerykański **call** na akcję bez dywidendy?",
+  "tyl": "**Nie**. Dla put może się opłacać.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-035",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "przod": "**Rotated bull spread**: z czego się składa?",
+  "tyl": "**Short put** z niższą i **long call** z wyższą ceną wykonania.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-036",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "przod": "**Rotated bear spread**: z czego się składa?",
+  "tyl": "**Long put** z niższą i **short call** z wyższą ceną wykonania.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-037",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "przod": "Z czego złożyć **synthetic long forward**?",
+  "tyl": "**Long call + short put** z tą samą ceną wykonania.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-038",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "przod": "Z czego złożyć **synthetic long put**?",
+  "tyl": "**Short forward + long call**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-039",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "przod": "Czym jest **conversion**?",
+  "tyl": "Instrument bazowy + **long put + short call** z tą samą ceną. Wynik jest **stały**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-040",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "przod": "**Ratio spread** a **backspread**?",
+  "tyl": "Ratio spread: więcej opcji **sprzedanych**. Backspread: więcej **kupionych**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-041",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "przod": "Wzrost pewny, inwestor lubi ryzyko: **bull spread** czy **rotated bull spread**?",
+  "tyl": "**Rotated bull spread**, bo zysk nie ma górnej granicy.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-042",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "przod": "**Short strip** a **short strap**: który boi się wzrostu?",
+  "tyl": "**Short strap**, bo zawiera dwie wystawione opcje call.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-pochodne-043",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Modele wyceny opcji",
+  "przod": "Co to jest **volatility smile**?",
+  "tyl": "Zmienność implikowana **zależy od ceny wykonania**, wbrew założeniu modelu.",
+  "zrodlo": "teoria finansów"
+ }
+]

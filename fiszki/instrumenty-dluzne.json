@@ -1,0 +1,202 @@
+[
+ {
+  "id": "f-instrumenty-dluzne-001",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "przod": "Cena **czysta** a **brudna** obligacji?",
+  "tyl": "Brudna = czysta + **odsetki narosłe**. Płaci się brudną.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-002",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "przod": "Do ilu trwają **bony skarbowe** i jak dają zysk?",
+  "tyl": "Do **roku**. Zysk daje **dyskonto**, nie kupon.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-003",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "przod": "Opcja **call** w obligacji: czyje to prawo i jak wpływa na rentowność?",
+  "tyl": "**Emitenta**. Inwestor żąda **wyższej** rentowności.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-004",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "przod": "Opcja **put** w obligacji: czyje to prawo i jak wpływa na rentowność?",
+  "tyl": "**Inwestora**. Godzi się on na **niższą** rentowność.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-005",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "przod": "Najniższa ocena **inwestycyjna** według S&P i Moody's?",
+  "tyl": "**BBB−** i **Baa3**.",
+  "zrodlo": "agencje ratingowe"
+ },
+ {
+  "id": "f-instrumenty-dluzne-006",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "przod": "Kto emituje **listy zastawne**?",
+  "tyl": "**Banki hipoteczne**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-007",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Wycena i stopy zwrotu z obligacji",
+  "przod": "Rentowność rynkowa rośnie. Co dzieje się z ceną obligacji stałokuponowej?",
+  "tyl": "**Spada**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-008",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Wycena i stopy zwrotu z obligacji",
+  "przod": "Obligacja kosztuje **mniej** niż nominał. Co jest wyższe: YTM czy stopa kuponowa?",
+  "tyl": "**YTM**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-009",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Ryzyka instrumentów dłużnych",
+  "przod": "Które ryzyko **nie dotyczy** obligacji zerokuponowej?",
+  "tyl": "Ryzyko **reinwestycji** kuponów.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-010",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Ryzyka instrumentów dłużnych",
+  "przod": "Stopy spadają. Które ryzyko uderza w posiadacza obligacji kuponowej?",
+  "tyl": "Ryzyko **reinwestycji** (kupony lokuje na gorszych warunkach).",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-011",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Ryzyka instrumentów dłużnych",
+  "przod": "Kiedy emitent zwykle korzysta z prawa **przedterminowego wykupu**?",
+  "tyl": "Gdy stopy procentowe **spadły**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-012",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Struktura terminowa stóp procentowych",
+  "przod": "Krzywa **odwrócona**: co oznacza?",
+  "tyl": "Stopy krótkie są **wyższe** od długich. Rynek zwykle oczekuje obniżek.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-013",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Struktura terminowa stóp procentowych",
+  "przod": "Teoria **czystych oczekiwań**: czym jest stopa długa?",
+  "tyl": "Średnią **oczekiwanych stóp krótkich**, bez premii.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-014",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Struktura terminowa stóp procentowych",
+  "przod": "Teoria **preferencji płynności**: czego żądają inwestorzy?",
+  "tyl": "**Premii** za dłuższy termin, więc krzywa zwykle rośnie.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-015",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Struktura terminowa stóp procentowych",
+  "przod": "Teoria **segmentacji** rynku: co kształtuje krzywą?",
+  "tyl": "Osobny **popyt i podaż** w każdym segmencie terminów.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-016",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Duration i convexity",
+  "przod": "Ile wynosi duration Macaulaya obligacji **zerokuponowej**?",
+  "tyl": "Tyle, ile **czas do wykupu**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-017",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Duration i convexity",
+  "przod": "Kupon rośnie. Co z duration?",
+  "tyl": "**Maleje**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-018",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Duration i convexity",
+  "przod": "Rentowność (YTM) rośnie. Co z duration?",
+  "tyl": "**Maleje**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-019",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Duration i convexity",
+  "przod": "To samo duration i rentowność, różna **wypukłość**. Która obligacja jest lepsza?",
+  "tyl": "Ta o **większej** wypukłości.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-020",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Duration i convexity",
+  "przod": "Na czym polega **immunizacja**?",
+  "tyl": "Duration portfela **równe horyzontowi** inwestora.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-021",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "przod": "**General obligation** a **revenue bonds**?",
+  "tyl": "Pierwsze spłaca się z **ogólnych dochodów** samorządu, drugie z **konkretnego projektu**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-022",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "przod": "Co zabezpiecza **collateral trust bonds**?",
+  "tyl": "**Papiery wartościowe** złożone u powiernika.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-023",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "przod": "Czym są **debentures**?",
+  "tyl": "Obligacjami **niezabezpieczonymi**.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-024",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Wycena i stopy zwrotu z obligacji",
+  "przod": "Na czym polega **yield illusion**?",
+  "tyl": "Na przekonaniu, że YTM jest **zawsze** osiągana. Zależy od reinwestycji kuponów.",
+  "zrodlo": "teoria finansów"
+ },
+ {
+  "id": "f-instrumenty-dluzne-025",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Duration i convexity",
+  "przod": "Co dzieje się z duration **w dniu wypłaty odsetek**?",
+  "tyl": "Lekko **rośnie**.",
+  "zrodlo": "teoria finansów"
+ }
+]

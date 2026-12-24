@@ -1,0 +1,1142 @@
+[
+ {
+  "id": "obrot-gieldowy-001",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "teoria",
+  "tresc": "Uchwałę o dopuszczeniu akcji do obrotu giełdowego podejmuje:",
+  "odpowiedzi": {
+   "A": "Rada Giełdy, na wniosek emitenta",
+   "B": "KDPW, na wniosek domu maklerskiego",
+   "C": "KNF, na wniosek Zarządu Giełdy",
+   "D": "Zarząd Giełdy, na wniosek emitenta"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Rada Giełdy rozpatruje odwołanie od odmowy. KNF zatwierdza prospekt.",
+  "podstawa": "§ 5–8 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-002",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "teoria",
+  "tresc": "Minimalna kapitalizacja akcji, które nie były wcześniej notowane na żadnym rynku, wymagana do dopuszczenia do obrotu giełdowego, wynosi:",
+  "odpowiedzi": {
+   "A": "48 mln zł lub równowartość 12 mln euro",
+   "B": "4 mln zł lub równowartość 1 mln euro",
+   "C": "100 mln zł lub równowartość 25 mln euro",
+   "D": "60 mln zł lub równowartość 15 mln euro"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Niższy próg 48 mln zł dotyczy akcji notowanych co najmniej 6 miesięcy na innym rynku regulowanym lub w ASO. 4 mln zł to wymóg wartości rozproszenia.",
+  "podstawa": "§ 3 ust. 2 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-003",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "teoria",
+  "tresc": "Od uchwały odmawiającej dopuszczenia instrumentów do obrotu emitent może odwołać się do:",
+  "odpowiedzi": {
+   "A": "Sądu Giełdowego w ciągu 14 dni",
+   "B": "KNF w ciągu 7 dni",
+   "C": "Zarządu Giełdy w ciągu 1 miesiąca",
+   "D": "Rady Giełdy w ciągu 5 dni sesyjnych"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Do Sądu Giełdowego w 14 dni odwołuje się od kary regulaminowej.",
+  "podstawa": "§ 23 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-004",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "teoria",
+  "tresc": "Zarząd Giełdy ma **obowiązek** wykluczyć instrument z obrotu, gdy:",
+  "odpowiedzi": {
+   "A": "przez 3 miesiące nie zawarto nim transakcji",
+   "B": "emitent złożył wniosek o wykluczenie",
+   "C": "zniesiono jego dematerializację",
+   "D": "emitent ogłosił połączenie z inną spółką"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Pozostałe przypadki dają Zarządowi możliwość, a nie obowiązek wykluczenia.",
+  "podstawa": "§ 31 ust. 1 i 2 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-005",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "teoria",
+  "tresc": "Zasady ładu korporacyjnego dla spółek notowanych na GPW:",
+  "odpowiedzi": {
+   "A": "uchwala Zarząd Giełdy i mają moc przepisów obowiązujących na giełdzie",
+   "B": "uchwala Rada Giełdy, a spółki stosują je na zasadzie „stosuj lub wyjaśnij”",
+   "C": "ustala minister finansów w drodze rozporządzenia",
+   "D": "uchwala KNF, a ich naruszenie skutkuje karą administracyjną"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Rada działa na wniosek Zarządu. Zasady nie są przepisami obowiązującymi na giełdzie, ale odstępstwa trzeba wyjaśnić.",
+  "podstawa": "§ 29 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-006",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "obliczenia",
+  "tresc": "Spółka, której akcji nikt wcześniej nie notował, wnioskuje o dopuszczenie wszystkich 4 mln akcji. Prognozowana cena to 16 zł. Akcjonariusze mający mniej niż 5% głosów posiadają 500 tys. akcji. Spółka:",
+  "odpowiedzi": {
+   "A": "spełnia warunek kapitalizacji, ale nie spełnia warunku rozproszenia",
+   "B": "spełnia oba warunki",
+   "C": "nie spełnia żadnego z warunków",
+   "D": "nie spełnia warunku kapitalizacji, ale spełnia warunek rozproszenia"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Kapitalizacja to 64 mln zł, czyli powyżej 60 mln zł. Rozproszenie: $500/4\\,000=12{,}5\\%$, mniej niż wymagane 15%.",
+  "podstawa": "§ 3 ust. 2 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-007",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "teoria",
+  "tresc": "Kara pieniężna, którą Zarząd Giełdy może nałożyć na emitenta za naruszenie obowiązków, wynosi:",
+  "odpowiedzi": {
+   "A": "od 2 000 zł do 1 000 000 zł",
+   "B": "do 5% przychodów emitenta",
+   "C": "od 1 000 zł do 100 000 zł",
+   "D": "od 100 zł do 10 000 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Możliwe jest też upomnienie. Odwołanie rozpatruje Sąd Giełdowy.",
+  "podstawa": "§ 182 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-008",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "typ": "teoria",
+  "tresc": "Wniosek o dopuszczenie do działania na giełdzie rozpatruje:",
+  "odpowiedzi": {
+   "A": "Zarząd Giełdy w ciągu 14 dni sesyjnych od otrzymania kompletu dokumentów",
+   "B": "Rada Giełdy w ciągu 14 dni sesyjnych od otrzymania kompletu dokumentów",
+   "C": "KNF w ciągu 30 dni od złożenia wniosku",
+   "D": "Zarząd Giełdy w ciągu 2 miesięcy od złożenia wniosku"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Rada rozpatruje odwołanie, na co ma 2 miesiące.",
+  "podstawa": "§ 68 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-009",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "typ": "teoria",
+  "tresc": "Stroną transakcji giełdowej jest:",
+  "odpowiedzi": {
+   "A": "klient domu maklerskiego",
+   "B": "członek giełdy",
+   "C": "KNF",
+   "D": "emitent akcji"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Członek giełdy składa zlecenia we własnym imieniu, na rachunek klienta lub własny.",
+  "podstawa": "§ 102–104 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-010",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "typ": "teoria",
+  "tresc": "Animator emitenta działa na podstawie umowy zawartej z:",
+  "odpowiedzi": {
+   "A": "Krajowym Depozytem",
+   "B": "emitentem instrumentu",
+   "C": "Giełdą",
+   "D": "KNF"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Z Giełdą zawiera umowę animator rynku.",
+  "podstawa": "§ 81 i 88 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-011",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "typ": "teoria",
+  "tresc": "Honorowe członkostwo giełdy nadaje:",
+  "odpowiedzi": {
+   "A": "Zarząd Giełdy na wniosek Rady Giełdy",
+   "B": "przewodniczący sesji",
+   "C": "walne zgromadzenie na wniosek KNF",
+   "D": "Rada Giełdy na wniosek Zarządu Giełdy"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Zasady i uprawnienia honorowego członka określa Rada.",
+  "podstawa": "§ 90–91 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-012",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "typ": "teoria",
+  "tresc": "Które zdanie o maklerze nadzorującym jest prawdziwe?",
+  "odpowiedzi": {
+   "A": "Nie może pełnić tej funkcji jednocześnie dla dwóch członków giełdy",
+   "B": "Wyznacza go KNF spośród maklerów wpisanych na listę",
+   "C": "Nie musi znać zasad obrotu giełdowego",
+   "D": "Członek giełdy może, ale nie musi wyznaczyć takiego maklera"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Członek wyznacza co najmniej jednego maklera nadzorującego, który co do zasady zdaje egzamin z zasad obrotu.",
+  "podstawa": "§ 92–95 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-013",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "teoria",
+  "tresc": "Transakcja giełdowa zostaje zawarta z chwilą:",
+  "odpowiedzi": {
+   "A": "rozrachunku w KDPW",
+   "B": "złożenia zlecenia przez klienta",
+   "C": "zapisu w systemie informatycznym giełdy",
+   "D": "wystawienia karty umowy"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Karta umowy tylko potwierdza transakcję, a rozrachunek następuje później.",
+  "podstawa": "§ 103 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-014",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "obliczenia",
+  "tresc": "W arkuszu po stronie sprzedaży czeka 100 akcji po 20,00 zł, 200 po 20,05 zł i 400 po 20,20 zł. W notowaniach ciągłych wpływa zlecenie kupna PCR na 250 akcji z ważnością WIA. Zlecenie zostanie zrealizowane:",
+  "odpowiedzi": {
+   "A": "na 100 akcji po 20,00 zł, a reszta zostanie anulowana",
+   "B": "na 250 akcji po 20,05 zł",
+   "C": "na 100 akcji po 20,00 zł, a reszta stanie się zleceniem z limitem 20,00 zł",
+   "D": "na 250 akcji po 20,00 zł i 20,05 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "PCR realizuje się tylko po jednej, najlepszej cenie. W WATS reszta nie zmienia się w zlecenie z limitem. Po kolejnych cenach realizuje się PKC.",
+  "podstawa": "Uchwała Zarządu Giełdy 731/2025, § 17 (WATS)",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-015",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "obliczenia",
+  "tresc": "Arkusz sprzedaży: 300 akcji po 15,00 zł i 200 akcji po 15,10 zł. Wpływa zlecenie kupna PKC na 400 akcji z ważnością WIA. Średnia cena zakupu wyniesie:",
+  "odpowiedzi": {
+   "A": "15,100 zł",
+   "B": "15,000 zł",
+   "C": "15,025 zł",
+   "D": "15,050 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$(300\\cdot15{,}00+100\\cdot15{,}10)/400$. Średnia bez wag dałaby 15,05 zł.",
+  "podstawa": "Uchwała Zarządu Giełdy 731/2025, § 16 (WATS)",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-016",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "teoria",
+  "tresc": "Który rodzaj zlecenia **nie** występuje w systemie GPW WATS działającym od 5 października 2026 r.?",
+  "odpowiedzi": {
+   "A": "PEG",
+   "B": "STOP",
+   "C": "PCR",
+   "D": "PKC"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Usunięto zlecenia PEG i warunek minimalnej wielkości wykonania (MWW).",
+  "podstawa": "Materiały GPW o systemie WATS",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-017",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "teoria",
+  "tresc": "Zlecenie z oznaczeniem ważności WLA (wykonaj lub anuluj):",
+  "odpowiedzi": {
+   "A": "jest ważne do najbliższego fixingu",
+   "B": "musi zostać natychmiast zrealizowane w całości, a w przeciwnym razie jest anulowane",
+   "C": "jest realizowane w możliwym zakresie, a reszta jest anulowana",
+   "D": "jest ważne do końca sesji"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Częściową realizację dopuszcza WIA, a do najbliższego fixingu ważne jest WNF.",
+  "podstawa": "SZOG (WATS), oznaczenia ważności",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-018",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "teoria",
+  "tresc": "Zlecenie z limitem **nie** utraci priorytetu czasu, gdy inwestor:",
+  "odpowiedzi": {
+   "A": "zwiększy liczbę akcji w zleceniu",
+   "B": "zmieni limit ceny",
+   "C": "zmieni wielkość ujawnianą",
+   "D": "zmniejszy liczbę akcji w zleceniu"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Zmniejszenie wolumenu nikogo nie krzywdzi w kolejce. Pozostałe zmiany oznaczają nowe miejsce.",
+  "podstawa": "SZOG (WATS), modyfikacja zleceń",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-019",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "teoria",
+  "tresc": "Posiadacz akcji notowanych po 50 zł składa zlecenie STOP Loss sprzedaży z limitem aktywacji 45 zł. Gdy kurs spadnie do 45 zł, zlecenie:",
+  "odpowiedzi": {
+   "A": "zamieni się w zlecenie z limitem 45 zł i będzie czekać w arkuszu",
+   "B": "zostanie anulowane",
+   "C": "zamieni się w zlecenie PKC i zostanie zrealizowane po dostępnych cenach",
+   "D": "zostanie zrealizowane dokładnie po 45 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Cena wykonania może być niższa niż 45 zł. W LIMIT zamienia się STOP Limit.",
+  "podstawa": "Uchwała Zarządu Giełdy 731/2025, § 18 (WATS)",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-020",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "teoria",
+  "tresc": "Wniosek o anulowanie transakcji zawartej na giełdzie na podstawie błędnego zlecenia trzeba złożyć w ciągu:",
+  "odpowiedzi": {
+   "A": "5 dni sesyjnych od zawarcia transakcji",
+   "B": "60 minut od zakończenia sesji",
+   "C": "180 minut od zawarcia transakcji",
+   "D": "15 minut od zawarcia pierwszej transakcji"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Termin 180 minut dotyczy rynku regulowanego BondSpot.",
+  "podstawa": "§ 114 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-021",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "teoria",
+  "tresc": "Skutkiem anulowania transakcji giełdowej jest dla zleceń, na podstawie których ją zawarto:",
+  "odpowiedzi": {
+   "A": "ich zamiana na zlecenia ważne na dzień bieżący",
+   "B": "ich powrót do arkusza z pierwotnym priorytetem",
+   "C": "ich unieważnienie",
+   "D": "ich przekazanie do dogrywki"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Transakcję uznaje się za niezawartą, a zlecenia za unieważnione.",
+  "podstawa": "§ 111 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-022",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "teoria",
+  "tresc": "Sesje giełdowe odbywają się od poniedziałku do piątku w godzinach:",
+  "odpowiedzi": {
+   "A": "9.00–17.00",
+   "B": "8.45–16.50",
+   "C": "8.30–17.05",
+   "D": "9.00–17.05"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "O 9.00 zaczynają się notowania ciągłe akcjami, ale sesja trwa od 8.30 do 17.05.",
+  "podstawa": "§ 120 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-023",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "teoria",
+  "tresc": "Notowania ciągłe kontraktami terminowymi na WIG20 rozpoczynają się o godzinie:",
+  "odpowiedzi": {
+   "A": "8.30",
+   "B": "9.00",
+   "C": "8.45",
+   "D": "9.05"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "O 8.30 zaczyna się aukcja otwarcia. Akcje ruszają o 9.00, a ETF o 9.05.",
+  "podstawa": "SZOG (WATS), Dział IV § 5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-024",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "teoria",
+  "tresc": "W systemie kursu jednolitego z dwukrotnym określaniem kursu kończąca się o 17.05 dogrywka zaczyna się o:",
+  "odpowiedzi": {
+   "A": "11.00",
+   "B": "15.00",
+   "C": "15.30",
+   "D": "17.00"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Pierwszy kurs wyznacza się o 11.00, a drugi o 15.00. W dawnym systemie UTP dogrywka trwała tylko do 15.30.",
+  "podstawa": "SZOG (WATS), Dział IV § 5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-025",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "obliczenia",
+  "tresc": "Zlecenia w aukcji. Kupno: 100 akcji PKC, 200 z limitem 10,20 zł, 300 z limitem 10,00 zł. Sprzedaż: 150 z limitem 9,90 zł, 250 z limitem 10,00 zł, 300 z limitem 10,20 zł. Kurs odniesienia 10,10 zł. Kurs zostanie określony na:",
+  "odpowiedzi": {
+   "A": "9,90 zł",
+   "B": "10,20 zł",
+   "C": "10,00 zł",
+   "D": "10,10 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Przy 10,00 zł popyt to 600, podaż 400, wolumen 400. Przy 10,20 zł popyt to 300, podaż 700, wolumen 300. Przy 9,90 zł wolumen to 150. Przy 10,10 zł popyt 300, podaż 400, wolumen 300. Decyduje najwyższy wolumen.",
+  "podstawa": "§ 134 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-026",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "teoria",
+  "tresc": "Przy wyznaczaniu kursu w aukcji jako pierwsze stosuje się kryterium:",
+  "odpowiedzi": {
+   "A": "maksymalizacji wolumenu obrotu",
+   "B": "najwyższego limitu kupna",
+   "C": "minimalizacji różnicy między kursem a kursem odniesienia",
+   "D": "minimalizacji różnicy między popytem a podażą"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Kolejne kryteria stosuje się tylko, gdy poprzednie nie wskazuje jednego kursu.",
+  "podstawa": "§ 134 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-027",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "obliczenia",
+  "tresc": "Kurs odniesienia akcji z WIG20 dla ograniczeń statycznych wynosi 60,00 zł, a ostatnia transakcja była po 64,00 zł. Przy ograniczeniach 10% i 3% najwyższy możliwy kurs następnej transakcji bez równoważenia to:",
+  "odpowiedzi": {
+   "A": "66,00 zł",
+   "B": "61,80 zł",
+   "C": "70,40 zł",
+   "D": "65,92 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Statycznie do 66,00 zł, dynamicznie do $64\\cdot1{,}03=65{,}92$ zł. Obowiązuje niższa granica.",
+  "podstawa": "Ograniczenia wahań kursów, SZOG (WATS)",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-028",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "teoria",
+  "tresc": "Spór dotyczący przebiegu sesji, wymagający natychmiastowego rozpoznania, rozstrzyga:",
+  "odpowiedzi": {
+   "A": "Rada Giełdy na najbliższym posiedzeniu",
+   "B": "przewodniczący sesji, a odwołanie rozpatruje Zarząd Giełdy",
+   "C": "przewodniczący sesji, a od jego rozstrzygnięcia nie ma odwołania",
+   "D": "Sąd Giełdowy w ciągu 14 dni"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Zasada ta nie narusza przepisów o Sądzie Giełdowym.",
+  "podstawa": "§ 126 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-029",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "teoria",
+  "tresc": "Sesję giełdową z ważnych powodów może odwołać:",
+  "odpowiedzi": {
+   "A": "KDPW",
+   "B": "Rada Giełdy",
+   "C": "Zarząd Giełdy",
+   "D": "przewodniczący sesji"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Zarząd działa z własnej inicjatywy lub na wniosek co najmniej 5 członków giełdy.",
+  "podstawa": "§ 122 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-030",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "teoria",
+  "tresc": "W arkuszu czeka zlecenie sprzedaży z limitem 41,00 zł. W notowaniach ciągłych wpływa zlecenie kupna tej samej liczby akcji z limitem 41,40 zł. Kurs transakcji wyniesie:",
+  "odpowiedzi": {
+   "A": "41,40 zł",
+   "B": "41,00 zł",
+   "C": "41,20 zł",
+   "D": "transakcja nie dojdzie do skutku"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Obowiązuje limit zlecenia, które wcześniej czekało w arkuszu.",
+  "podstawa": "§ 141 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-031",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "teoria",
+  "tresc": "Równoważenie akcji spółki z mWIG40, wywołane przekroczeniem statycznych ograniczeń wahań, w systemie WATS kończy się co do zasady automatycznie po:",
+  "odpowiedzi": {
+   "A": "15 minutach",
+   "B": "120 sekundach",
+   "C": "300 sekundach",
+   "D": "60 sekundach"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "60 sekund dotyczy akcji z WIG20 i kursu jednolitego, a 300 sekund pozostałych akcji i instrumentów dłużnych.",
+  "podstawa": "SZOG (stan 22.12.2026), Dział IV, Rozdział 8",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-032",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Transakcje pakietowe i szczególne",
+  "typ": "teoria",
+  "tresc": "W trakcie sesji cena akcji w transakcji pakietowej może różnić się od ostatniego kursu najwyżej o:",
+  "odpowiedzi": {
+   "A": "10%",
+   "B": "3%",
+   "C": "40%",
+   "D": "15 punktów procentowych"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Po zakończeniu obrotu na sesji limit dla akcji to 40% od kursu odniesienia. 15 punktów procentowych dotyczy rynku BondSpot.",
+  "podstawa": "§ 155 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-033",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Transakcje pakietowe i szczególne",
+  "typ": "teoria",
+  "tresc": "Warunkiem zawarcia transakcji pakietowej **nie** jest:",
+  "odpowiedzi": {
+   "A": "ta sama liczba instrumentów w zleceniu kupna i sprzedaży",
+   "B": "ta sama data rozliczenia w obu zleceniach",
+   "C": "ta sama cena w obu zleceniach",
+   "D": "udział dwóch różnych członków giełdy"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Oba zlecenia może złożyć jeden członek giełdy.",
+  "podstawa": "§ 155 ust. 1 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-034",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Transakcje pakietowe i szczególne",
+  "typ": "teoria",
+  "tresc": "Transakcje odkupu lub odsprzedaży, znane z Regulaminu Giełdy sprzed systemu WATS, służyły:",
+  "odpowiedzi": {
+   "A": "sprzedaży akcji w pierwszej ofercie publicznej",
+   "B": "realizacji praw poboru",
+   "C": "zapewnieniu prawidłowego rozliczenia transakcji giełdowych",
+   "D": "skupowi akcji własnych w celu umorzenia"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Zawierano je na przykład wtedy, gdy na rachunku zabrakło sprzedanych papierów. Od 5 października 2026 r. przepisy te są uchylone.",
+  "podstawa": "§ 161–163 Regulaminu Giełdy (uchylone)",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-035",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Transakcje pakietowe i szczególne",
+  "typ": "teoria",
+  "tresc": "Pozycję krótką netto w akcjach należy podać do publicznej wiadomości po osiągnięciu:",
+  "odpowiedzi": {
+   "A": "0,5% wyemitowanego kapitału zakładowego spółki",
+   "B": "5% ogólnej liczby głosów",
+   "C": "0,1% wyemitowanego kapitału zakładowego spółki",
+   "D": "0,2% wyemitowanego kapitału zakładowego spółki"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Od 0,1% obowiązuje zgłoszenie do organu nadzoru, bez publikacji.",
+  "podstawa": "Rozporządzenie (UE) nr 236/2012",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-036",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Transakcje pakietowe i szczególne",
+  "typ": "teoria",
+  "tresc": "Ostatnim dniem notowania praw poboru na giełdzie jest:",
+  "odpowiedzi": {
+   "A": "dzień zakończenia przyjmowania zapisów",
+   "B": "dzień rejestracji podwyższenia kapitału",
+   "C": "trzeci dzień sesyjny przed dniem zakończenia przyjmowania zapisów",
+   "D": "pierwszy dzień przyjmowania zapisów"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Nabywca musi zdążyć rozliczyć zakup i złożyć zapis.",
+  "podstawa": "SZOG, Dział I § 18–21",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-037",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Obrót instrumentami pochodnymi na GPW",
+  "typ": "teoria",
+  "tresc": "Formę i wysokość depozytów zabezpieczających dla podmiotów rozliczających transakcje pochodne określa:",
+  "odpowiedzi": {
+   "A": "KNF",
+   "B": "Rada Giełdy",
+   "C": "KDPW_CCP S.A.",
+   "D": "Zarząd Giełdy"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Izba rozliczeniowa ponosi ryzyko niewypełnienia zobowiązań, więc ustala zabezpieczenia.",
+  "podstawa": "Zakres KNF 9.1.3; Regulamin Giełdy, Rozdział IV",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-038",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Obrót instrumentami pochodnymi na GPW",
+  "typ": "teoria",
+  "tresc": "Instrumenty pochodne do obrotu giełdowego wprowadza:",
+  "odpowiedzi": {
+   "A": "KNF na wniosek KDPW_CCP",
+   "B": "KDPW_CCP na wniosek animatora",
+   "C": "Zarząd Giełdy, który ustala ich standard",
+   "D": "Zarząd Giełdy na wniosek emitenta instrumentu bazowego"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Kontrakty i opcje nie mają emitenta, który składałby wniosek.",
+  "podstawa": "§ 46–50 Regulaminu Giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-039",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Obrót instrumentami pochodnymi na GPW",
+  "typ": "obliczenia",
+  "tresc": "Według stawek z 5 października 2026 r. (0,15 zł od zlecenia oraz 0,029% do 100 tys. zł i 0,024% od nadwyżki do 2 mln zł) opłata giełdowa za zrealizowane zlecenie na akcje warte 600 000 zł wynosi:",
+  "odpowiedzi": {
+   "A": "149,15 zł",
+   "B": "174,15 zł",
+   "C": "880,00 zł",
+   "D": "144,15 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$0{,}15+29+0{,}00024\\cdot500\\,000=149{,}15$ zł. Stawki stosuje się do kolejnych części wartości.",
+  "podstawa": "Załącznik nr 1 do Regulaminu Giełdy, pkt 3.1.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-040",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Obrót instrumentami pochodnymi na GPW",
+  "typ": "teoria",
+  "tresc": "Indeksem dochodowym, czyli uwzględniającym dywidendy, jest:",
+  "odpowiedzi": {
+   "A": "sWIG80",
+   "B": "WIG",
+   "C": "mWIG40",
+   "D": "WIG20"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "WIG20, mWIG40 i sWIG80 w podstawowych wersjach są indeksami cenowymi.",
+  "podstawa": "Zakres KNF 9.1.19",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-041",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "BondSpot i rynki pozagiełdowe",
+  "typ": "teoria",
+  "tresc": "Minimalna wartość nominalna transakcji w notowaniach ciągłych na rynku regulowanym BondSpot (instrumenty w złotych) to:",
+  "odpowiedzi": {
+   "A": "100 000 zł",
+   "B": "1 000 zł",
+   "C": "250 000 zł",
+   "D": "5 000 000 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "5 mln zł to najmniejsza oferta kasowa na hurtowym rynku Treasury BondSpot Poland.",
+  "podstawa": "§ 54 Regulaminu obrotu rynku regulowanego BondSpot",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-042",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "BondSpot i rynki pozagiełdowe",
+  "typ": "teoria",
+  "tresc": "Transakcja na rynku regulowanym BondSpot może zostać anulowana na wniosek członka, za zgodą drugiej strony, najpóźniej w ciągu:",
+  "odpowiedzi": {
+   "A": "180 minut od zawarcia i 45 minut po zakończeniu dnia obrotu",
+   "B": "5 dni roboczych od zawarcia",
+   "C": "24 godzin od zawarcia",
+   "D": "15 minut od zawarcia"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Muszą być spełnione oba terminy. 15 minut to termin z Regulaminu Giełdy.",
+  "podstawa": "§ 65 Regulaminu obrotu rynku regulowanego BondSpot",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-043",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "BondSpot i rynki pozagiełdowe",
+  "typ": "teoria",
+  "tresc": "Spory majątkowe wynikające z transakcji zawartych na rynku regulowanym BondSpot rozstrzyga:",
+  "odpowiedzi": {
+   "A": "sąd polubowny",
+   "B": "Rada Giełdy",
+   "C": "przewodniczący sesji GPW",
+   "D": "KNF"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "W sprawach nieuregulowanych stosuje się Kodeks postępowania cywilnego.",
+  "podstawa": "§ 73 Regulaminu obrotu rynku regulowanego BondSpot",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-044",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "BondSpot i rynki pozagiełdowe",
+  "typ": "obliczenia",
+  "tresc": "W transakcji repo bank otrzymał 50 mln zł na 14 dni przy stopie 4% (rok = 365 dni). Zapłaci przy odkupie:",
+  "odpowiedzi": {
+   "A": "50 076 712,33 zł",
+   "B": "50 038 356,16 zł",
+   "C": "50 077 777,78 zł",
+   "D": "52 000 000,00 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$50\\,000\\,000\\,(1+0{,}04\\cdot14/365)$. Wartość 50 077 777,78 zł powstaje przy roku 360-dniowym.",
+  "podstawa": "Zakres KNF 9.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-045",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "BondSpot i rynki pozagiełdowe",
+  "typ": "teoria",
+  "tresc": "Na Treasury BondSpot Poland cena obligacji skarbowej jest podawana:",
+  "odpowiedzi": {
+   "A": "w procentach wartości nominalnej, bez odsetek narosłych",
+   "B": "jako roczna stopa dyskonta",
+   "C": "w punktach indeksowych",
+   "D": "w złotych za sztukę, z odsetkami narosłymi"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "To cena czysta. Według rentowności kwotuje się bony skarbowe.",
+  "podstawa": "Regulamin Treasury BondSpot Poland (1.09.2026)",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-046",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Fazy sesji i wyznaczanie kursu",
+  "typ": "teoria",
+  "tresc": "Akcje notowane są w systemie kursu jednolitego z **jednokrotnym** określaniem kursu. W tygodniu bez świąt kurs zostanie wyznaczony:",
+  "odpowiedzi": {
+   "A": "tylko w środę",
+   "B": "w każdy dzień sesyjny o 11.00",
+   "C": "w poniedziałek i czwartek",
+   "D": "tylko w piątek"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "W pozostałe dni trwa faza przed otwarciem: można składać zlecenia, ale nie zawiera się transakcji.",
+  "podstawa": "SZOG (stan 22.12.2026), Dział IV § 5 ust. 7",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-047",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "teoria",
+  "tresc": "Zlecenie z oznaczeniem WDA (na czas nieoznaczony) złożone na GPW jest ważne najdłużej:",
+  "odpowiedzi": {
+   "A": "365 dni od złożenia",
+   "B": "do końca roku kalendarzowego",
+   "C": "30 dni od złożenia",
+   "D": "do odwołania, bez ograniczenia w czasie"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Tyle samo wynosi najdłuższy termin zlecenia WDD. Nazwa WDA bywa myląca.",
+  "podstawa": "SZOG (stan 22.12.2026), Dział IV § 22–23",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-048",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "teoria",
+  "tresc": "Zlecenie z warunkiem wielkości ujawnianej na akcje notowane w złotych musi mieć w chwili złożenia wartość co najmniej:",
+  "odpowiedzi": {
+   "A": "50 000 zł",
+   "B": "250 000 zł",
+   "C": "100 000 zł",
+   "D": "10 000 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "10 000 to próg w euro, dla instrumentów notowanych w euro.",
+  "podstawa": "SZOG (stan 22.12.2026), Dział IV § 30 ust. 10",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-049",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "teoria",
+  "tresc": "Zlecenia „cross” na akcje można składać:",
+  "odpowiedzi": {
+   "A": "w notowaniach ciągłych i w dogrywce",
+   "B": "w aukcji otwarcia i aukcji zamknięcia",
+   "C": "we wszystkich fazach sesji",
+   "D": "tylko podczas równoważenia"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "To dwa przeciwstawne zlecenia LIMIT jednego członka giełdy. Nie trafiają do arkusza, więc nie biorą udziału w aukcjach.",
+  "podstawa": "SZOG (stan 22.12.2026), Dział IV § 36",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-050",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "obliczenia",
+  "tresc": "Ostatnia transakcja akcjami była po 80 zł. Które zlecenie STOP Limit **kupna** giełda może przyjąć?",
+  "odpowiedzi": {
+   "A": "limit aktywacji 82 zł, limit ceny 83 zł",
+   "B": "limit aktywacji 78 zł, limit ceny 79 zł",
+   "C": "limit aktywacji 80 zł, limit ceny 80 zł",
+   "D": "limit aktywacji 82 zł, limit ceny 81 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Przy kupnie limit aktywacji musi być wyższy od ostatniego kursu, a limit ceny co najmniej równy limitowi aktywacji.",
+  "podstawa": "SZOG (stan 22.12.2026), Dział IV § 18 ust. 7–8",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-051",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Transakcje pakietowe i szczególne",
+  "typ": "obliczenia",
+  "tresc": "Ostatni kurs ETF z sesji wynosi 250 zł. Najwyższa dopuszczalna cena w transakcji pakietowej tym ETF to:",
+  "odpowiedzi": {
+   "A": "275 zł",
+   "B": "350 zł",
+   "C": "255 zł",
+   "D": "257,50 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Dla ETF różnica nie może przekraczać 2%: $250\\cdot1{,}02=255$ zł. Limity 10% i 40% dotyczą pakietów akcji.",
+  "podstawa": "SZOG (stan 22.12.2026), Dział VI § 17",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-052",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "teoria",
+  "tresc": "Spółka notowana na giełdzie nie wprowadziła do obrotu akcji nowej emisji w ciągu 6 miesięcy od zakończenia subskrypcji. Spółka:",
+  "odpowiedzi": {
+   "A": "płaci karę w wysokości 1% wartości emisji",
+   "B": "zostaje wykluczona z obrotu giełdowego",
+   "C": "musi podać do publicznej wiadomości przyczyny",
+   "D": "musi umorzyć akcje nowej emisji"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Regulamin wymaga tylko wyjaśnienia rynkowi, dlaczego akcje nie trafiły do obrotu.",
+  "podstawa": "Regulamin Giełdy, § 24",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-053",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Dopuszczenie i wprowadzenie do obrotu",
+  "typ": "teoria",
+  "tresc": "Instrumenty pochodne na GPW:",
+  "odpowiedzi": {
+   "A": "dopuszcza się na wniosek emitenta instrumentu bazowego",
+   "B": "wprowadza do obrotu Rada Giełdy na wniosek KDPW_CCP",
+   "C": "dopuszcza się na wniosek członka giełdy",
+   "D": "wprowadza do obrotu Zarząd Giełdy bez wniosku emitenta"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Zarząd określa standard instrumentu i sam wprowadza go do obrotu.",
+  "podstawa": "Regulamin Giełdy, § 46–48",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-054",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "typ": "teoria",
+  "tresc": "Przyjmowanie zleceń członka giełdy może zostać zawieszone na czas określony. Do podmiotów, które mogą o to wnioskować lub tego żądać, nie należy:",
+  "odpowiedzi": {
+   "A": "Komisja Nadzoru Finansowego",
+   "B": "sam członek giełdy",
+   "C": "uczestnik rozliczający tego członka giełdy",
+   "D": "inny, konkurencyjny członek giełdy"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Decyduje Zarząd Giełdy lub przewodniczący sesji. Konkurent nie ma prawa takiego wniosku złożyć.",
+  "podstawa": "Regulamin Giełdy, § 105",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-055",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "typ": "teoria",
+  "tresc": "Makler nadzorujący zostaje skreślony z listy giełdy, gdy nie wykonuje swoich obowiązków dłużej niż:",
+  "odpowiedzi": {
+   "A": "6 miesięcy",
+   "B": "2 lata",
+   "C": "3 miesiące",
+   "D": "rok"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Regulamin podaje okres dłuższy niż jeden rok. Skreślenie następuje też po skreśleniu z listy maklerów prowadzonej przez KNF.",
+  "podstawa": "Regulamin Giełdy, § 99",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-056",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Członkowie giełdy, maklerzy i animatorzy",
+  "typ": "teoria",
+  "tresc": "Rozważ stwierdzenia o członku giełdy. I. Odpowiada za działalność swoich maklerów związaną z obrotem; II. Określa zasady inwestowania przez swoich pracowników zajmujących się obrotem; III. Może zawierać na własny rachunek transakcje na warunkach lepszych niż klienci. Prawdziwe są stwierdzenia:",
+  "odpowiedzi": {
+   "A": "I, II",
+   "B": "I, III",
+   "C": "I, II, III",
+   "D": "II, III"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Regulamin zakazuje uprzywilejowania własnych transakcji względem analogicznych transakcji klientów.",
+  "podstawa": "Regulamin Giełdy, § 62–64, 93, 106",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-057",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "teoria",
+  "tresc": "Sprzeciw co do zgodności karty umowy ze zleceniem strona transakcji może zgłosić w ciągu:",
+  "odpowiedzi": {
+   "A": "15 minut od zakończenia sesji",
+   "B": "30 minut od zawarcia transakcji",
+   "C": "2 godzin od zawarcia transakcji",
+   "D": "jednego dnia sesyjnego"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Sprzeciw kieruje się do przewodniczącego sesji. Jego brak oznacza potwierdzenie karty umowy.",
+  "podstawa": "SZOG, § 101",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-058",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Obrót instrumentami pochodnymi na GPW",
+  "typ": "teoria",
+  "tresc": "Limity dzienne i limity zaangażowania członka giełdy handlującego pochodnymi może określić:",
+  "odpowiedzi": {
+   "A": "Rada Giełdy na wniosek KNF",
+   "B": "KDPW_CCP na wniosek członka giełdy",
+   "C": "Zarząd Giełdy z własnej inicjatywy",
+   "D": "walne zgromadzenie giełdy"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Wystarczy, że wymaga tego interes lub bezpieczeństwo uczestników obrotu. Regulamin nie przewiduje wniosku innego podmiotu.",
+  "podstawa": "Regulamin Giełdy, § 55",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-059",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "teoria",
+  "tresc": "Animator rynku instrumentu strukturyzowanego dostał komunikat „Zapytanie o Realizację” (ZOR) i nic nie zrobił. Co się stanie?",
+  "odpowiedzi": {
+   "A": "transakcja zostanie zawarta natychmiast, bez oczekiwania",
+   "B": "obrót zostanie zawieszony z powodu braku animatora",
+   "C": "po 2 sekundach ruszy kojarzenie oczekujących zleceń",
+   "D": "zlecenie inwestora zostanie odrzucone"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Milczenie animatora nie blokuje transakcji. Zawieszenie następuje dopiero wtedy, gdy animator anuluje swoje zlecenie.",
+  "podstawa": "SZOG, zasady obrotu instrumentami strukturyzowanymi, zapytanie o realizację",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-060",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "Zlecenia maklerskie",
+  "typ": "teoria",
+  "tresc": "Które stwierdzenie o zapytaniach w systemie WATS jest nieprawdziwe:",
+  "odpowiedzi": {
+   "A": "Zapytanie o Realizację dotyczy obrotu instrumentami strukturyzowanymi",
+   "B": "między wysłaniem ZOR a kojarzeniem zleceń nie zawiera się transakcji",
+   "C": "członek giełdy może wysłać do systemu Propozycję nabycia lub zbycia instrumentów",
+   "D": "animator może po otrzymaniu ZOR zmienić swoje zlecenie"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Przepis o Propozycji (IOI) został uchylony. Pytania egzaminacyjne o Propozycję pochodzą z czasów systemu UTP.",
+  "podstawa": "SZOG ze stanem 22.12.2026, zasady obrotu instrumentami strukturyzowanymi",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ }
+]

@@ -1,0 +1,31 @@
+{
+  "nazwa": "Makler: nauka do egzaminu",
+  "egzamin": {
+    "data": "2027-03-20",
+    "godzina": "11:00",
+    "liczbaPytan": 120,
+    "czasMin": 180,
+    "punktyDobra": 2,
+    "punktyZla": -1,
+    "punktyBrak": 0,
+    "prog": 160,
+    "zrodloZasad": "Rozporządzenie o egzaminach na maklera i doradcę, t.j. Dz.U. 2023 poz. 196",
+    "rozklad": {}
+  },
+  "terminy": [
+    { "dniPrzed": 14, "opis": "Wniosek i dowód wpłaty muszą być już w UKNF" },
+    { "dniPrzed": 28, "opis": "Stan prawny, na który układane są pytania" }
+  ],
+  "tylkoNaProbny": [
+    "KNF, egzamin 2024-10-13", "KNF, egzamin 2025-10-12",
+    "KNF, egzamin 2026-03-22", "KNF, egzamin 2026-10-11"
+  ],
+  "opisProb": "Test z 13 października 2024 zrób na początku nauki jako sprawdzian na start. Trzy najnowsze zostaw na marzec. Pytania z tych czterech testów nie pojawiają się w ćwiczeniach, dopóki nie rozwiążesz danego testu, więc wynik będzie prawdziwy.",
+  "typyMinEgzaminow": 5,
+  "uwagiDoEgzaminow": {
+    "KNF, egzamin 2025-10-12": "KNF skreśliła pytanie 40 w opublikowanym teście, więc 119 pytań to komplet."
+  },
+  "dzialyPozaEgzaminem": ["dodatkowe"],
+  "kolejnoscDzialow": [],
+  "nazwyDzialow": {}
+}

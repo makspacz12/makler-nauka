@@ -1,0 +1,192 @@
+[
+ {
+  "id": "dodatkowe-001",
+  "dzial": "Materiały dodatkowe (spoza egzaminu)",
+  "temat": "Podstawy ekonomii",
+  "typ": "teoria",
+  "tresc": "Inflacja spadła z 6% do 3% rocznie. To zjawisko nazywa się:",
+  "odpowiedzi": {
+   "A": "dezinflacją",
+   "B": "dewaluacją",
+   "C": "deflacją",
+   "D": "stagflacją"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Ceny nadal rosną, tylko wolniej. Deflacja oznaczałaby spadek poziomu cen.",
+  "podstawa": "materiał dodatkowy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "dodatkowe-002",
+  "dzial": "Materiały dodatkowe (spoza egzaminu)",
+  "temat": "Podstawy ekonomii",
+  "typ": "obliczenia",
+  "tresc": "PKB nominalny wzrósł o 9%, a deflator PKB o 4%. Realny wzrost PKB wyniósł około:",
+  "odpowiedzi": {
+   "A": "13,00%",
+   "B": "13,36%",
+   "C": "5,00%",
+   "D": "4,81%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$1{,}09/1{,}04-1$. Odejmowanie stóp (5%) daje tylko przybliżenie.",
+  "podstawa": "materiał dodatkowy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "dodatkowe-003",
+  "dzial": "Materiały dodatkowe (spoza egzaminu)",
+  "temat": "Podstawy ekonomii",
+  "typ": "teoria",
+  "tresc": "Decyzje o wysokości stopy referencyjnej NBP podejmuje:",
+  "odpowiedzi": {
+   "A": "minister finansów",
+   "B": "Rada Polityki Pieniężnej",
+   "C": "Rada Ministrów",
+   "D": "Komisja Nadzoru Finansowego"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "To element polityki pieniężnej, a nie fiskalnej.",
+  "podstawa": "materiał dodatkowy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "dodatkowe-004",
+  "dzial": "Materiały dodatkowe (spoza egzaminu)",
+  "temat": "Analiza techniczna",
+  "typ": "obliczenia",
+  "tresc": "Średni wzrost z 14 sesji wynosi 0,60 zł, a średni spadek 0,40 zł. Wskaźnik RSI ma wartość:",
+  "odpowiedzi": {
+   "A": "150",
+   "B": "40",
+   "C": "60",
+   "D": "67"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$100-100/(1+0{,}6/0{,}4)=60$.",
+  "podstawa": "materiał dodatkowy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "dodatkowe-005",
+  "dzial": "Materiały dodatkowe (spoza egzaminu)",
+  "temat": "Analiza techniczna",
+  "typ": "teoria",
+  "tresc": "Formacja głowy z ramionami po długich wzrostach jest interpretowana jako:",
+  "odpowiedzi": {
+   "A": "sygnał odwrócenia trendu na spadkowy",
+   "B": "potwierdzenie wsparcia",
+   "C": "sygnał do podziału akcji",
+   "D": "sygnał kontynuacji wzrostów"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Sygnał pojawia się po przebiciu linii szyi. Flagi i chorągiewki to formacje kontynuacji.",
+  "podstawa": "materiał dodatkowy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "dodatkowe-006",
+  "dzial": "Materiały dodatkowe (spoza egzaminu)",
+  "temat": "Praktyka tradera",
+  "typ": "obliczenia",
+  "tresc": "Trader ma 80 000 zł i ryzykuje 1% kapitału na transakcję. Kupuje akcje po 25 zł, a stop ustawia na 23,40 zł. Powinien kupić:",
+  "odpowiedzi": {
+   "A": "3 200 akcji",
+   "B": "500 akcji",
+   "C": "800 akcji",
+   "D": "320 akcji"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$800/(25-23{,}40)=500$. 3 200 akcji pochłonęłoby cały kapitał.",
+  "podstawa": "materiał dodatkowy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "dodatkowe-007",
+  "dzial": "Materiały dodatkowe (spoza egzaminu)",
+  "temat": "Praktyka tradera",
+  "typ": "obliczenia",
+  "tresc": "Po stracie 40% kapitału, aby wrócić do punktu wyjścia, trzeba zarobić:",
+  "odpowiedzi": {
+   "A": "66,7%",
+   "B": "40,0%",
+   "C": "140,0%",
+   "D": "60,0%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$1/0{,}6-1$. Zysk liczy się od mniejszej kwoty.",
+  "podstawa": "materiał dodatkowy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "dodatkowe-008",
+  "dzial": "Materiały dodatkowe (spoza egzaminu)",
+  "temat": "Praktyka tradera",
+  "typ": "obliczenia",
+  "tresc": "Strategia zakłada zysk trzy razy większy od ryzyka. Aby nie tracić (bez kosztów), wystarczy skuteczność:",
+  "odpowiedzi": {
+   "A": "33%",
+   "B": "50%",
+   "C": "25%",
+   "D": "75%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$1/(1+3)=25\\%$.",
+  "podstawa": "materiał dodatkowy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "dodatkowe-009",
+  "dzial": "Materiały dodatkowe (spoza egzaminu)",
+  "temat": "CFD i Forex",
+  "typ": "obliczenia",
+  "tresc": "Inwestor otwiera pozycję 1 lot (100 000 euro) na EUR/PLN po 4,30 przy dźwigni 20:1. Wymagany depozyt wynosi:",
+  "odpowiedzi": {
+   "A": "43 000 zł",
+   "B": "5 000 zł",
+   "C": "430 000 zł",
+   "D": "21 500 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$100\\,000\\cdot4{,}30/20=21\\,500$ zł. Liczba 5 000 to depozyt wyrażony w euro.",
+  "podstawa": "materiał dodatkowy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "dodatkowe-010",
+  "dzial": "Materiały dodatkowe (spoza egzaminu)",
+  "temat": "CFD i Forex",
+  "typ": "teoria",
+  "tresc": "Posiadacz CFD na akcje spółki:",
+  "odpowiedzi": {
+   "A": "może głosować na walnym zgromadzeniu",
+   "B": "nie jest jej akcjonariuszem i nie ma prawa głosu",
+   "C": "otrzymuje akcje po zamknięciu pozycji",
+   "D": "korzysta z gwarancji rozliczenia KDPW_CCP"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "CFD to umowa z firmą inwestycyjną zawierana poza giełdą.",
+  "podstawa": "materiał dodatkowy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ }
+]

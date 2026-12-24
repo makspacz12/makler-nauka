@@ -1,0 +1,591 @@
+[
+ {
+  "id": "instrumenty-dluzne-001",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "typ": "teoria",
+  "tresc": "Obligacja z opcją call w porównaniu z identyczną obligacją bez tej opcji ma zwykle:",
+  "odpowiedzi": {
+   "A": "niższą rentowność, bo skraca się termin wykupu",
+   "B": "taką samą rentowność, bo opcja nie ma wartości",
+   "C": "niższą rentowność, bo opcja jest prawem inwestora",
+   "D": "wyższą rentowność, bo opcja jest prawem emitenta"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Emitent wykupi obligację, gdy będzie to korzystne dla niego. Inwestor żąda za to wynagrodzenia w postaci wyższej rentowności.",
+  "podstawa": "Zakres KNF 5.1.3, 5.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-002",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "typ": "teoria",
+  "tresc": "Hurtowe obligacje skarbowe serii OK to papiery:",
+  "odpowiedzi": {
+   "A": "zerokuponowe",
+   "B": "o oprocentowaniu stałym",
+   "C": "o oprocentowaniu zmiennym",
+   "D": "z nominałem indeksowanym inflacją"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Seria OK nie wypłaca kuponu, a zysk wynika z dyskonta. Stały kupon mają PS i DS, a zmienny WZ i NZ.",
+  "podstawa": "Zakres KNF 5.3.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-003",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "typ": "obliczenia",
+  "tresc": "Obligacja zamienna o nominale 1 000 zł może być zamieniona na 25 akcji. Kosztuje 1 120 zł, a kurs akcji wynosi 42 zł. Wartość konwersji i premia konwersji wynoszą:",
+  "odpowiedzi": {
+   "A": "1 050 zł i 6,67%",
+   "B": "1 000 zł i 12,00%",
+   "C": "1 050 zł i 6,25%",
+   "D": "1 120 zł i 0,00%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Wartość konwersji: $25\\cdot42=1\\,050$ zł. Premia: $1\\,120/1\\,050-1$.",
+  "podstawa": "Zakres KNF 5.3.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-004",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "typ": "teoria",
+  "tresc": "Listy zastawne w Polsce emitują:",
+  "odpowiedzi": {
+   "A": "domy maklerskie na podstawie portfela akcji klientów",
+   "B": "banki hipoteczne na podstawie zabezpieczonych wierzytelności",
+   "C": "spółki notowane na NewConnect",
+   "D": "jednostki samorządu terytorialnego"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "List zastawny jest zabezpieczony wierzytelnościami hipotecznymi lub wobec sektora publicznego. Emitują go banki hipoteczne, a na mocy szczególnych przepisów także BGK.",
+  "podstawa": "Zakres KNF 5.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-005",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Wycena i stopy zwrotu z obligacji",
+  "typ": "obliczenia",
+  "tresc": "Obligacja o nominale 1 000 zł płaci roczny kupon 5%, do wykupu pozostały 4 lata, a rentowność wynosi 7%. Jej cena to:",
+  "odpowiedzi": {
+   "A": "762,90 zł",
+   "B": "1 070,92 zł",
+   "C": "932,26 zł",
+   "D": "915,47 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$50\\cdot\\frac{1-1{,}07^{-4}}{0{,}07}+\\frac{1000}{1{,}07^4}$. Cena jest niższa od nominału, bo kupon jest niższy od rentowności.",
+  "podstawa": "Zakres KNF 5.5.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-006",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Wycena i stopy zwrotu z obligacji",
+  "typ": "obliczenia",
+  "tresc": "Obligacja zerokuponowa o nominale 1 000 zł kosztuje 760 zł i zapada za 6 lat. Jej YTM (kapitalizacja roczna) wynosi:",
+  "odpowiedzi": {
+   "A": "31,58%",
+   "B": "4,00%",
+   "C": "4,68%",
+   "D": "5,26%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$(1000/760)^{1/6}-1$. Pozostałe wyniki pomijają kapitalizację.",
+  "podstawa": "Zakres KNF 5.2.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-007",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Wycena i stopy zwrotu z obligacji",
+  "typ": "teoria",
+  "tresc": "Obligacja jest notowana powyżej wartości nominalnej. Właściwa relacja to:",
+  "odpowiedzi": {
+   "A": "stopa kuponowa > bieżąca stopa zwrotu > YTM",
+   "B": "YTM > stopa kuponowa > bieżąca stopa zwrotu",
+   "C": "stopa kuponowa < bieżąca stopa zwrotu < YTM",
+   "D": "stopa kuponowa = bieżąca stopa zwrotu = YTM"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Przy premii kupon odnosi się do wyższej ceny, a dodatkowo przy wykupie inwestor traci premię, co obniża YTM.",
+  "podstawa": "Zakres KNF 5.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-008",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Wycena i stopy zwrotu z obligacji",
+  "typ": "obliczenia",
+  "tresc": "Kurs obligacji o nominale 1 000 zł wynosi 101,50. Oprocentowanie to 6% rocznie, a od początku okresu odsetkowego minęło 73 dni (rok = 365 dni). Kupujący 10 obligacji zapłaci (bez prowizji):",
+  "odpowiedzi": {
+   "A": "10 150,00 zł",
+   "B": "10 030,00 zł",
+   "C": "10 270,00 zł",
+   "D": "1 135,00 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Cena czysta 1 015 zł, odsetki narosłe $60\\cdot73/365=12$ zł, razem 1 027 zł za sztukę.",
+  "podstawa": "Zakres KNF 5.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-009",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Wycena i stopy zwrotu z obligacji",
+  "typ": "obliczenia",
+  "tresc": "Obligacja wieczysta płaci 45 zł rocznie i kosztuje 750 zł. Jej rentowność wynosi:",
+  "odpowiedzi": {
+   "A": "7,50%",
+   "B": "6,00%",
+   "C": "4,50%",
+   "D": "16,67%"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$45/750=6\\%$. Wynik 4,5% odnosi kupon do nominału 1 000 zł.",
+  "podstawa": "Zakres KNF 5.2.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-010",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Wycena i stopy zwrotu z obligacji",
+  "typ": "obliczenia",
+  "tresc": "Obligacja o nominale 1 000 zł płaci kupon 8% rocznie w dwóch równych ratach półrocznych. Do wykupu zostały 3 lata, a nominalna rentowność wynosi 6% (kapitalizacja półroczna). Cena obligacji to:",
+  "odpowiedzi": {
+   "A": "1 054,17 zł",
+   "B": "1 053,46 zł",
+   "C": "1 028,29 zł",
+   "D": "901,65 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Kupon 40 zł, stopa 3%, 6 okresów. Wartość 1 053,46 zł zakłada kupon roczny.",
+  "podstawa": "Zakres KNF 5.5.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-011",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Wycena i stopy zwrotu z obligacji",
+  "typ": "teoria",
+  "tresc": "Zrealizowana stopa zwrotu z obligacji kuponowej utrzymanej do wykupu będzie równa YTM z dnia zakupu, jeżeli emitent zapłaci wszystko w terminie oraz:",
+  "odpowiedzi": {
+   "A": "kupony zostaną wydane w dniu otrzymania",
+   "B": "stopy rynkowe spadną do zera",
+   "C": "obligacja będzie notowana po cenie nominalnej",
+   "D": "kupony zostaną reinwestowane po stopie równej YTM"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Definicja YTM jako wewnętrznej stopy zwrotu zakłada reinwestycję kuponów po tej samej stopie.",
+  "podstawa": "Zakres KNF 5.2.3, 5.1.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-012",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Ryzyka instrumentów dłużnych",
+  "typ": "teoria",
+  "tresc": "Ryzyka reinwestycji **nie** ponosi inwestor, który utrzyma do wykupu:",
+  "odpowiedzi": {
+   "A": "obligację z opcją call",
+   "B": "obligację o wysokim stałym kuponie",
+   "C": "obligację zmiennokuponową",
+   "D": "obligację zerokuponową"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Obligacja zerokuponowa nie wypłaca nic przed wykupem, więc nie ma czego reinwestować.",
+  "podstawa": "Zakres KNF 5.1.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-013",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Ryzyka instrumentów dłużnych",
+  "typ": "teoria",
+  "tresc": "Ryzyko przedterminowego wykupu obligacji z opcją call rośnie, gdy:",
+  "odpowiedzi": {
+   "A": "rynkowe stopy procentowe rosną",
+   "B": "cena obligacji spada",
+   "C": "rynkowe stopy procentowe spadają",
+   "D": "rating emitenta się pogarsza"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Emitent refinansuje dług taniej, gdy stopy spadną.",
+  "podstawa": "Zakres KNF 5.1.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-014",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Ryzyka instrumentów dłużnych",
+  "typ": "obliczenia",
+  "tresc": "Inwestor kupił obligację w dolarach, która przyniosła 5% w USD. Kurs USD/PLN wzrósł w tym czasie z 3,60 do 3,78. Stopa zwrotu w złotych wynosi:",
+  "odpowiedzi": {
+   "A": "0,00%",
+   "B": "5,25%",
+   "C": "10,25%",
+   "D": "10,00%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$1{,}05\\cdot3{,}78/3{,}60-1=1{,}05\\cdot1{,}05-1$.",
+  "podstawa": "Zakres KNF 5.1.8",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-015",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Ryzyka instrumentów dłużnych",
+  "typ": "obliczenia",
+  "tresc": "Bank ma ekspozycję 20 mln zł, prawdopodobieństwo niewypłacalności 1,5%, a stopa odzysku 60%. Oczekiwana strata wynosi:",
+  "odpowiedzi": {
+   "A": "300 000 zł",
+   "B": "120 000 zł",
+   "C": "12 000 000 zł",
+   "D": "180 000 zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$20\\,000\\,000\\cdot0{,}015\\cdot(1-0{,}60)$. Kwota 180 000 zł wynika z użycia stopy odzysku zamiast LGD.",
+  "podstawa": "Zakres KNF 5.1.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-016",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Struktura terminowa stóp procentowych",
+  "typ": "obliczenia",
+  "tresc": "Roczna stopa spot wynosi 3%, a dwuletnia 4%. Stopa forward na drugi rok wynosi:",
+  "odpowiedzi": {
+   "A": "5,01%",
+   "B": "0,97%",
+   "C": "3,50%",
+   "D": "4,00%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$1{,}04^2/1{,}03-1$. Przy rosnącej krzywej forward leży nad stopą spot.",
+  "podstawa": "Zakres KNF 5.4.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-017",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Struktura terminowa stóp procentowych",
+  "typ": "teoria",
+  "tresc": "Według teorii czystych oczekiwań odwrócona krzywa rentowności oznacza, że uczestnicy rynku oczekują:",
+  "odpowiedzi": {
+   "A": "wzrostu krótkoterminowych stóp procentowych",
+   "B": "wzrostu premii za płynność",
+   "C": "braku zmian stóp",
+   "D": "spadku krótkoterminowych stóp procentowych"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Stopa długa jest średnią oczekiwanych stóp krótkich. Jest niższa od bieżącej krótkiej tylko przy oczekiwanym spadku.",
+  "podstawa": "Zakres KNF 5.4.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-018",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Struktura terminowa stóp procentowych",
+  "typ": "teoria",
+  "tresc": "Która teoria tłumaczy rosnącą krzywą rentowności nawet przy oczekiwaniu niezmiennych stóp?",
+  "odpowiedzi": {
+   "A": "hipoteza efektywności rynku",
+   "B": "teoria czystych oczekiwań",
+   "C": "teoria preferencji płynności",
+   "D": "teoria użyteczności"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Premia za płynność rośnie wraz z terminem, więc sama wystarcza, aby krzywa miała dodatnie nachylenie.",
+  "podstawa": "Zakres KNF 5.4.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-019",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Struktura terminowa stóp procentowych",
+  "typ": "obliczenia",
+  "tresc": "Dwuletnia obligacja o nominale 100 zł i kuponie 5% (rocznym) kosztuje 98 zł. Roczna stopa spot wynosi 4%. Dwuletnia stopa spot wynosi:",
+  "odpowiedzi": {
+   "A": "6,15%",
+   "B": "5,10%",
+   "C": "3,51%",
+   "D": "6,09%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Od ceny odejmujemy zdyskontowany pierwszy kupon: $98-5/1{,}04$. Potem $s_2=\\sqrt{105/93{,}19}-1$. Wartość 6,09% to YTM.",
+  "podstawa": "Zakres KNF 5.4.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-020",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Duration i convexity",
+  "typ": "teoria",
+  "tresc": "Przy pozostałych parametrach bez zmian duration obligacji maleje, gdy:",
+  "odpowiedzi": {
+   "A": "rośnie stopa kuponowa",
+   "B": "wydłuża się termin do wykupu",
+   "C": "spada rentowność do wykupu",
+   "D": "kupon jest wypłacany rzadziej"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Wyższy kupon oznacza, że większa część pieniędzy wraca wcześniej.",
+  "podstawa": "Zakres KNF 5.5.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-021",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Duration i convexity",
+  "typ": "obliczenia",
+  "tresc": "Duration Macaulaya obligacji wynosi 6,3 roku, a YTM 5% (kapitalizacja roczna). Rentowność spadła o 0,4 pp. Cena w przybliżeniu:",
+  "odpowiedzi": {
+   "A": "spadła o 2,40%",
+   "B": "wzrosła o 2,65%",
+   "C": "wzrosła o 2,40%",
+   "D": "wzrosła o 2,52%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$MD=6{,}3/1{,}05=6$, a zmiana ceny to $-6\\cdot(-0{,}4\\%)=2{,}4\\%$.",
+  "podstawa": "Zakres KNF 5.5.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-022",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Duration i convexity",
+  "typ": "obliczenia",
+  "tresc": "Dwuletnia obligacja o nominale 100 zł płaci roczny kupon 10%, a jej YTM wynosi 10%. Duration Macaulaya wynosi:",
+  "odpowiedzi": {
+   "A": "1,74 roku",
+   "B": "1,91 roku",
+   "C": "2,00 roku",
+   "D": "1,50 roku"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Cena wynosi 100 zł. $D=\\frac{1\\cdot10/1{,}1+2\\cdot110/1{,}21}{100}$. Wartość 1,74 roku to zmodyfikowany duration.",
+  "podstawa": "Zakres KNF 5.5.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-023",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Duration i convexity",
+  "typ": "obliczenia",
+  "tresc": "Zmodyfikowany duration obligacji to 7, a wypukłość 60. Rentowność wzrosła o 2 pp. Szacowana względna zmiana ceny (z poprawką $\\frac12 C(\\Delta y)^2$) wynosi:",
+  "odpowiedzi": {
+   "A": "−11,60%",
+   "B": "−12,80%",
+   "C": "−14,00%",
+   "D": "−15,20%"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$-7\\cdot0{,}02+0{,}5\\cdot60\\cdot0{,}02^2=-0{,}14+0{,}012$. Wynik −11,6% powstaje po pominięciu ½.",
+  "podstawa": "Zakres KNF 5.5.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-024",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Duration i convexity",
+  "typ": "obliczenia",
+  "tresc": "Portfel składa się z obligacji A o wartości rynkowej 3 mln zł i duration 2 oraz obligacji B o wartości 7 mln zł i duration 6. Duration portfela wynosi:",
+  "odpowiedzi": {
+   "A": "3,20",
+   "B": "4,80",
+   "C": "4,00",
+   "D": "8,00"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$0{,}3\\cdot2+0{,}7\\cdot6=4{,}8$.",
+  "podstawa": "Zakres KNF 5.5.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-025",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Duration i convexity",
+  "typ": "teoria",
+  "tresc": "Zarządzający spodziewa się znacznego spadku stóp procentowych. Aby najwięcej zyskać, powinien wybrać obligacje:",
+  "odpowiedzi": {
+   "A": "krótkoterminowe o wysokim kuponie",
+   "B": "zmiennokuponowe",
+   "C": "długoterminowe o niskim kuponie",
+   "D": "krótkoterminowe zerokuponowe"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Najwyższy duration mają obligacje długie o niskim kuponie, więc ich cena wzrośnie najmocniej.",
+  "podstawa": "Zakres KNF 5.5.5, 8.6.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-026",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Duration i convexity",
+  "typ": "teoria",
+  "tresc": "Dwie obligacje mają tę samą cenę, YTM i duration, ale obligacja A ma większą wypukłość. Przy dużej zmianie rentowności w dowolnym kierunku obligacja A:",
+  "odpowiedzi": {
+   "A": "zmieni cenę tak samo jak B",
+   "B": "zyska więcej przy spadku, ale straci więcej przy wzroście stóp",
+   "C": "zachowa się gorzej niż B",
+   "D": "zachowa się korzystniej niż B"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Składnik z wypukłością jest dodatni niezależnie od kierunku zmiany, więc A zyska więcej przy spadku i straci mniej przy wzroście.",
+  "podstawa": "Zakres KNF 5.5.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-027",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "typ": "teoria",
+  "tresc": "Obligacje revenue bonds są spłacane z:",
+  "odpowiedzi": {
+   "A": "ogólnych dochodów podatkowych samorządu",
+   "B": "papierów wartościowych złożonych u powiernika",
+   "C": "emisji nowych akcji",
+   "D": "dochodów konkretnego przedsięwzięcia"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Z ogólnych dochodów samorządu spłaca się general obligation bonds, zwykle bezpieczniejsze.",
+  "podstawa": "Zakres KNF 5.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-028",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "typ": "teoria",
+  "tresc": "Do obligacji zabezpieczonych na konkretnych aktywach nie należą:",
+  "odpowiedzi": {
+   "A": "collateral trust bonds",
+   "B": "debentures",
+   "C": "equipment trust certificates",
+   "D": "mortgage bonds"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Debentures opierają się tylko na ogólnej zdolności emitenta do spłaty. Pozostałe mają zabezpieczenie na nieruchomości, papierach lub sprzęcie.",
+  "podstawa": "Zakres KNF 5.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-029",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Wycena i stopy zwrotu z obligacji",
+  "typ": "teoria",
+  "tresc": "Zjawisko yield illusion polega na błędnym przekonaniu, że:",
+  "odpowiedzi": {
+   "A": "kupon jest zawsze równy rentowności",
+   "B": "cena obligacji nie zależy od stóp procentowych",
+   "C": "inwestor zawsze uzyska stopę zwrotu równą YTM",
+   "D": "obligacja zerokuponowa nie ma ryzyka reinwestycji"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "YTM zakłada reinwestowanie kuponów po tej samej stopie. Gdy stopy spadną, zrealizowana stopa będzie niższa.",
+  "podstawa": "Zakres KNF 5.2.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-030",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Wycena i stopy zwrotu z obligacji",
+  "typ": "obliczenia",
+  "tresc": "Obligację o nominale 1 000 zł i kuponie rocznym 8% kupiono za 1 000 zł na 2 lata do wykupu. Pierwszy kupon reinwestowano na 4%. Zrealizowana roczna stopa zwrotu wynosi około:",
+  "odpowiedzi": {
+   "A": "6,00%",
+   "B": "8,16%",
+   "C": "7,85%",
+   "D": "8,00%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Majątek końcowy: $80\\cdot1{,}04+1\\,080=1\\,163{,}20$ zł. Stopa: $\\sqrt{1{,}1632}-1\\approx7{,}85\\%$, czyli mniej niż YTM 8%.",
+  "podstawa": "Zakres KNF 5.2.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-031",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Duration i convexity",
+  "typ": "teoria",
+  "tresc": "Rozważ stwierdzenia o oszacowaniu zmiany ceny zwykłej obligacji samym duration. I. Zaniża wzrost ceny przy spadku stóp; II. Zawyża spadek ceny przy wzroście stóp; III. Jest dokładne przy dowolnie dużej zmianie stóp. Prawdziwe są stwierdzenia:",
+  "odpowiedzi": {
+   "A": "I, III",
+   "B": "II, III",
+   "C": "I, II",
+   "D": "I, II, III"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Krzywa ceny leży nad prostą wyznaczoną przez duration. Im większa zmiana stóp, tym większy błąd, który poprawia wypukłość.",
+  "podstawa": "Zakres KNF 5.5.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ }
+]

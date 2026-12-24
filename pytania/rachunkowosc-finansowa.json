@@ -1,0 +1,648 @@
+[
+ {
+  "id": "rachunkowosc-finansowa-001",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Zgodnie z ustawą o rachunkowości aktywa netto odpowiadają wartościowo:",
+  "odpowiedzi": {
+   "A": "aktywom obrotowym pomniejszonym o zobowiązania krótkoterminowe",
+   "B": "sumie bilansowej",
+   "C": "kapitałowi (funduszowi) własnemu",
+   "D": "kapitałowi podstawowemu"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Aktywa netto to aktywa pomniejszone o zobowiązania. Aktywa obrotowe minus zobowiązania krótkoterminowe to kapitał obrotowy netto.",
+  "podstawa": "art. 3 ust. 1 pkt 29 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-002",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Ujęcie w księgach przychodu ze sprzedaży z odroczonym terminem płatności już w okresie sprzedaży wynika z zasady:",
+  "odpowiedzi": {
+   "A": "istotności",
+   "B": "ostrożności",
+   "C": "memoriału",
+   "D": "ciągłości"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Przychody i koszty ujmuje się w okresie, którego dotyczą, niezależnie od zapłaty.",
+  "podstawa": "art. 6 ust. 1 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-003",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Ustawę o rachunkowości stosuje się bez względu na wysokość przychodów do:",
+  "odpowiedzi": {
+   "A": "spółki jawnej osób fizycznych",
+   "B": "spółki komandytowo-akcyjnej",
+   "C": "osoby fizycznej prowadzącej działalność gospodarczą",
+   "D": "spółki cywilnej osób fizycznych"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Pozostałe podmioty obowiązuje próg 2 500 000 euro przychodów za poprzedni rok.",
+  "podstawa": "art. 2 ust. 1 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-004",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Skutki zmiany zasad (polityki) rachunkowości odnosi się na:",
+  "odpowiedzi": {
+   "A": "rezerwy na zobowiązania",
+   "B": "rozliczenia międzyokresowe",
+   "C": "wynik finansowy bieżącego roku",
+   "D": "kapitał własny, jako zysk (stratę) z lat ubiegłych"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Wynik bieżącego roku nie powinien zależeć od zmiany metody. Tak samo ujmuje się korektę istotnych błędów.",
+  "podstawa": "art. 8 ust. 2 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-005",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Rok obrotowy firma zakończyła 30 września. Księgi rachunkowe za ten rok powinna zamknąć nie później niż:",
+  "odpowiedzi": {
+   "A": "31 grudnia",
+   "B": "15 października",
+   "C": "31 października",
+   "D": "31 marca"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Zamknięcie następuje w ciągu 3 miesięcy od dnia kończącego rok obrotowy. 15 dni to termin otwarcia.",
+  "podstawa": "art. 12 ust. 2 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-006",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Dowód księgowy zbiorczy służy do:",
+  "odpowiedzi": {
+   "A": "dokonania łącznych zapisów zbioru dowodów źródłowych",
+   "B": "ujęcia dokonanych już zapisów według nowych kryteriów klasyfikacyjnych",
+   "C": "skorygowania poprzednich zapisów",
+   "D": "czasowego zastąpienia zewnętrznego dowodu obcego"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Nowe kryteria klasyfikacyjne to dowód rozliczeniowy, poprawianie zapisów to korygujący, a zastępowanie dowodu obcego to zastępczy.",
+  "podstawa": "art. 20 ust. 3 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-007",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Środki trwałe znajdujące się na terenie strzeżonym trzeba inwentaryzować co najmniej raz na:",
+  "odpowiedzi": {
+   "A": "4 lata",
+   "B": "2 lata",
+   "C": "5 lat",
+   "D": "rok"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "2 lata dotyczą zapasów w strzeżonych składowiskach z ewidencją ilościowo-wartościową.",
+  "podstawa": "art. 26 ust. 3 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-008",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Spółka zleciła prowadzenie ksiąg biuru rachunkowemu. Za wykonywanie obowiązków w zakresie rachunkowości odpowiada:",
+  "odpowiedzi": {
+   "A": "kierownik jednostki",
+   "B": "główny księgowy biura",
+   "C": "wyłącznie biuro rachunkowe",
+   "D": "biegły rewident"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Zlecenie prowadzenia ksiąg nie zdejmuje odpowiedzialności z kierownika jednostki.",
+  "podstawa": "art. 4 ust. 5 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-009",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "typ": "teoria",
+  "tresc": "Za podawanie w księgach rachunkowych nierzetelnych danych grozi:",
+  "odpowiedzi": {
+   "A": "grzywna lub kara ograniczenia wolności",
+   "B": "kara pozbawienia wolności do lat 5",
+   "C": "grzywna lub kara pozbawienia wolności do lat 2, albo obie kary łącznie",
+   "D": "wyłącznie grzywna"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Grzywna lub ograniczenie wolności dotyczy m.in. niezłożenia sprawozdania do rejestru (art. 79).",
+  "podstawa": "art. 77 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-010",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "typ": "teoria",
+  "tresc": "Udziały (akcje) własne wycenia się na dzień bilansowy według:",
+  "odpowiedzi": {
+   "A": "cen nabycia",
+   "B": "wartości rynkowej",
+   "C": "skorygowanej ceny nabycia",
+   "D": "wartości nominalnej"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Wartość nominalna dotyczy kapitałów własnych.",
+  "podstawa": "art. 28 ust. 1 pkt 9a ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-011",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "typ": "obliczenia",
+  "tresc": "Spółka kupiła maszynę za 246 000 zł brutto (VAT 23% podlega odliczeniu). Transport kosztował 5 000 zł netto, montaż 7 000 zł netto, a szkolenie operatorów 3 000 zł netto. Wartość początkowa maszyny wynosi:",
+  "odpowiedzi": {
+   "A": "215 000 zł",
+   "B": "258 000 zł",
+   "C": "212 000 zł",
+   "D": "200 000 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$246\\,000/1{,}23=200\\,000$ zł, plus 12 000 zł transportu i montażu. Szkolenie jest kosztem okresu.",
+  "podstawa": "art. 28 ust. 2 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-012",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "typ": "obliczenia",
+  "tresc": "Środek trwały o wartości 100 000 zł amortyzuje się metodą degresywną ze stawką 20% i współczynnikiem 2. Odpis w drugim roku wynosi:",
+  "odpowiedzi": {
+   "A": "40 000 zł",
+   "B": "20 000 zł",
+   "C": "16 000 zł",
+   "D": "24 000 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Rok 1: 40 000 zł. Rok 2: $40\\%\\cdot60\\,000=24\\,000$ zł, więcej niż liniowe 20 000 zł.",
+  "podstawa": "Zakres KNF 2.5.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-013",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "typ": "obliczenia",
+  "tresc": "Spółka kupiła 200 akcji po 30 zł, potem 300 po 34 zł, a następnie 100 po 37 zł. Sprzedała 350 akcji. Koszt sprzedanych akcji metodą FIFO wynosi:",
+  "odpowiedzi": {
+   "A": "12 200 zł",
+   "B": "11 608 zł",
+   "C": "11 900 zł",
+   "D": "11 100 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$200\\cdot30+150\\cdot34=11\\,100$ zł. LIFO dałoby $100\\cdot37+250\\cdot34=12\\,200$ zł.",
+  "podstawa": "art. 34 ust. 4 i art. 35 ust. 8 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-014",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "typ": "obliczenia",
+  "tresc": "Cena nabycia towarów wynosi 80 000 zł, przewidywana cena sprzedaży bez VAT 85 000 zł, a koszty doprowadzenia do sprzedaży 9 000 zł. W bilansie towary należy wykazać w kwocie:",
+  "odpowiedzi": {
+   "A": "80 000 zł",
+   "B": "76 000 zł",
+   "C": "71 000 zł",
+   "D": "85 000 zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Cena sprzedaży netto to $85\\,000-9\\,000=76\\,000$ zł, mniej niż cena nabycia. Odpis 4 000 zł.",
+  "podstawa": "art. 28 ust. 1 pkt 6 i ust. 5 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-015",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "typ": "teoria",
+  "tresc": "Na dzień bilansowy należności w walucie obcej wycenia się po:",
+  "odpowiedzi": {
+   "A": "kursie średnim NBP z dnia powstania należności",
+   "B": "kursie kupna banku, z którego usług korzysta jednostka",
+   "C": "średnim kursie NBP z całego roku obrotowego",
+   "D": "kursie średnim NBP obowiązującym na ten dzień"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Różnice z przeliczenia trafiają co do zasady do przychodów lub kosztów finansowych.",
+  "podstawa": "art. 30 ust. 1 pkt 1 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-016",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "typ": "teoria",
+  "tresc": "Jeżeli jednostka nie będzie kontynuować działalności, aktywa wycenia się według:",
+  "odpowiedzi": {
+   "A": "cen nabycia bez żadnych odpisów",
+   "B": "wartości nominalnej",
+   "C": "cen sprzedaży netto, nie wyższych od cen nabycia pomniejszonych o umorzenie i odpisy",
+   "D": "wartości odtworzeniowej"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Tworzy się też rezerwę na dodatkowe koszty związane z zaniechaniem działalności.",
+  "podstawa": "art. 29 ust. 1 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-017",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zagadnienia szczegółowe rachunkowości",
+  "typ": "obliczenia",
+  "tresc": "Wartość bilansowa środka trwałego to 300 000 zł, a podatkowa 220 000 zł. Stawka podatku 19%. Spółka powinna wykazać:",
+  "odpowiedzi": {
+   "A": "aktywo z tytułu odroczonego podatku dochodowego 15 200 zł",
+   "B": "zobowiązanie z tytułu bieżącego podatku 57 000 zł",
+   "C": "rezerwę z tytułu odroczonego podatku dochodowego 80 000 zł",
+   "D": "rezerwę z tytułu odroczonego podatku dochodowego 15 200 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Aktywo jest droższe bilansowo, czyli różnica jest dodatnia. Przyszłe koszty podatkowe będą niższe, a podatek wyższy: $19\\%\\cdot80\\,000$.",
+  "podstawa": "art. 37 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-018",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zagadnienia szczegółowe rachunkowości",
+  "typ": "obliczenia",
+  "tresc": "Kontrakt budowlany na 2 lata ma cenę 20 mln zł i planowane koszty 16 mln zł. Po pierwszym roku poniesiono 6,4 mln zł kosztów. Przychód za pierwszy rok ustalony według udziału kosztów wynosi:",
+  "odpowiedzi": {
+   "A": "1,6 mln zł",
+   "B": "10,0 mln zł",
+   "C": "6,4 mln zł",
+   "D": "8,0 mln zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Zaawansowanie $6{,}4/16=40\\%$, przychód $0{,}4\\cdot20=8$ mln zł. 1,6 mln zł to zysk.",
+  "podstawa": "art. 34a ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-019",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zagadnienia szczegółowe rachunkowości",
+  "typ": "teoria",
+  "tresc": "Przedmiot leasingu zalicza się do aktywów korzystającego, jeżeli umowa spełnia co najmniej jeden z ustawowych warunków. Takim warunkiem jest zawarcie umowy na okres:",
+  "odpowiedzi": {
+   "A": "odpowiadający w przeważającej części okresowi ekonomicznej użyteczności, nie krótszy niż 3/4 tego okresu",
+   "B": "dłuższy niż 12 miesięcy",
+   "C": "nie krótszy niż 1/2 okresu ekonomicznej użyteczności",
+   "D": "nie krótszy niż 90% okresu ekonomicznej użyteczności"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "90% dotyczy innego warunku: sumy zdyskontowanych opłat wobec wartości rynkowej.",
+  "podstawa": "art. 3 ust. 4 pkt 3 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-020",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zagadnienia szczegółowe rachunkowości",
+  "typ": "obliczenia",
+  "tresc": "Spółka przejęła inną za 18 mln zł. Wartość godziwa aktywów to 40 mln zł, a zobowiązań 25 mln zł. Okresu użyteczności wartości firmy nie da się wiarygodnie oszacować. Najniższy dopuszczalny roczny odpis liniowy wynosi:",
+  "odpowiedzi": {
+   "A": "3,0 mln zł",
+   "B": "0,6 mln zł",
+   "C": "0,3 mln zł",
+   "D": "3,6 mln zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Wartość firmy: $18-15=3$ mln zł. Okres nie może przekraczać 5 lat, więc $3/5=0{,}6$ mln zł.",
+  "podstawa": "art. 44b ust. 6 i 10 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-021",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zagadnienia szczegółowe rachunkowości",
+  "typ": "teoria",
+  "tresc": "Po dniu bilansowym, a przed zatwierdzeniem sprawozdania, pożar zniszczył magazyn spółki. Spółka:",
+  "odpowiedzi": {
+   "A": "ujawnia zdarzenie w informacji dodatkowej, nie korygując bilansu",
+   "B": "pomija zdarzenie",
+   "C": "tworzy rezerwę w księgach zamykanego roku",
+   "D": "koryguje wartość magazynu w bilansie"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Pożar nie wskazuje na stan istniejący na dzień bilansowy. Inaczej byłoby, gdyby zagrażał kontynuacji działalności.",
+  "podstawa": "art. 54 ust. 1 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-022",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Sprawozdania finansowe",
+  "typ": "teoria",
+  "tresc": "Elementem sprawozdania finansowego według ustawy o rachunkowości **nie** jest:",
+  "odpowiedzi": {
+   "A": "rachunek zysków i strat",
+   "B": "informacja dodatkowa",
+   "C": "bilans",
+   "D": "sprawozdanie z działalności"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Sprawozdanie z działalności dołącza się do sprawozdania finansowego, ale nie wchodzi w jego skład.",
+  "podstawa": "art. 45 i 49 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-023",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Sprawozdania finansowe",
+  "typ": "obliczenia",
+  "tresc": "Zysk netto spółki to 800 tys. zł, amortyzacja 150 tys. zł, należności wzrosły o 90 tys. zł, zapasy spadły o 40 tys. zł, a zobowiązania wobec dostawców spadły o 60 tys. zł. Przepływy z działalności operacyjnej wynoszą:",
+  "odpowiedzi": {
+   "A": "1 060 tys. zł",
+   "B": "840 tys. zł",
+   "C": "960 tys. zł",
+   "D": "760 tys. zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$800+150-90+40-60=840$ tys. zł.",
+  "podstawa": "Zakres KNF 2.7.5.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-024",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Sprawozdania finansowe",
+  "typ": "teoria",
+  "tresc": "Wypłata dywidendy akcjonariuszom jest w rachunku przepływów pieniężnych według ustawy o rachunkowości wydatkiem z działalności:",
+  "odpowiedzi": {
+   "A": "finansowej",
+   "B": "nie jest wykazywana",
+   "C": "operacyjnej",
+   "D": "inwestycyjnej"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Dotyczy źródeł finansowania. Dywidendy otrzymane to wpływ z działalności inwestycyjnej.",
+  "podstawa": "art. 48b ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-025",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Sprawozdania finansowe",
+  "typ": "teoria",
+  "tresc": "Rok obrotowy kończy się 31 grudnia. Roczne sprawozdanie finansowe powinno zostać zatwierdzone najpóźniej:",
+  "odpowiedzi": {
+   "A": "30 września",
+   "B": "30 czerwca",
+   "C": "15 lipca",
+   "D": "31 marca"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Do 31 marca należy je sporządzić, a do rejestru złożyć w 15 dni od zatwierdzenia.",
+  "podstawa": "art. 53 ust. 1 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-026",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Sprawozdania finansowe",
+  "typ": "teoria",
+  "tresc": "Łączne sprawozdanie finansowe sporządza:",
+  "odpowiedzi": {
+   "A": "jednostka, w której skład wchodzą oddziały samodzielnie sporządzające sprawozdania",
+   "B": "znaczący inwestor",
+   "C": "każda spółka notowana na GPW",
+   "D": "jednostka dominująca grupy kapitałowej"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Jednostka dominująca sporządza sprawozdanie skonsolidowane.",
+  "podstawa": "art. 51 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-027",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Konsolidacja",
+  "typ": "teoria",
+  "tresc": "Dane jednostki stowarzyszonej ujmuje się w skonsolidowanym sprawozdaniu metodą:",
+  "odpowiedzi": {
+   "A": "proporcjonalną",
+   "B": "pełną",
+   "C": "łączenia udziałów",
+   "D": "praw własności"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Metoda pełna dotyczy jednostek zależnych, a łączenie udziałów to metoda rozliczania połączeń.",
+  "podstawa": "art. 59 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-028",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Konsolidacja",
+  "typ": "obliczenia",
+  "tresc": "Jednostka dominująca kupiła 60% udziałów za 27 mln zł. Wartość godziwa aktywów netto jednostki zależnej wynosi 40 mln zł. Wartość firmy i kapitał mniejszości (jako udział w tych aktywach) wynoszą:",
+  "odpowiedzi": {
+   "A": "0 zł i 16 mln zł",
+   "B": "13 mln zł i 16 mln zł",
+   "C": "3 mln zł i 16 mln zł",
+   "D": "3 mln zł i 24 mln zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$27-0{,}6\\cdot40=3$ mln zł. Mniejszość: $0{,}4\\cdot40=16$ mln zł.",
+  "podstawa": "art. 60 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-029",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Konsolidacja",
+  "typ": "teoria",
+  "tresc": "Jednostkę zależną można wyłączyć z konsolidacji, jeżeli:",
+  "odpowiedzi": {
+   "A": "ma siedzibę za granicą",
+   "B": "jej udziały nabyto wyłącznie w celu odsprzedaży w ciągu roku",
+   "C": "poniosła w danym roku stratę",
+   "D": "ma inną branżę niż jednostka dominująca"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Pozostałe okoliczności nie zwalniają z konsolidacji.",
+  "podstawa": "art. 57 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-030",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Konsolidacja",
+  "typ": "obliczenia",
+  "tresc": "Spółka kupiła 25% akcji jednostki stowarzyszonej za 10 mln zł. W ciągu roku jednostka zarobiła 6 mln zł i wypłaciła 2 mln zł dywidendy. Pomijając wartość firmy, wartość udziałów metodą praw własności wynosi:",
+  "odpowiedzi": {
+   "A": "11,5 mln zł",
+   "B": "11,0 mln zł",
+   "C": "12,0 mln zł",
+   "D": "14,0 mln zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$10+0{,}25\\cdot6-0{,}25\\cdot2=11$ mln zł.",
+  "podstawa": "art. 63 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-031",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Badanie i ogłaszanie sprawozdań",
+  "typ": "teoria",
+  "tresc": "Firmę audytorską do badania sprawozdania finansowego co do zasady wybiera:",
+  "odpowiedzi": {
+   "A": "organ zatwierdzający sprawozdanie",
+   "B": "Polska Agencja Nadzoru Audytowego",
+   "C": "kierownik jednostki",
+   "D": "główny księgowy"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Statut lub umowa mogą wskazać inny organ, ale nie kierownika jednostki. Kierownik zawiera umowę.",
+  "podstawa": "art. 66 ust. 4 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-032",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Badanie i ogłaszanie sprawozdań",
+  "typ": "teoria",
+  "tresc": "Biegły rewident nie mógł uzyskać wystarczających dowodów badania, a możliwe skutki są istotne i rozległe. Powinien:",
+  "odpowiedzi": {
+   "A": "wydać opinię bez zastrzeżeń z objaśnieniem",
+   "B": "wydać opinię z zastrzeżeniem",
+   "C": "wydać opinię negatywną",
+   "D": "odmówić wydania opinii"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Opinia negatywna wymaga dowodów, że sprawozdanie jest nierzetelne.",
+  "podstawa": "art. 83 ustawy o biegłych rewidentach",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-033",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Badanie i ogłaszanie sprawozdań",
+  "typ": "teoria",
+  "tresc": "Roczne sprawozdanie finansowe, niezależnie od wielkości jednostki, podlega badaniu w przypadku:",
+  "odpowiedzi": {
+   "A": "spółki komandytowej",
+   "B": "spółki z ograniczoną odpowiedzialnością",
+   "C": "spółki akcyjnej niebędącej spółką w organizacji",
+   "D": "spółki jawnej"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Pozostałe podlegają badaniu po spełnieniu dwóch z trzech warunków wielkości.",
+  "podstawa": "art. 64 ust. 1 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-034",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Badanie i ogłaszanie sprawozdań",
+  "typ": "teoria",
+  "tresc": "Kierownik jednostki składa roczne sprawozdanie finansowe we właściwym rejestrze sądowym w ciągu:",
+  "odpowiedzi": {
+   "A": "30 dni od dnia zatwierdzenia",
+   "B": "3 miesięcy od dnia bilansowego",
+   "C": "15 dni od dnia zatwierdzenia",
+   "D": "7 dni od podpisania"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Jeśli sprawozdania nie zatwierdzono w terminie, składa się je w 15 dni po jego upływie i ponownie po zatwierdzeniu.",
+  "podstawa": "art. 69 ustawy o rachunkowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ }
+]

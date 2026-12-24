@@ -1,0 +1,591 @@
+[
+ {
+  "id": "etyka-i-aml-001",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "typ": "teoria",
+  "tresc": "Kogo obowiązują Zasady Etyki Zawodowej Maklerów i Doradców?",
+  "odpowiedzi": {
+   "A": "członków zarządów spółek notowanych na giełdzie",
+   "B": "maklerów i doradców będących Członkami Zwyczajnymi Związku Maklerów i Doradców",
+   "C": "wszystkie osoby wpisane na listę maklerów prowadzoną przez KNF",
+   "D": "wszystkich pracowników domów maklerskich"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Zasady wydał Związek Maklerów i Doradców dla swoich Członków Zwyczajnych. Sam wpis na listę w KNF nie oznacza członkostwa w Związku.",
+  "podstawa": "§ 1 Zasad Etyki Zawodowej Maklerów i Doradców",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-002",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "typ": "teoria",
+  "tresc": "Na jaką działalność makler potrzebuje pisemnej zgody pracodawcy?",
+  "odpowiedzi": {
+   "A": "na udział w pracach organów Związku Maklerów i Doradców",
+   "B": "na publikację artykułu naukowego opartego na danych publicznych, gdy umowa o tym milczy",
+   "C": "na działalność konkurencyjną wobec pracodawcy",
+   "D": "na udział w szkoleniu podnoszącym kwalifikacje"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Pisemna zgoda dotyczy działalności konkurencyjnej. Praca dla Związku nie wymaga zgody, a naukowa i dydaktyczna co do zasady również nie, chyba że umowa stanowi inaczej.",
+  "podstawa": "§ 9 Zasad Etyki Zawodowej Maklerów i Doradców",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-003",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "typ": "teoria",
+  "tresc": "Makler prowadzi na uczelni zajęcia o rynku kapitałowym. Kiedy musi mieć na to zgodę pracodawcy?",
+  "odpowiedzi": {
+   "A": "tylko gdy zajęcia są bezpłatne",
+   "B": "gdy wymaga jej umowa z pracodawcą",
+   "C": "zawsze, bo to dodatkowe zatrudnienie",
+   "D": "nigdy, niezależnie od treści umowy"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Działalność dydaktyczna i naukowa jest co do zasady wolna od zgody, ale umowa z pracodawcą może postanowić inaczej. Nie wolno też ujawniać na zajęciach informacji należących do pracodawcy.",
+  "podstawa": "§ 9 Zasad Etyki Zawodowej Maklerów i Doradców",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-004",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "typ": "teoria",
+  "tresc": "W jakiej sytuacji makler może mieć rachunek inwestycyjny w innej firmie inwestycyjnej niż jego pracodawca?",
+  "odpowiedzi": {
+   "A": "gdy chce, aby pracodawca nie znał jego transakcji",
+   "B": "gdy chce korzystać z usługi, której pracodawca nie świadczy",
+   "C": "gdy inna firma pobiera niższe prowizje",
+   "D": "w żadnej, bez wyjątków"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Regułą jest jeden rachunek u pracodawcy. Wyjątki wynikają z przepisów lub praktyki rynku albo z tego, że pracodawca nie oferuje potrzebnej usługi. Niższa prowizja wyjątkiem nie jest.",
+  "podstawa": "§ 31 Zasad Etyki Zawodowej Maklerów i Doradców",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-005",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "typ": "teoria",
+  "tresc": "Makler wie, że klient złożył duże zlecenie kupna akcji spółki. Sam też chciałby je kupić. Co powinien zrobić?",
+  "odpowiedzi": {
+   "A": "poprosić znajomego o zakup akcji na jego rachunek",
+   "B": "złożyć własne zlecenie w tej samej chwili, aby zachować równe traktowanie",
+   "C": "złożyć własne zlecenie wcześniej, jeżeli jest niewielkie",
+   "D": "dać pierwszeństwo zleceniu klienta i nie opierać własnych transakcji na jego decyzji"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Pierwszeństwo mają transakcje klientów i pracodawcy. Makler nie może też naśladować decyzji inwestycyjnych klientów, a działanie przez inną osobę jest obejściem zasad.",
+  "podstawa": "§ 33 Zasad Etyki Zawodowej Maklerów i Doradców",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-006",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "typ": "teoria",
+  "tresc": "Które zdanie o reklamie porównawczej jest zgodne z Zasadami Etyki Zawodowej Maklerów i Doradców?",
+  "odpowiedzi": {
+   "A": "Jest dopuszczalna zawsze, gdy zatwierdzi ją pracodawca.",
+   "B": "Jest dopuszczalna tylko wobec klientów profesjonalnych.",
+   "C": "Jest dopuszczalna, jeżeli jest rzeczowa, prawdziwa, użyteczna i nie opiera się na wybiórczych danych.",
+   "D": "Jest zakazana we wszystkich przypadkach."
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Zasadą jest zakaz, ale z wyjątkiem dla reklamy rzetelnej, przydatnej odbiorcy i nieselektywnej. Zgoda pracodawcy ani rodzaj klienta nie zastępują tych warunków.",
+  "podstawa": "§ 5 Zasad Etyki Zawodowej Maklerów i Doradców",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-007",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "typ": "teoria",
+  "tresc": "Makler zasiada w radzie nadzorczej emitenta. Które usługi dotyczące instrumentów tego emitenta może świadczyć osobiście?",
+  "odpowiedzi": {
+   "A": "doradztwo inwestycyjne dla klientów detalicznych",
+   "B": "przyjmowanie zleceń na rynku wtórnym",
+   "C": "związane z ofertą publiczną lub ubieganiem się o dopuszczenie instrumentów do obrotu",
+   "D": "zarządzanie portfelem złożonym z akcji emitenta"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Funkcja w organach emitenta co do zasady wyklucza osobiste świadczenie usług dotyczących jego instrumentów. Wyjątek obejmuje ofertę publiczną i ubieganie się o dopuszczenie do obrotu.",
+  "podstawa": "§ 30 Zasad Etyki Zawodowej Maklerów i Doradców",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-008",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "typ": "teoria",
+  "tresc": "W jakich granicach makler może decydować o sposobie i terminie realizacji zlecenia klienta?",
+  "odpowiedzi": {
+   "A": "określonych przez klienta i przepisy prawa",
+   "B": "wyznaczonych przez uchwały Związku Maklerów i Doradców",
+   "C": "wyznaczonych wyłącznie przez taryfę opłat pracodawcy",
+   "D": "ustalonych przez samego maklera według jego doświadczenia"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Makler działa w ramach swobody, którą zostawił mu klient, i w granicach prawa. Nie może jej wykorzystać do faworyzowania innych klientów.",
+  "podstawa": "§ 14 Zasad Etyki Zawodowej Maklerów i Doradców",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-009",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "typ": "teoria",
+  "tresc": "Które zachowanie wobec klienta jest niezgodne z Zasadami Etyki Zawodowej Maklerów i Doradców?",
+  "odpowiedzi": {
+   "A": "odmowa ujawnienia ogólnych zasad i metod podejmowania decyzji inwestycyjnych",
+   "B": "przekazanie analizy klientom w miarę możliwości w tym samym czasie",
+   "C": "wyraźne oddzielenie faktów od opinii i prognoz",
+   "D": "poinformowanie o ryzyku związanym z inwestycją"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Doradca ma ujawniać klientom ogólne zasady i metody, na których opiera decyzje. Pozostałe zachowania są wprost zalecane.",
+  "podstawa": "§ 12 i § 15 Zasad Etyki Zawodowej Maklerów i Doradców",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-010",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "typ": "teoria",
+  "tresc": "Dziennikarz prosi maklera o komentarz rynkowy bez podawania nazwiska. Co powinien zrobić makler?",
+  "odpowiedzi": {
+   "A": "zgodzić się, jeżeli komentarz nie dotyczy klientów",
+   "B": "zgodzić się po uzyskaniu wynagrodzenia",
+   "C": "odmówić wypowiedzi anonimowej",
+   "D": "zgodzić się, jeżeli redakcja zna jego dane"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Zasady nakazują godne i rzetelne wypowiedzi w mediach oraz zabraniają wypowiedzi anonimowych.",
+  "podstawa": "§ 21 Zasad Etyki Zawodowej Maklerów i Doradców",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-011",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "typ": "teoria",
+  "tresc": "Czym powinien kierować się makler, gdy ani prawo, ani Zasady Etyki Zawodowej nie regulują danej sprawy?",
+  "odpowiedzi": {
+   "A": "m.in. uchwałami organów Związku Maklerów i Doradców",
+   "B": "własnym interesem ekonomicznym, jeżeli nie szkodzi klientowi",
+   "C": "uchwałami walnego zgromadzenia giełdy",
+   "D": "wyłącznie opinią przełożonego"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "W sprawach nieuregulowanych wskazówką są uchwały organów Związku, orzecznictwo dyscyplinarne i przyjęte zwyczaje.",
+  "podstawa": "§ 3 Zasad Etyki Zawodowej Maklerów i Doradców",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-012",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "typ": "teoria",
+  "tresc": "Makler uczestniczy w prowadzeniu notowań akcji spółki. Jakie ograniczenie dotyczy jego własnych inwestycji?",
+  "odpowiedzi": {
+   "A": "może kupować te akcje po zgłoszeniu tego klientom",
+   "B": "nie może otwierać pozycji w tych akcjach",
+   "C": "nie może posiadać żadnych instrumentów finansowych",
+   "D": "może kupować te akcje tylko po kursie zamknięcia"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Zakaz otwierania pozycji obejmuje instrumenty, przy których notowaniu makler współpracuje. W pozostałych stosuje regulacje pracodawcy co do warunków i częstotliwości transakcji.",
+  "podstawa": "§ 34 Zasad Etyki Zawodowej Maklerów i Doradców",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-013",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "typ": "teoria",
+  "tresc": "Kiedy autor raportu może wykorzystać cudzy materiał bez podawania źródła?",
+  "odpowiedzi": {
+   "A": "gdy materiał opracował współpracownik z tej samej firmy",
+   "B": "gdy materiał opublikowały służby statystyczne",
+   "C": "gdy raport trafia tylko do klientów",
+   "D": "gdy materiał jest starszy niż rok"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Zasadą jest podanie autora, źródła i sposobu wykorzystania materiału. Wyjątek dotyczy danych publikowanych przez służby statystyczne.",
+  "podstawa": "§ 20 Zasad Etyki Zawodowej Maklerów i Doradców",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-014",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Etyka zawodowa maklera",
+  "typ": "teoria",
+  "tresc": "Makler oddał oszczędności w zarządzanie i nie ma wpływu na bieżące decyzje zarządzającego. Co z ograniczeniami dotyczącymi własnych transakcji?",
+  "odpowiedzi": {
+   "A": "portfel nie może zawierać akcji",
+   "B": "nie mają zastosowania do tych transakcji",
+   "C": "stosuje się je tak samo jak do zleceń składanych osobiście",
+   "D": "makler musi zatwierdzać każdą transakcję na piśmie"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Ograniczenia mają zapobiegać wykorzystaniu wiedzy i pozycji maklera. Gdy nie wpływa on na bieżące decyzje, takie ryzyko nie powstaje.",
+  "podstawa": "§ 35 Zasad Etyki Zawodowej Maklerów i Doradców",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-015",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Kodeks Dobrej Praktyki Domów Maklerskich",
+  "typ": "teoria",
+  "tresc": "Kto jest związany Kodeksem Dobrej Praktyki Domów Maklerskich?",
+  "odpowiedzi": {
+   "A": "Członkowie Zwyczajni Związku Maklerów i Doradców",
+   "B": "wszystkie banki krajowe",
+   "C": "członkowie Izby Domów Maklerskich",
+   "D": "wszyscy emitenci notowani na giełdzie"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Kodeks jest dokumentem Izby Domów Maklerskich, więc wiąże jej członków i ich pracowników. Członków Związku Maklerów i Doradców dotyczą osobne Zasady Etyki Zawodowej.",
+  "podstawa": "art. 1 Kodeksu Dobrej Praktyki Domów Maklerskich",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-016",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Kodeks Dobrej Praktyki Domów Maklerskich",
+  "typ": "teoria",
+  "tresc": "Po zawarciu umowy ujawnił się konflikt interesów między domem maklerskim a klientem. Co powinien zrobić dom maklerski?",
+  "odpowiedzi": {
+   "A": "zawiadomić klienta i wstrzymać usługę do czasu jego wyraźnej zgody",
+   "B": "zawiadomić KNF i świadczyć usługę bez zmian",
+   "C": "kontynuować usługę, jeżeli klient nie zgłosi sprzeciwu w ciągu 7 dni",
+   "D": "rozwiązać umowę bez informowania o przyczynie"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Informacja musi być niezwłoczna, a do dalszego świadczenia usługi potrzebna jest wyraźna zgoda. Milczenie klienta jej nie zastępuje.",
+  "podstawa": "art. 11 Kodeksu Dobrej Praktyki Domów Maklerskich",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-017",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Kodeks Dobrej Praktyki Domów Maklerskich",
+  "typ": "teoria",
+  "tresc": "Klient złożył pisemną reklamację, która jest oczywiście bezzasadna. Co powinien zrobić dom maklerski?",
+  "odpowiedzi": {
+   "A": "przekazać ją do rozpatrzenia Sądowi Izby",
+   "B": "odpowiedzieć tylko wtedy, gdy klient ponowi reklamację",
+   "C": "pozostawić ją bez odpowiedzi",
+   "D": "odpowiedzieć na nią w terminie przewidzianym w regulaminie"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Obowiązek odpowiedzi obejmuje każdą pisemną reklamację, niezależnie od jej zasadności.",
+  "podstawa": "art. 18 Kodeksu Dobrej Praktyki Domów Maklerskich",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-018",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Kodeks Dobrej Praktyki Domów Maklerskich",
+  "typ": "teoria",
+  "tresc": "Której kary Komisja Etyki Izby Domów Maklerskich nie może nałożyć na członka Izby?",
+  "odpowiedzi": {
+   "A": "usunięcia z Izby",
+   "B": "zawieszenia członkostwa na okres do 6 miesięcy",
+   "C": "ogłoszenia uchwały w dzienniku ogólnopolskim",
+   "D": "cofnięcia zezwolenia na prowadzenie działalności maklerskiej"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Zezwolenie cofa wyłącznie KNF. Komisja Etyki może stosować kary środowiskowe, od upomnienia po usunięcie z Izby.",
+  "podstawa": "art. 37 Kodeksu Dobrej Praktyki Domów Maklerskich",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-019",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Kodeks Dobrej Praktyki Domów Maklerskich",
+  "typ": "teoria",
+  "tresc": "Do kogo przysługuje odwołanie od uchwały Komisji Etyki w sprawie naruszenia Kodeksu?",
+  "odpowiedzi": {
+   "A": "do Sądu Izby Domów Maklerskich",
+   "B": "do sądu administracyjnego",
+   "C": "do Związku Maklerów i Doradców",
+   "D": "do Komisji Nadzoru Finansowego"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Postępowanie toczy się wewnątrz samorządu gospodarczego. W pierwszej kolejności rozstrzyga Komisja Etyki, a odwołanie rozpatruje Sąd Izby.",
+  "podstawa": "art. 37 Kodeksu Dobrej Praktyki Domów Maklerskich",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-020",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "teoria",
+  "tresc": "Które organy są organami informacji finansowej?",
+  "odpowiedzi": {
+   "A": "KNF i Prezes NBP",
+   "B": "minister właściwy do spraw finansów publicznych i Generalny Inspektor Informacji Finansowej",
+   "C": "minister sprawiedliwości i KNF",
+   "D": "Generalny Inspektor Informacji Finansowej i Prokurator Generalny"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Naczelnym organem jest minister właściwy do spraw finansów publicznych, a drugim Generalny Inspektor. KNF i Prezes NBP mają tylko zadania kontrolne wobec określonych podmiotów.",
+  "podstawa": "art. 10 ust. 1 ustawy o przeciwdziałaniu praniu pieniędzy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-021",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "teoria",
+  "tresc": "Kto powołuje Generalnego Inspektora Informacji Finansowej?",
+  "odpowiedzi": {
+   "A": "Sejm za zgodą Senatu",
+   "B": "Prezes Rady Ministrów na wniosek ministra właściwego do spraw finansów publicznych",
+   "C": "minister właściwy do spraw finansów publicznych samodzielnie",
+   "D": "Przewodniczący KNF"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Powołanie i odwołanie należą do Prezesa Rady Ministrów, a wniosek składa minister właściwy do spraw finansów publicznych.",
+  "podstawa": "art. 10 ust. 2 ustawy o przeciwdziałaniu praniu pieniędzy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-022",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "teoria",
+  "tresc": "Klient otwiera rachunek maklerski i zapowiada wpłatę równowartości 500 euro. Czy dom maklerski musi zastosować środki bezpieczeństwa finansowego?",
+  "odpowiedzi": {
+   "A": "tak, ponieważ nawiązuje stosunki gospodarcze",
+   "B": "tylko wtedy, gdy wpłata nastąpi w gotówce",
+   "C": "nie, ponieważ kwota nie przekracza 1 000 euro",
+   "D": "nie, ponieważ kwota jest niższa niż 15 000 euro"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Przy nawiązywaniu stosunków gospodarczych nie ma progu kwotowego. Progi 1 000 i 15 000 euro dotyczą transakcji okazjonalnych.",
+  "podstawa": "art. 35 ust. 1 pkt 1 ustawy o przeciwdziałaniu praniu pieniędzy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-023",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "teoria",
+  "tresc": "Kto jest beneficjentem rzeczywistym spółki z o.o., której 60% udziałów ma spółka X, a jedynym wspólnikiem spółki X jest pani Anna?",
+  "odpowiedzi": {
+   "A": "spółka z o.o., ponieważ sama jest klientem",
+   "B": "zarząd spółki z o.o. jako organ",
+   "C": "pani Anna",
+   "D": "spółka X"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Beneficjentem rzeczywistym jest zawsze osoba fizyczna. Pani Anna kontroluje spółkę X, która ma ponad 25% udziałów, więc pośrednio kontroluje klienta.",
+  "podstawa": "art. 2 ust. 2 pkt 1 ustawy o przeciwdziałaniu praniu pieniędzy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-024",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "teoria",
+  "tresc": "W jakim terminie przekazuje się informację o przyjęciu wpłaty gotówkowej przekraczającej równowartość 15 000 euro?",
+  "odpowiedzi": {
+   "A": "w ciągu 24 godzin od przyjęcia wpłaty",
+   "B": "w ciągu 2 dni roboczych od przyjęcia wpłaty",
+   "C": "do końca miesiąca następującego po wpłacie",
+   "D": "w ciągu 7 dni od przyjęcia wpłaty"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Informacje o transakcjach ponadprogowych przekazuje się w ciągu 7 dni. Termin 2 dni roboczych dotyczy zawiadomienia o podejrzeniu.",
+  "podstawa": "art. 72 ust. 1 i 5 ustawy o przeciwdziałaniu praniu pieniędzy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-025",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "teoria",
+  "tresc": "Jak długo najwyżej dom maklerski nie przeprowadza podejrzanej transakcji, czekając na żądanie lub zwolnienie ze strony GIIF?",
+  "odpowiedzi": {
+   "A": "24 godziny od potwierdzenia przyjęcia zawiadomienia",
+   "B": "96 godzin od wysłania zawiadomienia",
+   "C": "48 godzin od złożenia zlecenia",
+   "D": "7 dni od powzięcia podejrzenia"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Zanim GIIF zareaguje, transakcję wstrzymuje się najwyżej na 24 godziny. Dopiero jego żądanie pozwala na wstrzymanie lub blokadę do 96 godzin.",
+  "podstawa": "art. 86 ust. 4-5 ustawy o przeciwdziałaniu praniu pieniędzy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-026",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "teoria",
+  "tresc": "Kto może wstrzymać transakcję lub zablokować rachunek na okres do 6 miesięcy?",
+  "odpowiedzi": {
+   "A": "zarząd domu maklerskiego",
+   "B": "Generalny Inspektor Informacji Finansowej",
+   "C": "KNF",
+   "D": "prokurator"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "GIIF może żądać wstrzymania lub blokady tylko na 96 godzin. Dłuższą blokadę, do 6 miesięcy, zarządza postanowieniem prokurator.",
+  "podstawa": "art. 86 ust. 9 ustawy o przeciwdziałaniu praniu pieniędzy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-027",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "teoria",
+  "tresc": "Dom maklerski ma uzasadnione podejrzenie, że środki klienta pochodzą z oszustwa, które nie jest praniem pieniędzy ani finansowaniem terroryzmu. Kogo zawiadamia na podstawie art. 89 ustawy?",
+  "odpowiedzi": {
+   "A": "Izbę Domów Maklerskich",
+   "B": "syndyka masy upadłości klienta",
+   "C": "Prezesa NBP",
+   "D": "właściwego prokuratora"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Gdy podejrzenie dotyczy innego przestępstwa niż pranie pieniędzy lub finansowanie terroryzmu, adresatem zawiadomienia jest prokurator. Transakcji nie przeprowadza się wtedy do 96 godzin.",
+  "podstawa": "art. 89 ust. 1 i 3 ustawy o przeciwdziałaniu praniu pieniędzy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-028",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "teoria",
+  "tresc": "Klient pyta maklera, czy dom maklerski zgłosił go do GIIF w związku z podejrzeniem. GIIF nie przekazał żadnego żądania. Co może zrobić makler?",
+  "odpowiedzi": {
+   "A": "musi poinformować klienta w ciągu 7 dni",
+   "B": "może ujawnić treść zawiadomienia, jeżeli klient działa przez adwokata",
+   "C": "nie może ujawnić faktu zawiadomienia",
+   "D": "może potwierdzić zawiadomienie, jeżeli klient złoży wniosek na piśmie"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Fakt przekazania informacji i prowadzenia analizy jest tajemnicą. Na wniosek klienta można poinformować tylko o żądaniu wstrzymania lub blokady, jeżeli GIIF je przekazał.",
+  "podstawa": "art. 54 ust. 1 i art. 86 ust. 12 ustawy o przeciwdziałaniu praniu pieniędzy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-029",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "teoria",
+  "tresc": "Jak długo instytucja obowiązana przechowuje dokumenty zebrane przy identyfikacji klienta?",
+  "odpowiedzi": {
+   "A": "10 lat od zakończenia stosunków gospodarczych",
+   "B": "5 lat od otwarcia rachunku",
+   "C": "5 lat od zakończenia stosunków gospodarczych",
+   "D": "3 lata od ostatniej transakcji"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Okres liczy się od końca relacji, a nie od jej początku. GIIF może zażądać dalszego przechowywania przez najwyżej 5 kolejnych lat.",
+  "podstawa": "art. 49 ust. 1 i 3 ustawy o przeciwdziałaniu praniu pieniędzy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-030",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "teoria",
+  "tresc": "Co jest wymagane przy nawiązaniu relacji z osobą zajmującą eksponowane stanowisko polityczne?",
+  "odpowiedzi": {
+   "A": "zezwolenie Generalnego Inspektora Informacji Finansowej",
+   "B": "zaświadczenie o niekaralności klienta",
+   "C": "zgoda KNF",
+   "D": "akceptacja kadry kierowniczej wyższego szczebla"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Oprócz akceptacji kadry kierowniczej trzeba ustalić źródło majątku i intensywniej monitorować relację. Zgoda organów państwowych nie jest potrzebna.",
+  "podstawa": "art. 46 ust. 2 ustawy o przeciwdziałaniu praniu pieniędzy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-031",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "teoria",
+  "tresc": "Kto kontroluje dom maklerski w zakresie przestrzegania przepisów o przeciwdziałaniu praniu pieniędzy?",
+  "odpowiedzi": {
+   "A": "Prezes NBP oraz naczelnik urzędu skarbowego",
+   "B": "wyłącznie KNF",
+   "C": "GIIF oraz KNF",
+   "D": "wyłącznie GIIF"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Kontrolę nad wszystkimi instytucjami obowiązanymi sprawuje GIIF, a nad podmiotami przez siebie nadzorowanymi także KNF. Prezes NBP kontroluje kantory.",
+  "podstawa": "art. 130 ustawy o przeciwdziałaniu praniu pieniędzy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ }
+]

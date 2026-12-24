@@ -1,0 +1,800 @@
+[
+ {
+  "id": "instrumenty-pochodne-001",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Podstawy instrumentów pochodnych",
+  "typ": "teoria",
+  "tresc": "Eksporter otrzyma za 3 miesiące 1 mln euro. Aby zabezpieczyć się przed umocnieniem złotego, powinien:",
+  "odpowiedzi": {
+   "A": "kupić opcje call na EUR/PLN",
+   "B": "wystawić opcje put na EUR/PLN",
+   "C": "kupić kontrakty terminowe na EUR/PLN",
+   "D": "sprzedać kontrakty terminowe na EUR/PLN"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Eksporter ma przyszłą długą pozycję w euro, więc zajmuje pozycję krótką w kontrakcie. Alternatywą byłoby kupno opcji put.",
+  "podstawa": "Zakres KNF 7.1.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-002",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Podstawy instrumentów pochodnych",
+  "typ": "teoria",
+  "tresc": "Kontrakt terminowy na akcję bez dywidendy jest notowany powyżej ceny teoretycznej. Arbitrażysta powinien:",
+  "odpowiedzi": {
+   "A": "sprzedać krótko akcję, ulokować środki i kupić kontrakt",
+   "B": "kupić akcję i kupić kontrakt",
+   "C": "sprzedać krótko akcję i sprzedać kontrakt",
+   "D": "pożyczyć środki, kupić akcję i sprzedać kontrakt"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "To strategia cash-and-carry: sprzedajemy to, co za drogie, i kupujemy tańszy odpowiednik.",
+  "podstawa": "Zakres KNF 7.1.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-003",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Podstawy instrumentów pochodnych",
+  "typ": "obliczenia",
+  "tresc": "Inwestor sprzedał krótko 200 akcji po 75 zł, a odkupił je po 81 zł. W czasie trwania pozycji spółka wypłaciła 2 zł dywidendy na akcję. Wynik (bez innych kosztów) wynosi:",
+  "odpowiedzi": {
+   "A": "−1 200 zł",
+   "B": "+1 200 zł",
+   "C": "−800 zł",
+   "D": "−1 600 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$(75-81)\\cdot200-2\\cdot200=-1\\,600$ zł. Równowartość dywidendy oddaje się pożyczkodawcy akcji.",
+  "podstawa": "Zakres KNF 7.1.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-004",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "typ": "obliczenia",
+  "tresc": "Inwestor zajął krótką pozycję w 4 kontraktach terminowych na WIG20 po 3 150 pkt i zamknął ją po 3 098 pkt. Bez kosztów jego wynik to:",
+  "odpowiedzi": {
+   "A": "+2 080 zł",
+   "B": "+1 040 zł",
+   "C": "+4 160 zł",
+   "D": "−4 160 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$(3\\,150-3\\,098)\\cdot20\\cdot4=4\\,160$ zł. Kwota 2 080 zł powstaje przy błędnym mnożniku 10 zł.",
+  "podstawa": "Zakres KNF 7.2; standard kontraktu na WIG20",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-005",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "typ": "obliczenia",
+  "tresc": "Inwestor kupił 1 kontrakt na WIG20 po 2 900 pkt. Depozyt wstępny wynosi 5 800 zł, a minimalny 4 600 zł. Kurs rozliczeniowy spadł do 2 830 pkt. Inwestor musi dopłacić:",
+  "odpowiedzi": {
+   "A": "1 400 zł",
+   "B": "700 zł",
+   "C": "0 zł",
+   "D": "200 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Strata: $70\\cdot20=1\\,400$ zł, saldo 4 400 zł, poniżej 4 600 zł. Depozyt uzupełnia się do poziomu wstępnego, czyli o 1 400 zł. Kwota 200 zł uzupełniałaby tylko do minimum.",
+  "podstawa": "Zakres KNF 7.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-006",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "typ": "teoria",
+  "tresc": "Która cecha odróżnia kontrakt forward od futures?",
+  "odpowiedzi": {
+   "A": "indywidualnie uzgadniane warunki i brak obowiązkowego codziennego rozliczania na giełdzie",
+   "B": "obowiązek wykonania ciążący tylko na jednej stronie",
+   "C": "możliwość zajęcia wyłącznie pozycji długiej",
+   "D": "gwarancja rozliczenia udzielana zawsze przez izbę rozliczeniową"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Forward jest umową dwustronną poza giełdą. Zobowiązuje obie strony, tak jak futures.",
+  "podstawa": "Zakres KNF 7.2.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-007",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "typ": "teoria",
+  "tresc": "Kontrakty terminowe na WIG20 notowane na GPW wygasają:",
+  "odpowiedzi": {
+   "A": "w ostatni dzień roboczy miesiąca wykonania",
+   "B": "w trzeci piątek miesiąca wykonania",
+   "C": "w drugą środę miesiąca wykonania",
+   "D": "pierwszego dnia miesiąca następującego po miesiącu wykonania"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Jeżeli w trzeci piątek nie ma sesji, wygaśnięcie przypada na ostatnią sesję przed nim.",
+  "podstawa": "Standard kontraktów terminowych na WIG20 (GPW WATS)",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-008",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "typ": "teoria",
+  "tresc": "Liczba otwartych pozycji (LOP) wzrośnie, gdy:",
+  "odpowiedzi": {
+   "A": "jedna strona otwiera pozycję, a druga zamyka",
+   "B": "obie strony transakcji zamykają pozycje",
+   "C": "wzrośnie kurs kontraktu bez zawarcia transakcji",
+   "D": "obie strony transakcji otwierają nowe pozycje"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Gdy jedna strona otwiera, a druga zamyka, kontrakt tylko zmienia właściciela i LOP się nie zmienia.",
+  "podstawa": "Zakres KNF 7.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-009",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "typ": "obliczenia",
+  "tresc": "Indeks wynosi 2 500 pkt, stopa wolna od ryzyka 6%, stopa dywidendy 3%, a do wygaśnięcia pozostało 73 dni (rok = 365 dni, kapitalizacja prosta). Teoretyczna wartość kontraktu to:",
+  "odpowiedzi": {
+   "A": "2 530,00 pkt",
+   "B": "2 545,00 pkt",
+   "C": "2 485,00 pkt",
+   "D": "2 515,00 pkt"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$2\\,500\\,(1+(0{,}06-0{,}03)\\cdot0{,}2)=2\\,515$. Wynik 2 530 pomija dywidendę, a 2 545 ją dodaje.",
+  "podstawa": "Zakres KNF 7.2.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-010",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "typ": "obliczenia",
+  "tresc": "Kurs USD/PLN wynosi 3,60. Roczna stopa w złotych to 5%, a w dolarach 3%. Teoretyczny roczny kurs terminowy wynosi:",
+  "odpowiedzi": {
+   "A": "3,5314",
+   "B": "3,6699",
+   "C": "3,7800",
+   "D": "3,8880"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$3{,}60\\cdot\\frac{1{,}05}{1{,}03}$. Waluta o wyższej stopie jest w kontrakcie terminowym słabsza.",
+  "podstawa": "Zakres KNF 7.2.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-011",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "typ": "obliczenia",
+  "tresc": "Portfel akcji o wartości 6 mln zł ma betę 0,9. Kurs kontraktu na WIG20 wynosi 3 000 pkt. Aby całkowicie zabezpieczyć portfel przed ryzykiem rynkowym, trzeba:",
+  "odpowiedzi": {
+   "A": "sprzedać 180 kontraktów",
+   "B": "sprzedać 100 kontraktów",
+   "C": "kupić 90 kontraktów",
+   "D": "sprzedać 90 kontraktów"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$0{,}9\\cdot6\\,000\\,000/(3\\,000\\cdot20)=90$. Wynik 100 pomija betę, a 180 używa mnożnika 10 zł.",
+  "podstawa": "Zakres KNF 7.1.2, 8.6.7",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-012",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "typ": "teoria",
+  "tresc": "Wzrost oczekiwanych dywidend spółek z indeksu (przy niezmienionym poziomie indeksu) spowoduje, że teoretyczna cena kontraktu na ten indeks:",
+  "odpowiedzi": {
+   "A": "wzrośnie",
+   "B": "wzrośnie tylko w kontraktach o dalszym terminie",
+   "C": "nie zmieni się",
+   "D": "spadnie"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Posiadacz kontraktu nie otrzymuje dywidend, więc im są wyższe, tym mniej jest wart kontrakt względem indeksu.",
+  "podstawa": "Zakres KNF 7.2.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-013",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "typ": "obliczenia",
+  "tresc": "Odchylenie standardowe zmian ceny zabezpieczanego aktywa wynosi 5%, a kontraktu 4%. Współczynnik korelacji to 0,8. Optymalny współczynnik zabezpieczenia wynosi:",
+  "odpowiedzi": {
+   "A": "0,64",
+   "B": "1,00",
+   "C": "0,80",
+   "D": "1,25"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$h^*=0{,}8\\cdot5/4=1$.",
+  "podstawa": "Zakres KNF 7.1.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-014",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Opcje",
+  "typ": "obliczenia",
+  "tresc": "Inwestor kupił 2 opcje put na WIG20 z kursem wykonania 3 000 pkt, płacąc po 48 pkt. Kurs rozliczeniowy wyniósł 2 910 pkt. Wynik inwestora to:",
+  "odpowiedzi": {
+   "A": "+840 zł",
+   "B": "−960 zł",
+   "C": "+1 800 zł",
+   "D": "+1 680 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$(3\\,000-2\\,910-48)\\cdot10\\cdot2=840$ zł. Kwota 1 800 zł pomija premię, a 1 680 zł używa mnożnika 20 zł.",
+  "podstawa": "Zakres KNF 7.3; standard opcji na WIG20",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-015",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Opcje",
+  "typ": "obliczenia",
+  "tresc": "Akcja kosztuje 85 zł. Opcja call z ceną wykonania 80 zł ma premię 7,20 zł. Wartość wewnętrzna i czasowa wynoszą odpowiednio:",
+  "odpowiedzi": {
+   "A": "7,20 zł i 0,00 zł",
+   "B": "5,00 zł i 2,20 zł",
+   "C": "2,20 zł i 5,00 zł",
+   "D": "0,00 zł i 7,20 zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Wewnętrzna: $85-80=5$ zł. Reszta premii to wartość czasowa.",
+  "podstawa": "Zakres KNF 7.3.3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-016",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Opcje",
+  "typ": "teoria",
+  "tresc": "Wzrost zmienności ceny instrumentu bazowego, przy innych czynnikach bez zmian, powoduje:",
+  "odpowiedzi": {
+   "A": "wzrost wartości opcji call i put",
+   "B": "spadek wartości call i put",
+   "C": "spadek wartości call i wzrost wartości put",
+   "D": "wzrost wartości call i spadek wartości put"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Nabywca korzysta z dużych ruchów w korzystną stronę, a jego strata jest ograniczona do premii.",
+  "podstawa": "Zakres KNF 7.3.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-017",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Opcje",
+  "typ": "teoria",
+  "tresc": "Nieograniczoną potencjalną stratę ma:",
+  "odpowiedzi": {
+   "A": "nabywca opcji put",
+   "B": "wystawca opcji put",
+   "C": "wystawca niezabezpieczonej opcji call",
+   "D": "nabywca opcji call"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Cena instrumentu może rosnąć bez granic. Strata wystawcy put jest ograniczona, bo cena nie spadnie poniżej zera.",
+  "podstawa": "Zakres KNF 7.3.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-018",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Opcje",
+  "typ": "teoria",
+  "tresc": "Opcje na WIG20 notowane na GPW mają:",
+  "odpowiedzi": {
+   "A": "styl amerykański i mnożnik 20 zł",
+   "B": "styl amerykański i mnożnik 10 zł",
+   "C": "styl europejski i mnożnik 20 zł",
+   "D": "styl europejski i mnożnik 10 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Mnożnik 20 zł dotyczy kontraktów terminowych na WIG20.",
+  "podstawa": "Standard opcji na WIG20 (GPW WATS)",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-019",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "teoria",
+  "tresc": "Inwestor kupił opcję put z ceną wykonania 110 zł i wystawił opcję put z ceną wykonania 100 zł na tę samą akcję i termin. Utworzył:",
+  "odpowiedzi": {
+   "A": "bear put spread",
+   "B": "long strangle",
+   "C": "long straddle",
+   "D": "bull put spread"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Kupno wyższej ceny wykonania i sprzedaż niższej to zawsze spread niedźwiedzia.",
+  "podstawa": "Zakres KNF 7.3.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-020",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "obliczenia",
+  "tresc": "Inwestor kupił call z $K=200$ zł za 12 zł i wystawił call z $K=220$ zł za 5 zł. Maksymalny zysk i próg rentowności wynoszą:",
+  "odpowiedzi": {
+   "A": "20 zł i 207 zł",
+   "B": "13 zł i 207 zł",
+   "C": "7 zł i 213 zł",
+   "D": "13 zł i 212 zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Koszt netto 7 zł. Zysk: $20-7=13$ zł. Próg: $200+7=207$ zł.",
+  "podstawa": "Zakres KNF 7.3.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-021",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "obliczenia",
+  "tresc": "Inwestor zbudował long strangle: put $K=90$ zł za 3 zł i call $K=110$ zł za 4 zł. Zysk osiągnie, gdy cena w dniu wygaśnięcia będzie:",
+  "odpowiedzi": {
+   "A": "między 83 zł a 117 zł",
+   "B": "niższa niż 83 zł lub wyższa niż 117 zł",
+   "C": "niższa niż 90 zł lub wyższa niż 110 zł",
+   "D": "niższa niż 87 zł lub wyższa niż 114 zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Łączna premia to 7 zł, więc progi to $90-7$ i $110+7$. Każda opcja musi pokryć koszt obu.",
+  "podstawa": "Zakres KNF 7.3.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-022",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "teoria",
+  "tresc": "Posiadanie akcji i jednoczesne kupno opcji put na tę akcję ma profil wypłaty taki jak:",
+  "odpowiedzi": {
+   "A": "długa pozycja w kontrakcie terminowym",
+   "B": "krótka pozycja w opcji call",
+   "C": "długa pozycja w opcji call",
+   "D": "krótka pozycja w opcji put"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Z parytetu: $S+p=c+Ke^{-rT}$. Strata jest ograniczona, a zysk nieograniczony.",
+  "podstawa": "Zakres KNF 7.3.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-023",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "obliczenia",
+  "tresc": "Akcję kupiono po 48 zł i wystawiono na nią opcję call z $K=52$ zł za 2,50 zł. Maksymalny zysk na akcję w dniu wygaśnięcia wynosi:",
+  "odpowiedzi": {
+   "A": "2,50 zł",
+   "B": "nieograniczony",
+   "C": "4,00 zł",
+   "D": "6,50 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$52-48+2{,}50$. Powyżej 52 zł dalszy wzrost oddaje się nabywcy opcji.",
+  "podstawa": "Zakres KNF 7.3.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-024",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "teoria",
+  "tresc": "Inwestor oczekuje dużej zmiany kursu, ale uważa spadek za bardziej prawdopodobny niż wzrost. Najlepiej odpowiada temu:",
+  "odpowiedzi": {
+   "A": "long butterfly",
+   "B": "strap (2 long call i 1 long put)",
+   "C": "short straddle",
+   "D": "strip (1 long call i 2 long put)"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Strip zyskuje na dużym ruchu w obie strony, ale szybciej przy spadku.",
+  "podstawa": "Zakres KNF 7.3.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-025",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Modele wyceny opcji",
+  "typ": "obliczenia",
+  "tresc": "Europejska opcja put z $K=100$ zł i terminem rocznym kosztuje 6 zł, akcja bez dywidendy 98 zł, a stopa wolna od ryzyka wynosi 5% (kapitalizacja roczna). Opcja call o tych samych parametrach powinna kosztować:",
+  "odpowiedzi": {
+   "A": "8,00 zł",
+   "B": "3,24 zł",
+   "C": "4,00 zł",
+   "D": "8,76 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$c=p+S-K/(1+r)=6+98-95{,}24$. Wynik 4 zł pomija dyskontowanie ceny wykonania.",
+  "podstawa": "Zakres KNF 7.3.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-026",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Modele wyceny opcji",
+  "typ": "obliczenia",
+  "tresc": "Akcja kosztuje 40 zł. Za okres jej cena wyniesie 50 zł albo 34 zł. Stopa wolna od ryzyka za okres to 3%. Wartość opcji call z $K=42$ zł w modelu dwumianowym wynosi:",
+  "odpowiedzi": {
+   "A": "3,50 zł",
+   "B": "3,88 zł",
+   "C": "3,60 zł",
+   "D": "8,00 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$u=1{,}25$, $d=0{,}85$, $p=(1{,}03-0{,}85)/0{,}40=0{,}45$. Wartość: $0{,}45\\cdot8/1{,}03$. Wartość 3,60 zł pomija dyskonto, a 3,88 zł przyjmuje prawdopodobieństwo 50%.",
+  "podstawa": "Zakres KNF 7.3.6.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-027",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Modele wyceny opcji",
+  "typ": "teoria",
+  "tresc": "Który parametr **nie** występuje we wzorze Blacka-Scholesa-Mertona?",
+  "odpowiedzi": {
+   "A": "zmienność ceny akcji",
+   "B": "stopa wolna od ryzyka",
+   "C": "czas do wygaśnięcia",
+   "D": "oczekiwana stopa zwrotu z akcji"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Wycena opiera się na replikacji i argumencie neutralności względem ryzyka, więc oczekiwany zwrot akcji nie jest potrzebny.",
+  "podstawa": "Zakres KNF 7.3.6.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-028",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Modele wyceny opcji",
+  "typ": "obliczenia",
+  "tresc": "Gdy cena akcji wzrosła z 120 zł do 125 zł, premia opcji put spadła z 6,00 zł do 4,00 zł. Przybliżona delta tej opcji to:",
+  "odpowiedzi": {
+   "A": "−0,40",
+   "B": "0,40",
+   "C": "−2,50",
+   "D": "−0,60"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$(4-6)/(125-120)=-0{,}4$. Delta długiej pozycji w opcji put jest ujemna.",
+  "podstawa": "Zakres KNF 7.3.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-029",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Modele wyceny opcji",
+  "typ": "teoria",
+  "tresc": "Wrażliwość premii opcji na zmianę stopy wolnej od ryzyka mierzy:",
+  "odpowiedzi": {
+   "A": "rho",
+   "B": "theta",
+   "C": "vega",
+   "D": "gamma"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Vega dotyczy zmienności, theta upływu czasu, a gamma tempa zmiany delty.",
+  "podstawa": "Zakres KNF 7.3.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-030",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Modele wyceny opcji",
+  "typ": "obliczenia",
+  "tresc": "Dom maklerski wystawił opcje call na 10 000 akcji, a $N(d_1)=0{,}62$. Aby pozycja była neutralna względem delty, powinien:",
+  "odpowiedzi": {
+   "A": "kupić 10 000 akcji",
+   "B": "kupić 3 800 akcji",
+   "C": "sprzedać 6 200 akcji",
+   "D": "kupić 6 200 akcji"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Wystawca call ma deltę $-0{,}62\\cdot10\\,000$. Równoważy ją kupno 6 200 akcji.",
+  "podstawa": "Zakres KNF 7.3.2, 7.3.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-031",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Modele wyceny opcji",
+  "typ": "obliczenia",
+  "tresc": "Akcja kosztuje 100 zł. W każdym z dwóch okresów rośnie o 10% lub spada o 10%, a stopa za okres wynosi 2%. Europejska opcja call z $K=100$ zł jest warta:",
+  "odpowiedzi": {
+   "A": "7,56 zł",
+   "B": "5,05 zł",
+   "C": "7,27 zł",
+   "D": "12,11 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$p=0{,}6$. Wypłata powstaje tylko po dwóch wzrostach: $121-100=21$ zł. Wartość: $0{,}6^2\\cdot21/1{,}02^2$.",
+  "podstawa": "Zakres KNF 7.3.6.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-032",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Podstawy instrumentów pochodnych",
+  "typ": "teoria",
+  "tresc": "Przedsiębiorstwo ma kredyt o zmiennym oprocentowaniu i obawia się wzrostu stóp. Powinno zawrzeć swap procentowy, w którym:",
+  "odpowiedzi": {
+   "A": "płaci stopę stałą i otrzymuje zmienną",
+   "B": "płaci i otrzymuje stopę stałą",
+   "C": "płaci stopę zmienną i otrzymuje stałą",
+   "D": "sprzedaje cap"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Otrzymywana stopa zmienna pokrywa odsetki od kredytu, a zostaje koszt stały.",
+  "podstawa": "Zakres KNF 7.1.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-033",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Podstawy instrumentów pochodnych",
+  "typ": "teoria",
+  "tresc": "Zapis FRA 6x9 oznacza kontrakt na stopę:",
+  "odpowiedzi": {
+   "A": "sześciomiesięczną, dla okresu zaczynającego się za 9 miesięcy",
+   "B": "sześciomiesięczną, dla okresu zaczynającego się za 3 miesiące",
+   "C": "dziewięciomiesięczną, dla okresu zaczynającego się za 6 miesięcy",
+   "D": "trzymiesięczną, dla okresu zaczynającego się za 6 miesięcy"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Pierwsza liczba to początek, a druga koniec okresu odsetkowego.",
+  "podstawa": "Zakres KNF 7.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-034",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "teoria",
+  "tresc": "Inwestor oczekuje silnego wzrostu kursu i akceptuje duże ryzyko straty. Zysk bez górnej granicy da mu strategia:",
+  "odpowiedzi": {
+   "A": "long condor",
+   "B": "bull put spread",
+   "C": "bull call spread",
+   "D": "rotated bull spread"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "rotated bull spread zawiera kupioną opcję call bez ograniczenia z góry, ale i wystawioną opcję put. Pozostałe strategie mają zysk ograniczony.",
+  "podstawa": "Zakres KNF 7.3.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-035",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "teoria",
+  "tresc": "Strategia rotated bear spread składa się z następujących pozycji o tym samym terminie wygaśnięcia ($K_1<K_2$):",
+  "odpowiedzi": {
+   "A": "long put z ceną $K_2$ i short put z ceną $K_1$",
+   "B": "short call z ceną $K_1$ i long call z ceną $K_2$",
+   "C": "short put z ceną $K_1$ i long call z ceną $K_2$",
+   "D": "long put z ceną $K_1$ i short call z ceną $K_2$"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Pozycja zarabia na spadku bez ograniczenia między cenami. „short put z ceną $K_1$ i long call z ceną $K_2$” to rotated bull spread, a dwie pozostałe pary to zwykłe bear spready.",
+  "podstawa": "Zakres KNF 7.3.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-036",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "teoria",
+  "tresc": "Inwestor posiada long straddle z ceną wykonania $K_1$. Dodatkowo zajmuje short call z ceną $K_1$ oraz short call z ceną $K_2>K_1$. Terminy są takie same. Powstała pozycja to:",
+  "odpowiedzi": {
+   "A": "rotated bear spread",
+   "B": "long strangle",
+   "C": "covered call",
+   "D": "bear call spread"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Long call i short call z ceną $K_1$ się znoszą. Zostaje long put $K_1$ i short call $K_2$.",
+  "podstawa": "Zakres KNF 7.3.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-037",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "teoria",
+  "tresc": "Inwestor posiada synthetic long forward z ceną $K_1$. Dodatkowo kupuje put z ceną $K_1$ i sprzedaje call z ceną $K_2>K_1$. Terminy są takie same. Powstała pozycja to:",
+  "odpowiedzi": {
+   "A": "bull call spread",
+   "B": "short strangle",
+   "C": "protective put",
+   "D": "bull put spread"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Synthetic long forward to long call i short put z ceną $K_1$. Kupiony put znosi wystawiony, więc zostaje long call $K_1$ i short call $K_2$.",
+  "podstawa": "Zakres KNF 7.3.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-038",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "teoria",
+  "tresc": "Rozważ stwierdzenia. I. Protective put ma profil zbliżony do long call; II. Covered call ma profil zbliżony do short put; III. Conversion zarabia tylko przy silnym wzroście ceny. Prawdziwe są stwierdzenia:",
+  "odpowiedzi": {
+   "A": "I, II, III",
+   "B": "I, II",
+   "C": "II, III",
+   "D": "I, III"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Conversion daje wynik niezależny od ceny instrumentu bazowego, dlatego stwierdzenie III jest fałszywe.",
+  "podstawa": "Zakres KNF 7.3.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-039",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "teoria",
+  "tresc": "Do strategii zarabiających na dużej zmianie ceny nie należy:",
+  "odpowiedzi": {
+   "A": "short strangle",
+   "B": "long straddle",
+   "C": "long strip",
+   "D": "short butterfly"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "short strangle to dwie wystawione opcje, więc zysk pojawia się tylko przy spokojnym rynku.",
+  "podstawa": "Zakres KNF 7.3.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-040",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "obliczenia",
+  "tresc": "Inwestor kupił call z ceną wykonania 50 zł za 6 zł i sprzedał dwie opcje call z ceną 60 zł po 2,50 zł. Górny próg rentowności tej strategii wynosi:",
+  "odpowiedzi": {
+   "A": "61 zł",
+   "B": "70 zł",
+   "C": "69 zł",
+   "D": "51 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Koszt netto to 1 zł, a zysk przy 60 zł wynosi 9 zł. Powyżej 60 zł wynik maleje o 1 zł na każdy 1 zł wzrostu: $60+9=69$ zł.",
+  "podstawa": "Zakres KNF 7.3.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-041",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Strategie opcyjne",
+  "typ": "obliczenia",
+  "tresc": "Rotated bull spread: wystawiony put z ceną 80 zł za 3 zł i kupiony call z ceną 100 zł za 4 zł. Wynik przy cenie końcowej 65 zł wynosi:",
+  "odpowiedzi": {
+   "A": "−14 zł",
+   "B": "−1 zł",
+   "C": "+14 zł",
+   "D": "−16 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Strata na opcji put to 15 zł, a koszt netto premii 1 zł, razem $-16$ zł.",
+  "podstawa": "Zakres KNF 7.3.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-042",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Modele wyceny opcji",
+  "typ": "teoria",
+  "tresc": "Uśmiech zmienności (volatility smile) oznacza, że zmienność implikowana:",
+  "odpowiedzi": {
+   "A": "zależy od ceny wykonania opcji",
+   "B": "zawsze równa się zmienności historycznej",
+   "C": "maleje do zera w dniu wystawienia opcji",
+   "D": "jest stała dla wszystkich opcji"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Model Blacka-Scholesa zakłada jedną stałą zmienność. Różne wartości dla różnych cen wykonania pokazują, że rynek nie spełnia tego założenia.",
+  "podstawa": "Zakres KNF 7.3.6.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ }
+]

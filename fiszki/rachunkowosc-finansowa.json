@@ -1,0 +1,554 @@
+[
+ {
+  "id": "f-rachunkowosc-finansowa-001",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Definicja **aktywów**?",
+  "tyl": "Kontrolowane zasoby o wiarygodnie określonej wartości, powstałe z przeszłych zdarzeń, które przyniosą korzyści ekonomiczne.",
+  "zrodlo": "art. 3 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-002",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Definicja **zobowiązań**?",
+  "tyl": "Wynikający z przeszłych zdarzeń obowiązek świadczeń o wiarygodnie określonej wartości.",
+  "zrodlo": "art. 3 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-003",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Czym są **rezerwy**?",
+  "tyl": "Zobowiązaniami, których **termin lub kwota nie są pewne**.",
+  "zrodlo": "art. 3 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-004",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Czemu równają się **aktywa netto**?",
+  "tyl": "**Kapitałowi własnemu** (aktywa minus zobowiązania).",
+  "zrodlo": "art. 3 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-005",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Jaki okres użyteczności mają **środki trwałe**?",
+  "tyl": "**Dłuższy niż rok**.",
+  "zrodlo": "art. 3 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-006",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Know-how: środek trwały czy wartość niematerialna i prawna?",
+  "tyl": "**Wartość niematerialna i prawna**.",
+  "zrodlo": "art. 3 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-007",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Środki trwałe **w budowie**: aktywa trwałe czy obrotowe?",
+  "tyl": "**Trwałe**.",
+  "zrodlo": "art. 3 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-008",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Zasada **memoriału**?",
+  "tyl": "Przychody i koszty ujmuje się w okresie, którego dotyczą, **niezależnie od zapłaty**.",
+  "zrodlo": "ustawa o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-009",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Zasada **współmierności**?",
+  "tyl": "Koszty przypisuje się do okresu przychodów, którym służą.",
+  "zrodlo": "ustawa o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-010",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Zasada **kontynuacji**: na jaki okres zakłada się dalsze działanie?",
+  "tyl": "Co najmniej **rok od dnia bilansowego**.",
+  "zrodlo": "ustawa o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-011",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Kto jest **kierownikiem jednostki** w spółce komandytowej?",
+  "tyl": "**Komplementariusze** prowadzący sprawy spółki.",
+  "zrodlo": "art. 3 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-012",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Od jakich przychodów osoby fizyczne i spółki cywilne muszą prowadzić księgi?",
+  "tyl": "Od **2 500 000 euro** za poprzedni rok.",
+  "zrodlo": "art. 2 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-013",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Kto ustala i aktualizuje **politykę rachunkowości**?",
+  "tyl": "**Kierownik jednostki**, w formie pisemnej.",
+  "zrodlo": "ustawa o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-014",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Od kiedy można zmienić zasady rachunkowości i gdzie trafia skutek?",
+  "tyl": "Od **pierwszego dnia roku obrotowego**. Skutek trafia na **kapitał własny**.",
+  "zrodlo": "ustawa o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-015",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Cztery cechy prawidłowych ksiąg?",
+  "tyl": "**Rzetelne, bezbłędne, sprawdzalne i bieżące**.",
+  "zrodlo": "art. 24 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-016",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "**Dziennik** a **księga główna**: jaki układ?",
+  "tyl": "Dziennik: **chronologiczny**. Księga główna: **systematyczny**, z podwójnym zapisem.",
+  "zrodlo": "ustawa o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-017",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "W ile dni **otwiera się** księgi?",
+  "tyl": "W **15 dni** od zdarzenia, np. początku roku obrotowego.",
+  "zrodlo": "art. 12 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-018",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "W jakim czasie **zamyka się** księgi?",
+  "tyl": "W **3 miesiące**, np. od końca roku obrotowego.",
+  "zrodlo": "art. 12 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-019",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Dowód **zewnętrzny własny**: co to jest?",
+  "tyl": "Dowód przekazany kontrahentowi **w oryginale**.",
+  "zrodlo": "art. 20 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-020",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Dowód **rozliczeniowy**: do czego służy?",
+  "tyl": "Ujmuje dokonane już zapisy według **nowych kryteriów klasyfikacyjnych**.",
+  "zrodlo": "art. 20 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-021",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Jak poprawia się błąd w dowodzie **zewnętrznym**?",
+  "tyl": "Tylko przez wysłanie dokumentu **korygującego**.",
+  "zrodlo": "art. 22 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-022",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Jaką metodą inwentaryzuje się środki na **rachunkach bankowych** i należności?",
+  "tyl": "Przez **potwierdzenie sald**.",
+  "zrodlo": "art. 26 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-023",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Jaką metodą inwentaryzuje się **zapasy i gotówkę**?",
+  "tyl": "Przez **spis z natury**.",
+  "zrodlo": "art. 26 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-024",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Jak często inwentaryzuje się środki trwałe na terenie **strzeżonym**?",
+  "tyl": "Raz na **4 lata**. Zapasy w strzeżonych składowiskach raz na 2 lata.",
+  "zrodlo": "art. 26 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-025",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Jak długo przechowuje się zatwierdzone sprawozdania roczne?",
+  "tyl": "Co najmniej **5 lat**.",
+  "zrodlo": "ustawa o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-026",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Kara za **nieprowadzenie ksiąg** lub nierzetelne dane?",
+  "tyl": "Grzywna lub więzienie do **2 lat**, albo obie kary łącznie.",
+  "zrodlo": "art. 77 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-027",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "przod": "Jak wycenia się **należności** na dzień bilansowy?",
+  "tyl": "W **kwocie wymaganej zapłaty**, z zachowaniem ostrożności.",
+  "zrodlo": "art. 28 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-028",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "przod": "Jak wycenia się **zobowiązania** na dzień bilansowy?",
+  "tyl": "W **kwocie wymagającej zapłaty**.",
+  "zrodlo": "art. 28 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-029",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "przod": "Jak wycenia się **rezerwy**?",
+  "tyl": "W **uzasadnionej, wiarygodnie oszacowanej wartości**.",
+  "zrodlo": "art. 28 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-030",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "przod": "Jak wycenia się **udziały (akcje) własne**?",
+  "tyl": "Według **ceny nabycia**.",
+  "zrodlo": "art. 28 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-031",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "przod": "Jak wycenia się **zapasy**?",
+  "tyl": "Cena nabycia lub koszt wytworzenia, **nie wyżej niż cena sprzedaży netto**.",
+  "zrodlo": "art. 28 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-032",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "przod": "Po jakim kursie wycenia się waluty **na dzień bilansowy**?",
+  "tyl": "Po **średnim kursie NBP** z tego dnia.",
+  "zrodlo": "art. 30 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-033",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "przod": "Przez ile lat odpisuje się wartość firmy, gdy nie da się oszacować okresu użyteczności?",
+  "tyl": "Najwyżej **5 lat**.",
+  "zrodlo": "ustawa o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-034",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "przod": "Ceny rosną: która metoda rozchodu daje najwyższy zysk?",
+  "tyl": "**FIFO**.",
+  "zrodlo": "teoria rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-035",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "przod": "Czego nie zalicza się do **kosztu wytworzenia**?",
+  "tyl": "Kosztów sprzedaży, ogólnego zarządu i niewykorzystanych mocy.",
+  "zrodlo": "art. 28 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-036",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "przod": "Jak wycenia się aktywa, gdy **nie ma kontynuacji** działalności?",
+  "tyl": "Po **cenach sprzedaży netto**, nie wyższych od cen nabycia po umorzeniu i odpisach.",
+  "zrodlo": "art. 29 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-037",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zagadnienia szczegółowe rachunkowości",
+  "przod": "Aktywo ma wartość bilansową **wyższą** od podatkowej. Aktywo czy rezerwa na podatek odroczony?",
+  "tyl": "**Rezerwa**.",
+  "zrodlo": "art. 37 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-038",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zagadnienia szczegółowe rachunkowości",
+  "przod": "Strata podatkowa do odliczenia: aktywo czy rezerwa na podatek odroczony?",
+  "tyl": "**Aktywo**.",
+  "zrodlo": "art. 37 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-039",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zagadnienia szczegółowe rachunkowości",
+  "przod": "Ile z siedmiu warunków trzeba spełnić, by leasing był **finansowy**?",
+  "tyl": "**Jeden**.",
+  "zrodlo": "art. 3 ust. 4 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-040",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zagadnienia szczegółowe rachunkowości",
+  "przod": "Leasing finansowy: jaki okres umowy i jaka suma opłat go wskazują?",
+  "tyl": "Co najmniej **3/4** okresu użyteczności albo opłaty zdyskontowane ponad **90%** wartości rynkowej.",
+  "zrodlo": "art. 3 ust. 4 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-041",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zagadnienia szczegółowe rachunkowości",
+  "przod": "Od jakiej długości usługa jest **kontraktem długoterminowym**?",
+  "tyl": "Powyżej **6 miesięcy**.",
+  "zrodlo": "art. 34a ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-042",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zagadnienia szczegółowe rachunkowości",
+  "przod": "Kiedy ujmuje się **przewidywaną stratę** na kontrakcie długoterminowym?",
+  "tyl": "**Od razu, w całości**.",
+  "zrodlo": "ustawa o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-043",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zagadnienia szczegółowe rachunkowości",
+  "przod": "Co dzieje się z **wartością firmy** według MSSF 3?",
+  "tyl": "Nie amortyzuje się jej. Co roku **testuje się** ją na utratę wartości.",
+  "zrodlo": "MSSF 3"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-044",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Sprawozdania finansowe",
+  "przod": "W jakim czasie **sporządza się** roczne sprawozdanie finansowe?",
+  "tyl": "W **3 miesiące** od dnia bilansowego.",
+  "zrodlo": "ustawa o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-045",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Sprawozdania finansowe",
+  "przod": "W jakim czasie **zatwierdza się** roczne sprawozdanie finansowe?",
+  "tyl": "W **6 miesięcy** od dnia bilansowego.",
+  "zrodlo": "ustawa o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-046",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Sprawozdania finansowe",
+  "przod": "W ile dni po zatwierdzeniu sprawozdanie trafia do rejestru sądowego?",
+  "tyl": "W **15 dni**.",
+  "zrodlo": "ustawa o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-047",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Sprawozdania finansowe",
+  "przod": "Czy **sprawozdanie z działalności** jest częścią sprawozdania finansowego?",
+  "tyl": "**Nie**.",
+  "zrodlo": "art. 45 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-048",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Sprawozdania finansowe",
+  "przod": "Które elementy sporządzają tylko jednostki objęte **badaniem**?",
+  "tyl": "Zestawienie zmian w kapitale własnym i rachunek przepływów pieniężnych.",
+  "zrodlo": "art. 45 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-049",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Sprawozdania finansowe",
+  "przod": "Wariant **porównawczy** a **kalkulacyjny**: jak układają koszty?",
+  "tyl": "Porównawczy według **rodzaju**, kalkulacyjny według **miejsca** powstania.",
+  "zrodlo": "ustawa o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-050",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Sprawozdania finansowe",
+  "przod": "Sprawozdanie **łączne** a **skonsolidowane**?",
+  "tyl": "Łączne: **oddziały** jednej jednostki. Skonsolidowane: **odrębne spółki** grupy.",
+  "zrodlo": "art. 51 i 55 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-051",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Konsolidacja",
+  "przod": "Jaką metodą konsoliduje się jednostkę **zależną**?",
+  "tyl": "**Pełną**: sumuje się 100% pozycji.",
+  "zrodlo": "art. 59 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-052",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Konsolidacja",
+  "przod": "Jaką metodą ujmuje się jednostkę **stowarzyszoną**?",
+  "tyl": "Metodą **praw własności**.",
+  "zrodlo": "art. 59 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-053",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Konsolidacja",
+  "przod": "Jaką metodą ujmuje się jednostkę **współzależną** według ustawy?",
+  "tyl": "**Proporcjonalną** lub praw własności. Według MSSF 11 wspólne przedsięwzięcia tylko prawami własności.",
+  "zrodlo": "art. 59 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-054",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Konsolidacja",
+  "przod": "Od ilu procent głosów zwykle zaczyna się **znaczący wpływ**?",
+  "tyl": "Od **20%**.",
+  "zrodlo": "ustawa o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-055",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Konsolidacja",
+  "przod": "O ile dzień bilansowy jednostki może wyprzedzać dzień bilansowy grupy?",
+  "tyl": "O najwyżej **3 miesiące**.",
+  "zrodlo": "ustawa o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-056",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Badanie i ogłaszanie sprawozdań",
+  "przod": "Kto wybiera **firmę audytorską**?",
+  "tyl": "**Organ zatwierdzający** sprawozdanie, chyba że przepisy, umowa lub statut stanowią inaczej. Nigdy kierownik jednostki.",
+  "zrodlo": "art. 66 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-057",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Badanie i ogłaszanie sprawozdań",
+  "przod": "Na ile lat najmniej zawiera się pierwszą umowę o badanie?",
+  "tyl": "Na **2 lata**.",
+  "zrodlo": "art. 66 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-058",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Badanie i ogłaszanie sprawozdań",
+  "przod": "Jakie są progi obowiązkowego badania (dwa z trzech)?",
+  "tyl": "**50** etatów, aktywa **3 125 000 euro**, przychody **6 250 000 euro**.",
+  "zrodlo": "art. 64 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-059",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Badanie i ogłaszanie sprawozdań",
+  "przod": "**Odmowa** wydania opinii a opinia **negatywna**?",
+  "tyl": "Odmowa: **brak dowodów**. Negatywna: istotne i rozległe **zniekształcenia**.",
+  "zrodlo": "standardy badania"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-060",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Badanie i ogłaszanie sprawozdań",
+  "przod": "Badanie a przegląd: jaki poziom pewności?",
+  "tyl": "Badanie **racjonalną**, przegląd **ograniczoną**.",
+  "zrodlo": "standardy badania"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-061",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Badanie i ogłaszanie sprawozdań",
+  "przod": "Jak długo jedna firma audytorska może badać jednostkę zainteresowania publicznego?",
+  "tyl": "**10 lat**, a kluczowy biegły rewident **5 lat**.",
+  "zrodlo": "przepisy o biegłych rewidentach"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-062",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Zasada **przewagi treści nad formą**?",
+  "tyl": "Zdarzenie ujmuje się zgodnie z jego **treścią ekonomiczną**.",
+  "zrodlo": "ustawa o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-063",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Dowód **zbiorczy**: do czego służy?",
+  "tyl": "Do **łącznego zapisu** wielu dowodów źródłowych.",
+  "zrodlo": "art. 20 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-064",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Czy spółka z o.o. stosuje ustawę o rachunkowości **bez względu na przychody**?",
+  "tyl": "**Tak**. Próg przychodów dotyczy m.in. osób fizycznych i spółek cywilnych.",
+  "zrodlo": "art. 2 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-065",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zasady rachunkowości i księgi",
+  "przod": "Ile trwa **rok obrotowy**?",
+  "tyl": "**12 kolejnych pełnych miesięcy** kalendarzowych. Nie musi być rokiem kalendarzowym.",
+  "zrodlo": "art. 3 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-066",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "przod": "Jak wycenia się **kapitały własne**?",
+  "tyl": "W **wartości nominalnej**.",
+  "zrodlo": "art. 28 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-067",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Wycena aktywów i pasywów",
+  "przod": "Gdzie trafia odpis aktualizujący wartość **zapasów**?",
+  "tyl": "Do **pozostałych kosztów operacyjnych**.",
+  "zrodlo": "ustawa o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-068",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zagadnienia szczegółowe rachunkowości",
+  "przod": "Pożar po dniu bilansowym: korekta sprawozdania czy informacja dodatkowa?",
+  "tyl": "Tylko **informacja dodatkowa**, bo stan powstał po dniu bilansowym.",
+  "zrodlo": "art. 54 ustawy o rachunkowości"
+ },
+ {
+  "id": "f-rachunkowosc-finansowa-069",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zagadnienia szczegółowe rachunkowości",
+  "przod": "Gdzie trafia korekta **istotnego błędu** z lat ubiegłych?",
+  "tyl": "Na **kapitał własny**, a nie do bieżącego wyniku.",
+  "zrodlo": "ustawa o rachunkowości"
+ }
+]
