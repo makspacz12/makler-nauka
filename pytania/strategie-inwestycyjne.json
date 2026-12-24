@@ -720,5 +720,233 @@
   "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
   "trudnosc": 3,
   "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-039",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Dywersyfikacja i teoria portfela",
+  "typ": "obliczenia",
+  "tresc": "Portfel składa się w 60% z akcji A (odchylenie 25%) i w 40% z akcji B (odchylenie 15%). Korelacja wynosi 0,2. Odchylenie standardowe portfela to:",
+  "odpowiedzi": {
+   "A": "21,00%",
+   "B": "17,23%",
+   "C": "16,16%",
+   "D": "16,70%"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$\\sqrt{15^2+6^2+2\\cdot15\\cdot6\\cdot0{,}2}$, gdzie 15 i 6 to iloczyny udziałów i odchyleń. Wynik 21,00% to średnia ważona, poprawna tylko przy korelacji 1. Wynik 16,70% gubi dwójkę przy członie mieszanym, a 16,16% pomija korelację.",
+  "podstawa": "Zakres KNF 8.2, ryzyko portfela",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-040",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Dywersyfikacja i teoria portfela",
+  "typ": "obliczenia",
+  "tresc": "Odchylenia standardowe akcji A i B wynoszą 30% i 20%, a korelacja 0,25. Udział akcji A w portfelu o minimalnej wariancji to:",
+  "odpowiedzi": {
+   "A": "40,00%",
+   "B": "75,00%",
+   "C": "30,77%",
+   "D": "25,00%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$w_A=\\frac{400-150}{900+400-300}$. W liczniku stoi wariancja drugiego składnika, a jej zamiana daje 75,00%, czyli udział akcji B. Wynik 40,00% jest właściwy dla korelacji −1, a 30,77% dla korelacji 0.",
+  "podstawa": "Zakres KNF 8.2, portfel minimalnej wariancji",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-041",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Dywersyfikacja i teoria portfela",
+  "typ": "obliczenia",
+  "tresc": "Dostępne są cztery portfele (oczekiwany zysk; odchylenie): A (9%; 14%), B (11%; 14%), C (11%; 18%), D (14%; 21%). W tym zestawie efektywne są portfele:",
+  "odpowiedzi": {
+   "A": "B i D",
+   "B": "tylko D",
+   "C": "tylko B",
+   "D": "B, C i D"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "B dominuje A (to samo ryzyko, wyższy zysk) i C (ten sam zysk, niższe ryzyko). D ma najwyższe ryzyko, ale nikt nie oferuje 14% przy mniejszym, więc nic go nie dominuje. Wysokie ryzyko samo nie czyni portfela nieefektywnym.",
+  "podstawa": "Zakres KNF 8.2, granica efektywna",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-042",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Dywersyfikacja i teoria portfela",
+  "typ": "teoria",
+  "tresc": "Dane są stwierdzenia: I. Dywersyfikacja obniża ryzyko także przy korelacji dodatniej, jeżeli jest mniejsza od 1; II. Odpowiednio duży portfel akcji nie ma żadnego ryzyka; III. Oczekiwana stopa zwrotu portfela jest średnią ważoną stóp jego składników; IV. Portfel o minimalnej wariancji jest optymalny dla każdego inwestora. Prawdziwe są stwierdzenia:",
+  "odpowiedzi": {
+   "A": "II, IV",
+   "B": "I, III, IV",
+   "C": "I, II, III",
+   "D": "I, III"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Po dywersyfikacji zostaje ryzyko systematyczne, więc portfel akcji nigdy nie jest wolny od ryzyka. Portfel minimalnej wariancji to tylko początek granicy efektywnej, a wybór punktu na niej zależy od awersji inwestora do ryzyka.",
+  "podstawa": "Zakres KNF 8.2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-043",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Dywersyfikacja i teoria portfela",
+  "typ": "obliczenia",
+  "tresc": "Portfel zawiera 16 akcji o równych udziałach. Średnia wariancja ich stóp zwrotu to 0,16, a średnia kowariancja 0,04. Odchylenie standardowe portfela wynosi:",
+  "odpowiedzi": {
+   "A": "10,00%",
+   "B": "40,00%",
+   "C": "20,00%",
+   "D": "21,79%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$\\sigma^2=0{,}16/16+(1-1/16)\\cdot0{,}04$. Wartość 20,00% to granica dla bardzo dużej liczby spółek, a 10,00% zakłada brak kowariancji. Wartość 40,00% to ryzyko pojedynczej akcji.",
+  "podstawa": "Zakres KNF 8.2, granice dywersyfikacji",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-044",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Dywersyfikacja i teoria portfela",
+  "typ": "teoria",
+  "tresc": "Które stwierdzenie o teorii portfela Markowitza (bez aktywa wolnego od ryzyka) **nie jest** prawdziwe?",
+  "odpowiedzi": {
+   "A": "Portfele efektywne można wyznaczyć programowaniem kwadratowym",
+   "B": "Awersja do ryzyka oznacza żądanie wyższego oczekiwanego zysku za większe ryzyko",
+   "C": "Portfel optymalny jest taki sam dla wszystkich inwestorów",
+   "D": "Granica efektywna zaczyna się w portfelu o minimalnej wariancji"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Portfel optymalny to punkt styczności granicy efektywnej z krzywą obojętności, a krzywe obojętności różnych inwestorów są różne. Wspólny portfel ryzykowny pojawia się dopiero po dodaniu aktywa wolnego od ryzyka.",
+  "podstawa": "Zakres KNF 8.2, portfel optymalny",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-045",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Dywersyfikacja i teoria portfela",
+  "typ": "obliczenia",
+  "tresc": "Portfel składa się po połowie z akcji o wariancjach stóp zwrotu 0,09 i 0,04. Kowariancja między nimi wynosi 0,015. Odchylenie standardowe portfela to:",
+  "odpowiedzi": {
+   "A": "20,00%",
+   "B": "4,00%",
+   "C": "19,04%",
+   "D": "25,00%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$\\sigma^2=0{,}25\\cdot0{,}09+0{,}25\\cdot0{,}04+2\\cdot0{,}25\\cdot0{,}015=0{,}04$. Wynik 4% to wariancja, z której zapomniano wyciągnąć pierwiastek. Wynik 25% to średnia odchyleń 30% i 20%, a 19,04% uwzględnia kowariancję tylko raz.",
+  "podstawa": "Zakres KNF 8.2, ryzyko portfela",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-046",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ryzyko i stopa zwrotu",
+  "typ": "obliczenia",
+  "tresc": "Stopy zwrotu akcji w czterech kolejnych latach wyniosły 8%, 14%, −4% i 10%. Odchylenie standardowe z próby to:",
+  "odpowiedzi": {
+   "A": "6,71%",
+   "B": "5,50%",
+   "C": "7,75%",
+   "D": "60,00%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Średnia to 7%, a suma kwadratów odchyleń $1+49+121+9=180$. Dla próby dzieli się przez $n-1=3$ i wyciąga pierwiastek. Wynik 6,71% dotyczy całej populacji, 60 to wariancja, a 5,50% to średnie odchylenie bezwzględne.",
+  "podstawa": "Zakres KNF 8.1, miary rozproszenia",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-047",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ryzyko i stopa zwrotu",
+  "typ": "obliczenia",
+  "tresc": "Kowariancja stóp zwrotu akcji i rynku wynosi 0,036. Odchylenie standardowe akcji to 30%, a rynku 20%. Beta akcji wynosi:",
+  "odpowiedzi": {
+   "A": "0,90",
+   "B": "0,60",
+   "C": "1,50",
+   "D": "0,18"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Kowariancję dzieli się przez wariancję rynku: $0{,}036/0{,}20^2$. Dzielenie przez samo odchylenie daje 0,18, dzielenie przez iloczyn obu odchyleń daje korelację 0,60, a 1,50 to iloraz odchyleń bez uwzględnienia korelacji.",
+  "podstawa": "Zakres KNF 8.1, beta",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-048",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ryzyko i stopa zwrotu",
+  "typ": "obliczenia",
+  "tresc": "Roczne stopy zwrotu funduszu mają rozkład normalny ze średnią 10% i odchyleniem standardowym 18%. Prawdopodobieństwo, że w danym roku stopa będzie niższa niż −8%, wynosi około:",
+  "odpowiedzi": {
+   "A": "16%",
+   "B": "5%",
+   "C": "68%",
+   "D": "32%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "−8% leży jedno odchylenie poniżej średniej. W tym przedziale po obu stronach mieści się 68% wyników, a pozostałe 32% dzieli się równo na dwa końce. Około 5% wyników leży poza dwoma odchyleniami.",
+  "podstawa": "Zakres KNF 8.1, rozkład normalny",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-049",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ryzyko i stopa zwrotu",
+  "typ": "teoria",
+  "tresc": "Jednodniowy VaR portfela przy poziomie ufności 95% wynosi 40 000 zł. Zakładamy niezależne dzienne stopy zwrotu o rozkładzie normalnym i średniej zero. Które stwierdzenie **nie jest** prawdziwe?",
+  "odpowiedzi": {
+   "A": "Czterodniowy VaR przy tym samym poziomie ufności to 80 000 zł",
+   "B": "Sama wartość VaR nie mówi, jak duża będzie strata po jej przekroczeniu",
+   "C": "Strata wyższa niż 40 000 zł zdarza się przeciętnie w 5 dniach na 100",
+   "D": "Dzienna strata portfela nie może przekroczyć 40 000 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "VaR wyznacza próg, a nie największą możliwą stratę. Dla czterech dni mnoży się przez $\\sqrt4=2$, a nie przez 4, stąd 80 000 zł. Przekroczenia zdarzają się średnio w 5% dni.",
+  "podstawa": "Zakres KNF 8.1, wartość zagrożona",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "strategie-inwestycyjne-050",
+  "dzial": "Strategie inwestycyjne",
+  "temat": "Ryzyko i stopa zwrotu",
+  "typ": "teoria",
+  "tresc": "Akcja K ma odchylenie standardowe 45% i betę 0,4, a akcja L odchylenie 25% i betę 1,2. Do dobrze zdywersyfikowanego portfela więcej ryzyka wnosi:",
+  "odpowiedzi": {
+   "A": "K, bo ma wyższe odchylenie standardowe",
+   "B": "K, bo niska beta oznacza wysokie ryzyko systematyczne",
+   "C": "żadna, bo dywersyfikacja usuwa całe ryzyko",
+   "D": "L, bo ma wyższą betę"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "W dużym portfelu ryzyko specyficzne się znosi, a zostaje systematyczne, które mierzy beta. Odchylenie standardowe mierzy ryzyko całkowite i liczy się wtedy, gdy akcja jest jedyną inwestycją. Niska beta oznacza małe, a nie duże ryzyko systematyczne.",
+  "podstawa": "Zakres KNF 8.1, ryzyko systematyczne i specyficzne",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
  }
 ]

@@ -796,5 +796,214 @@
   "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
   "trudnosc": 2,
   "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-043",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Podstawy instrumentów pochodnych",
+  "typ": "obliczenia",
+  "tresc": "Liczba otwartych pozycji (LOP) wynosi 120. Zawarto dwie transakcje: w jednej kupujący otworzył 15 długich pozycji, a sprzedający zamknął 15 długich, w kolejnej kupujący zamknął 8 krótkich pozycji, a sprzedający zamknął 8 długich. LOP wynosi teraz:",
+  "odpowiedzi": {
+   "A": "127",
+   "B": "112",
+   "C": "143",
+   "D": "104"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Gdy jedna strona otwiera pozycję, a druga zamyka, LOP się nie zmienia. Gdy obie zamykają, spada o liczbę kontraktów: $120-8$. Wynik 143 dodaje cały wolumen, 127 uznaje obrót 15 kontraktami za nowe pozycje, a 104 odejmuje zamykane pozycje obu stron osobno.",
+  "podstawa": "Zakres KNF 7.1, liczba otwartych pozycji",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-044",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Podstawy instrumentów pochodnych",
+  "typ": "obliczenia",
+  "tresc": "Inwestor zajął długą pozycję w kontrakcie wartym 80 000 zł i wpłacił 10 000 zł depozytu. Kurs kontraktu spadł o 14%. Strata inwestora wynosi:",
+  "odpowiedzi": {
+   "A": "11 200 zł, czyli 112% depozytu",
+   "B": "11 200 zł, czyli 14% depozytu",
+   "C": "10 000 zł, bo strata nie może przekroczyć depozytu",
+   "D": "1 400 zł, czyli 14% depozytu"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Zmiana dotyczy całej wartości kontraktu: $0{,}14\\cdot80\\,000=11\\,200$ zł, a dźwignia wynosi 8. Depozyt zabezpiecza rozliczenie i nie ogranicza straty, więc trzeba dopłacić. Do wpłaconej kwoty ogranicza stratę premia nabywcy opcji.",
+  "podstawa": "Zakres KNF 7.1, dźwignia finansowa",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-045",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Podstawy instrumentów pochodnych",
+  "typ": "teoria",
+  "tresc": "Fundusz ma akcje spółki, na którą nie ma kontraktów terminowych. Obawiając się spadku kursu, sprzedaje kontrakty na indeks WIG20, silnie skorelowany z tą spółką. Ta strategia to:",
+  "odpowiedzi": {
+   "A": "krótkie zabezpieczenie (short hedge), które jest zarazem cross hedge",
+   "B": "arbitraż reverse cash-and-carry",
+   "C": "spekulacja na spadek indeksu",
+   "D": "długie zabezpieczenie (long hedge), które jest zarazem cross hedge"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Nazwa pochodzi od pozycji w kontrakcie, a kontrakt sprzedano, więc jest to short hedge. Inny, ale podobny instrument bazowy oznacza cross hedge. Spekulacją byłaby ta sama sprzedaż bez posiadania akcji, a arbitraż wymaga wyniku znanego z góry.",
+  "podstawa": "Zakres KNF 7.1, rodzaje zabezpieczenia",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-046",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Podstawy instrumentów pochodnych",
+  "typ": "obliczenia",
+  "tresc": "Bank kwotuje bez spreadów kursy: EUR/USD 1,0800, USD/PLN 4,0000 i EUR/PLN 4,3500. Arbitraż trójkątny na kwotę 1 mln euro polega na:",
+  "odpowiedzi": {
+   "A": "kupnie euro przez dolary i sprzedaży euro na termin, z zyskiem 30 000 zł",
+   "B": "kupnie euro wprost za złote i sprzedaży euro przez dolary, z zyskiem 30 000 zł",
+   "C": "niczym, bo kursy są do siebie dopasowane i zysk wynosi zero",
+   "D": "kupnie euro przez dolary i sprzedaży euro wprost za złote, z zyskiem 30 000 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Kurs wynikający z dolara to $1{,}08\\cdot4{,}00=4{,}32$ zł, a euro kwotowane wprost kosztuje 4,35 zł. Kupuje się więc drogą pośrednią i sprzedaje wprost: $0{,}03\\cdot1\\,000\\,000$ zł. Kierunek odwrotny dałby stratę, a kontrakt terminowy nie jest potrzebny, bo wszystkie transakcje są natychmiastowe.",
+  "podstawa": "Zakres KNF 7.1, arbitraż",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-047",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Podstawy instrumentów pochodnych",
+  "typ": "teoria",
+  "tresc": "Które stwierdzenie o krótkiej sprzedaży akcji **nie jest** prawdziwe?",
+  "odpowiedzi": {
+   "A": "Zysk z ceny nie może przekroczyć kwoty uzyskanej ze sprzedaży",
+   "B": "Strata jest teoretycznie nieograniczona",
+   "C": "Przymusowe odkupywanie akcji przy szybkim wzroście kursu to short squeeze",
+   "D": "Krótko sprzedający otrzymuje dywidendę wypłaconą w czasie trwania pozycji"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Dywidendę od spółki dostaje nowy nabywca akcji, a krótko sprzedający musi zwrócić jej równowartość pożyczkodawcy. Zysk jest ograniczony, bo kurs nie spadnie poniżej zera, a wzrost kursu nie ma górnej granicy.",
+  "podstawa": "Zakres KNF 7.1, krótka sprzedaż",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-048",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "typ": "obliczenia",
+  "tresc": "Akcja kosztuje 120 zł i za 3 miesiące wypłaci 4 zł dywidendy. Stopa wolna od ryzyka z kapitalizacją ciągłą wynosi 5% rocznie. Teoretyczna cena forward na 6 miesięcy to:",
+  "odpowiedzi": {
+   "A": "123,04 zł",
+   "B": "118,99 zł",
+   "C": "127,09 zł",
+   "D": "116,00 zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$F=(120-4e^{-0{,}05\\cdot0{,}25})\\,e^{0{,}05\\cdot0{,}5}$. Posiadacz kontraktu nie dostaje dywidendy, więc cena musi być o nią niższa. Kwota 123,04 zł ją pomija, 127,09 zł dodaje zamiast odjąć, a 116 zł nie uwzględnia kosztu finansowania.",
+  "podstawa": "Zakres KNF 7.2, wycena kontraktów",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-049",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "typ": "obliczenia",
+  "tresc": "Inwestor ma długą pozycję w kontrakcie forward na akcję bez dywidendy z ceną dostawy 90 zł. Do wykonania zostało pół roku, akcja kosztuje 97 zł, a stopa z kapitalizacją ciągłą wynosi 4% rocznie. Wartość kontraktu dla inwestora to:",
+  "odpowiedzi": {
+   "A": "8,96 zł",
+   "B": "−8,78 zł",
+   "C": "8,78 zł",
+   "D": "7,00 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$V=S-Ke^{-rT}=97-90e^{-0{,}02}$. Kwota 7 zł nie dyskontuje ceny dostawy, a 8,96 zł to różnica cen terminowych, którą trzeba jeszcze zdyskontować, bo zostanie wypłacona za pół roku. Wartość ujemna należy do pozycji krótkiej.",
+  "podstawa": "Zakres KNF 7.2, wartość kontraktu forward",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-050",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "typ": "obliczenia",
+  "tresc": "Portfel akcji wart 5 mln zł ma betę 1,3. Zarządzający chce ją obniżyć do 0,5 kontraktami na WIG20 (mnożnik 20 zł), których kurs wynosi 2 500 pkt. Powinien:",
+  "odpowiedzi": {
+   "A": "kupić 80 kontraktów",
+   "B": "sprzedać 130 kontraktów",
+   "C": "sprzedać 1 600 kontraktów",
+   "D": "sprzedać 80 kontraktów"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$N=(0{,}5-1{,}3)\\cdot5\\,000\\,000/50\\,000=-80$, a minus oznacza sprzedaż. 130 kontraktów sprowadziłoby betę do zera, 1 600 wynika z pominięcia mnożnika, a kupno betę by zwiększyło.",
+  "podstawa": "Zakres KNF 7.2, zabezpieczanie portfela",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-051",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "typ": "obliczenia",
+  "tresc": "Firma kupi za 3 miesiące 120 000 litrów paliwa i zabezpiecza się kontraktami na podobny towar (1 000 litrów każdy). Odchylenie standardowe zmian ceny paliwa wynosi 4%, kontraktu 6%, a korelacja 0,9. Zakładając jednakowy poziom cen obu towarów, liczba kontraktów, która minimalizuje ryzyko, to:",
+  "odpowiedzi": {
+   "A": "80",
+   "B": "162",
+   "C": "120",
+   "D": "72"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$h=0{,}9\\cdot4/6=0{,}6$, więc $0{,}6\\cdot120=72$ kontrakty (kupno). W liczniku stoi odchylenie zabezpieczanej ceny, a jego odwrócenie daje 162. Wynik 80 pomija korelację, a 120 to proste dopasowanie ilości.",
+  "podstawa": "Zakres KNF 7.2, współczynnik zabezpieczenia",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-052",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "typ": "obliczenia",
+  "tresc": "Kurs EUR/PLN wynosi 4,20, roczna stopa procentowa 6% w złotych i 3% w euro, a kwotowany kurs terminowy na rok 4,40. Arbitraż pokrycia odsetek polega na tym, aby dziś:",
+  "odpowiedzi": {
+   "A": "pożyczyć euro, ulokować pieniądze w złotych i sprzedać euro na termin",
+   "B": "pożyczyć złote, ulokować pieniądze w euro i czekać na kurs za rok",
+   "C": "pożyczyć złote, ulokować pieniądze w euro i sprzedać euro na termin",
+   "D": "pożyczyć euro, ulokować pieniądze w złotych i kupić euro na termin"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Kurs teoretyczny to $4{,}20\\cdot1{,}06/1{,}03=$ 4,3223, więc euro na termin jest za drogie i trzeba je sprzedać, mając pokrycie w lokacie w euro. Pożyczka w euro byłaby właściwa przy zbyt tanim kontrakcie. Bez transakcji terminowej zostaje ryzyko kursowe, czyli spekulacja.",
+  "podstawa": "Zakres KNF 7.2, covered interest arbitrage",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-pochodne-053",
+  "dzial": "Analiza instrumentów pochodnych",
+  "temat": "Kontrakty futures i forward",
+  "typ": "teoria",
+  "tresc": "Dane są stwierdzenia o kontraktach na indeks akcji: I. W dniu wygaśnięcia cena kontraktu zbiega się z wartością indeksu; II. Kontrakt droższy od indeksu oznacza, że rynek prognozuje wzrost; III. Wyższe oczekiwane dywidendy obniżają teoretyczną cenę kontraktu; IV. Kontrakt tańszy od indeksu może być wyceniony prawidłowo. Prawdziwe są stwierdzenia:",
+  "odpowiedzi": {
+   "A": "I, III, IV",
+   "B": "II, IV",
+   "C": "I, III",
+   "D": "I, II, III"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Cena kontraktu wynika z kosztu finansowania i dywidend, a nie z prognozy. Contango przy stopie wyższej od stopy dywidendy jest normalne. Gdy dywidendy przewyższają koszt finansowania, kontrakt jest tańszy od indeksu bez okazji do arbitrażu.",
+  "podstawa": "Zakres KNF 7.2, contango i backwardation",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
  }
 ]

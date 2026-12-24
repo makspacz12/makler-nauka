@@ -267,8 +267,8 @@
   "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), dogrywka",
   "zrodlo": "KNF, egzamin 2022-03-27, pytanie 14",
   "trudnosc": 3,
-  "nieaktualne": false,
-  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+  "nieaktualne": true,
+  "uwaga": "Dawna zasada z systemu UTP: w dogrywce wolno było składać tylko zlecenia LIMIT z kursem zamknięcia. W WATS dozwolone są zlecenia z dowolnym limitem, a transakcje i tak następują po kursie dogrywki. Szczegóły są w lekcji o fazach sesji."
  },
  {
   "id": "knf-2022-03-27-015",
@@ -635,7 +635,8 @@
   "podstawa": "Ustawa o obrocie instrumentami finansowymi, zasada najlepszego wykonania",
   "zrodlo": "KNF, egzamin 2022-03-27, pytanie 33",
   "trudnosc": 2,
-  "nieaktualne": false
+  "nieaktualne": false,
+  "uwaga": "Odpowiedź A też można bronić: wobec uprawnionego kontrahenta ustawa wyłącza zasadę najlepszego wykonania (art. 83ja). Klucz KNF wskazuje D."
  },
  {
   "id": "knf-2022-03-27-034",
@@ -770,8 +771,8 @@
   "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), system animatora rynku",
   "zrodlo": "KNF, egzamin 2022-03-27, pytanie 40",
   "trudnosc": 1,
-  "nieaktualne": false,
-  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+  "nieaktualne": true,
+  "uwaga": "Dawna zasada z systemu UTP. W systemie WATS harmonogram i zlecenia w systemie animatora rynku są inne. Obecny opis jest w lekcjach o fazach sesji i o zleceniach."
  },
  {
   "id": "knf-2022-03-27-041",
@@ -1210,7 +1211,7 @@
   },
   "poprawna": "A",
   "wyjasnienie": "Spółki handlowe stosują ustawę także w organizacji, a ASI bez względu na przychody. Zdania II i III dodają wyjątki, których nie ma.",
-  "podstawa": "Ustawa o rachunkowości, art. 2 ust. 1",
+  "podstawa": "Ustawa o rachunkowości, art. 2 ust. 1 i 2b",
   "zrodlo": "KNF, egzamin 2022-03-27, pytanie 63",
   "trudnosc": 2,
   "nieaktualne": false
@@ -1713,8 +1714,8 @@
   "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW) w systemie UTP, warunek WUJ",
   "zrodlo": "KNF, egzamin 2022-03-27, pytanie 89",
   "trudnosc": 2,
-  "nieaktualne": true,
-  "uwaga": "Pytanie nieaktualne: według opisu zmian GPW w systemie WATS minimum dla WUJ to minimalna jednostka transakcyjna."
+  "nieaktualne": false,
+  "uwaga": "Próg 50 000 zł (10 000 EUR) obowiązuje także w systemie WATS."
  },
  {
   "id": "knf-2022-03-27-090",
@@ -1789,7 +1790,7 @@
   },
   "poprawna": "A",
   "wyjasnienie": "Inwentarz to spis składników majątku. Gdy księgi były już prowadzone, zastępują go zestawienia obrotów i sald.",
-  "podstawa": "Ustawa o rachunkowości, art. 19 ust. 2",
+  "podstawa": "Ustawa o rachunkowości, art. 19 ust. 1",
   "zrodlo": "KNF, egzamin 2022-03-27, pytanie 93",
   "trudnosc": 2,
   "nieaktualne": false
@@ -2274,7 +2275,7 @@
   },
   "poprawna": "B",
   "wyjasnienie": "Zmiana regulaminu rynku wymaga zgody KNF. Samo zawiadomienie nie wystarcza.",
-  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 28",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 29",
   "zrodlo": "KNF, egzamin 2022-03-27, pytanie 118",
   "trudnosc": 2,
   "nieaktualne": false
@@ -2315,7 +2316,7 @@
   "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), zlecenia PKC w arkuszu",
   "zrodlo": "KNF, egzamin 2022-03-27, pytanie 120",
   "trudnosc": 3,
-  "nieaktualne": false,
-  "uwaga": "W systemie WATS zlecenie PKC nie czeka w arkuszu w notowaniach ciągłych, więc taka sytuacja może już nie wystąpić. Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+  "nieaktualne": true,
+  "uwaga": "Pytanie nieaktualne: w systemie WATS zlecenie PKC nie czeka w arkuszu w notowaniach ciągłych, więc taka sytuacja już nie wystąpi."
  }
 ]

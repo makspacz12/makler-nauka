@@ -132,7 +132,9 @@
     let nauka = wsz.filter((d) => roznica(d, egzamin) > konc);
     if (!nauka.length) nauka = wsz.slice(0, Math.max(1, Math.ceil(wsz.length / 2)));
     const mapa = new Map(wsz.map((d) => [d, { data: d, lekcje: [], proba: false, faza: nauka.includes(d) ? 'nauka' : 'powtorka' }]));
-    doZrob.forEach((l, i) => { const d = nauka[doZrob.length <= nauka.length ? i : Math.floor((i * nauka.length) / doZrob.length)]; if (d) mapa.get(d).lekcje.push(l.id); });
+    // Gdy lekcji jest więcej niż dni, dzieli je po równo według czasu czytania.
+    const suma = doZrob.reduce((a, l) => a + (l.min || 1), 0); let przed = 0;
+    doZrob.forEach((l, i) => { const m = l.min || 1; const d = nauka[doZrob.length <= nauka.length ? i : Math.min(nauka.length - 1, Math.floor(((przed + (l.min ? m / 2 : 0)) * nauka.length) / suma))]; przed += m; if (d) mapa.get(d).lekcje.push(l.id); });
     // Próbny egzamin: co 3. tydzień w trakcie nauki, a w końcówce co tydzień i nigdy w przeddzień.
     const ostTyg = {};
     for (const d of wsz) if (roznica(d, egzamin) > 1) ostTyg[Math.floor((roznica(d, egzamin) - 2) / 7)] = d;

@@ -644,5 +644,385 @@
   "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
   "trudnosc": 1,
   "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-035",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Konsolidacja",
+  "typ": "obliczenia",
+  "tresc": "Alfa ma 60% głosów w Becie, a Beta ma 55% głosów w Gammie. Nie ma innych umów ani uprawnień. Dla Alfy spółka Gamma jest jednostką:",
+  "odpowiedzi": {
+   "A": "stowarzyszoną, bo udział pośredni to 33%",
+   "B": "zależną, bo kontrola przechodzi przez Betę",
+   "C": "niepowiązaną, bo Alfa nie ma w niej głosów bezpośrednio",
+   "D": "współzależną, bo decyduje razem z Betą"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "O decyzjach Gammy rozstrzyga Beta, a o decyzjach Bety Alfa. Iloczyn $0{,}60\\cdot0{,}55=33\\%$ pokazuje tylko udział ekonomiczny w wyniku i nie rozstrzyga o kontroli. Współzależność wymagałaby wspólnych decyzji na podstawie umowy lub statutu.",
+  "podstawa": "Ustawa o rachunkowości, art. 3 ust. 1 (jednostka dominująca i zależna)",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-036",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Konsolidacja",
+  "typ": "obliczenia",
+  "tresc": "Jednostka dominująca ma przychody 500 mln zł, a zależna, w której posiada 70% udziałów, 200 mln zł. W tej kwocie jest 40 mln zł sprzedaży do jednostki dominującej. Skonsolidowane przychody (metoda pełna) wynoszą:",
+  "odpowiedzi": {
+   "A": "600 mln zł",
+   "B": "700 mln zł",
+   "C": "640 mln zł",
+   "D": "660 mln zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "W metodzie pełnej sumuje się 100% przychodów i wyłącza sprzedaż wewnątrz grupy: $500+200-40$. Kwoty 600 mln zł i 640 mln zł doliczają tylko 70% przychodów jednostki zależnej, a 700 mln zł pomija wyłączenie.",
+  "podstawa": "Ustawa o rachunkowości, art. 60",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-037",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Konsolidacja",
+  "typ": "obliczenia",
+  "tresc": "Jednostka dominująca sprzedała zależnej towar za 200 tys. zł, a sama zapłaciła za niego 150 tys. zł. Na dzień bilansowy 40% tego towaru leży jeszcze w magazynie jednostki zależnej, a resztę sprzedano poza grupę. Przy konsolidacji wyłącza się niezrealizowany zysk w kwocie:",
+  "odpowiedzi": {
+   "A": "50 tys. zł",
+   "B": "30 tys. zł",
+   "C": "80 tys. zł",
+   "D": "20 tys. zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Zysk wewnętrzny to 50 tys. zł, a niezrealizowana jest tylko część od towaru pozostałego w grupie: $0{,}4\\cdot50$. Kwota 30 tys. zł to zysk już zrealizowany, a 80 tys. zł to wartość zapasu w księgach jednostki zależnej.",
+  "podstawa": "Ustawa o rachunkowości, art. 60 ust. 6",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-038",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Konsolidacja",
+  "typ": "teoria",
+  "tresc": "Które stwierdzenie dotyczące pojęć z ustawy o rachunkowości **nie jest** prawdziwe?",
+  "odpowiedzi": {
+   "A": "Grupę kapitałową tworzy jednostka dominująca z jednostkami zależnymi",
+   "B": "Jednostka stowarzyszona jest jednostką powiązaną",
+   "C": "Jednostka stowarzyszona jest jednostką podporządkowaną",
+   "D": "Znaczący inwestor nie sprawuje kontroli nad jednostką stowarzyszoną"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Jednostki powiązane to według ustawy tylko te, które wchodzą w skład danej grupy kapitałowej, a stowarzyszona do niej nie należy. Jest natomiast jednostką podporządkowaną, obok zależnych i współzależnych. MSR rozumieją podmioty powiązane szerzej i stąd bierze się pomyłka.",
+  "podstawa": "Ustawa o rachunkowości, art. 3 ust. 1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-039",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Konsolidacja",
+  "typ": "obliczenia",
+  "tresc": "Grupa kapitałowa, której żadna jednostka nie jest emitentem papierów wartościowych, bankiem ani ubezpieczycielem, po wyłączeniach konsolidacyjnych miała w obu wymaganych latach 38 mln zł sumy bilansowej, 90 mln zł przychodów i 240 osób zatrudnienia. Skonsolidowanego sprawozdania:",
+  "odpowiedzi": {
+   "A": "może nie sporządzać, bo rozstrzyga samo zatrudnienie",
+   "B": "może nie sporządzać, bo przekracza tylko jedną wielkość",
+   "C": "nie może pominąć, bo jej przychody przekraczają próg",
+   "D": "nie może pominąć, bo zwolnienie dotyczy tylko grup do 50 osób"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Progi po wyłączeniach to 40 mln zł, 80 mln zł i 250 osób. Zwolnienie przysługuje, gdy nie przekroczono co najmniej dwóch z nich, a tu przekroczono tylko przychody. Próg 50 osób dotyczy jednostki małej i obowiązku badania, a nie konsolidacji.",
+  "podstawa": "Ustawa o rachunkowości, art. 56",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-040",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Konsolidacja",
+  "typ": "obliczenia",
+  "tresc": "Skonsolidowane sprawozdanie sporządza się na 31 grudnia. Rok obrotowy jednostki zależnej kończy się innego dnia i nie można tego zmienić. Jej sprawozdanie można włączyć do konsolidacji, jeżeli sporządzono je na dzień nie wcześniejszy niż:",
+  "odpowiedzi": {
+   "A": "31 października",
+   "B": "30 września",
+   "C": "30 listopada",
+   "D": "30 czerwca"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Dane jednostki mogą pochodzić z dnia nie wcześniejszego niż 3 miesiące przed dniem bilansowym grupy. 30 czerwca odpowiadałby sześciu miesiącom, czyli terminowi zatwierdzenia sprawozdania. Terminy jedno- i dwumiesięczny nie wynikają z ustawy.",
+  "podstawa": "Ustawa o rachunkowości, art. 63c",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-041",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Badanie i ogłaszanie sprawozdań",
+  "typ": "obliczenia",
+  "tresc": "Spółka z o.o. miała w 2025 r. 55 etatów, 2,9 mln euro sumy aktywów i 6,5 mln euro przychodów, a w 2026 r. 40 etatów, 2,8 mln euro aktywów i 5 mln euro przychodów. Jej roczne sprawozdanie za 2026 r.:",
+  "odpowiedzi": {
+   "A": "nie podlega badaniu, bo w 2026 r. nie spełniła żadnego warunku",
+   "B": "podlega badaniu, bo w 2025 r. spełniła dwa z trzech warunków",
+   "C": "podlega badaniu, bo badaniem objęta jest każda spółka kapitałowa",
+   "D": "nie podlega badaniu, bo w 2025 r. nie spełniła wszystkich warunków"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Liczą się dane z roku poprzedzającego i wystarczą dwa z trzech progów: 50 etatów, 3,125 mln euro aktywów i 6,25 mln euro przychodów. W 2025 r. spełniono próg zatrudnienia i przychodów. Bez względu na wielkość bada się spółki akcyjne, ale nie spółki z o.o.",
+  "podstawa": "Ustawa o rachunkowości, art. 64 ust. 1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-042",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Badanie i ogłaszanie sprawozdań",
+  "typ": "teoria",
+  "tresc": "Biegły rewident zebrał wystarczające dowody, że większość przychodów spółki pochodzi z umów, których nigdy nie zawarto. Zarząd nie zgadza się na korektę. Biegły powinien wydać:",
+  "odpowiedzi": {
+   "A": "opinię z zastrzeżeniem",
+   "B": "odmowę wydania opinii",
+   "C": "opinię bez zastrzeżeń z objaśnieniem",
+   "D": "opinię negatywną"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Zniekształcenie jest istotne i rozległe, a biegły ma na to dowody. Odmowa jest właściwa, gdy dowodów nie da się zebrać. Zastrzeżenie wystarcza przy problemie istotnym, ale ograniczonym, a objaśnienie tylko zwraca uwagę na sprawę opisaną prawidłowo.",
+  "podstawa": "Ustawa o biegłych rewidentach, art. 83; Krajowe Standardy Badania",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-043",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Badanie i ogłaszanie sprawozdań",
+  "typ": "teoria",
+  "tresc": "Które stwierdzenie o umowie o badanie ustawowe sprawozdania finansowego **nie jest** prawdziwe?",
+  "odpowiedzi": {
+   "A": "Koszty badania ponosi badana jednostka",
+   "B": "Pierwszą umowę zawiera się na co najmniej 2 lata",
+   "C": "Można ją rozwiązać z powodu różnicy poglądów na zasady rachunkowości",
+   "D": "Firmy audytorskiej nie może wybrać kierownik jednostki"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Umowę wolno rozwiązać tylko z uzasadnionej podstawy, a ustawa wprost stanowi, że różnica poglądów taką podstawą nie jest. Inaczej zarząd mógłby pozbyć się niewygodnego kontrolera. Kierownik jednostki zawiera umowę, ale firmy nie wybiera.",
+  "podstawa": "Ustawa o rachunkowości, art. 66",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-044",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Badanie i ogłaszanie sprawozdań",
+  "typ": "obliczenia",
+  "tresc": "Zgromadzenie wspólników zatwierdzi roczne sprawozdanie finansowe 12 maja. Najpóźniejsze terminy udostępnienia go wspólnikom oraz złożenia w rejestrze sądowym to odpowiednio:",
+  "odpowiedzi": {
+   "A": "27 kwietnia i 27 maja",
+   "B": "12 kwietnia i 19 maja",
+   "C": "27 kwietnia i 12 czerwca",
+   "D": "5 maja i 27 maja"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Oba terminy wynoszą 15 dni. Jeden liczy się wstecz od zgromadzenia, a drugi naprzód od zatwierdzenia. Pozostałe daty odpowiadają okresom 7 dni lub miesiąca, których ustawa tu nie stosuje.",
+  "podstawa": "Ustawa o rachunkowości, art. 68 i 69",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-045",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Badanie i ogłaszanie sprawozdań",
+  "typ": "obliczenia",
+  "tresc": "Firma audytorska bada sprawozdania spółki giełdowej nieprzerwanie od sprawozdania za 2019 r., a ten sam kluczowy biegły rewident od sprawozdania za 2023 r. Ostatnie sprawozdania, które bez przerwy mogą zbadać ten biegły i ta firma, to odpowiednio sprawozdania za:",
+  "odpowiedzi": {
+   "A": "2027 r. i 2023 r.",
+   "B": "2025 r. i 2028 r.",
+   "C": "2028 r. i 2028 r.",
+   "D": "2027 r. i 2028 r."
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Kluczowy biegły może pracować dla jednostki zainteresowania publicznego najwyżej 5 lat (2023–2027), a firma 10 lat (2019–2028). Rok 2025 powstaje po zastosowaniu 3 lat, czyli okresu przerwy, a rok 2023 po przypisaniu firmie pięcioletniego limitu osoby.",
+  "podstawa": "Ustawa o biegłych rewidentach, art. 134; rozporządzenie (UE) nr 537/2014, art. 17",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-046",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Sprawozdania finansowe",
+  "typ": "obliczenia",
+  "tresc": "Zysk netto wynosi 640 tys. zł, amortyzacja 110 tys. zł, a zysk ze sprzedaży środka trwałego 45 tys. zł. Zapasy wzrosły o 70 tys. zł, należności spadły o 50 tys. zł, a zobowiązania wobec dostawców spadły o 30 tys. zł. Przepływy z działalności operacyjnej (metoda pośrednia) wynoszą:",
+  "odpowiedzi": {
+   "A": "700 tys. zł",
+   "B": "655 tys. zł",
+   "C": "745 tys. zł",
+   "D": "555 tys. zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$640+110-45-70+50-30$. Zysk ze sprzedaży środka trwałego się odejmuje, bo cały wpływ pokazuje się w działalności inwestycyjnej: wynik 700 tys. zł go pomija, a 745 tys. zł dodaje. Wynik 555 tys. zł odejmuje spadek należności, choć oznacza on wpływ gotówki.",
+  "podstawa": "Ustawa o rachunkowości, art. 48b",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-047",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Sprawozdania finansowe",
+  "typ": "teoria",
+  "tresc": "Spółka przemysłowa otrzymała dywidendę od innej spółki, której akcje posiada jako inwestycję. W rachunku przepływów pieniężnych według ustawy o rachunkowości jest to wpływ z działalności:",
+  "odpowiedzi": {
+   "A": "inwestycyjnej (lokacyjnej)",
+   "B": "nadzwyczajnej",
+   "C": "operacyjnej",
+   "D": "finansowej"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Dywidenda otrzymana jest korzyścią z posiadanych aktywów finansowych. Do działalności finansowej należy dywidenda wypłacona własnym akcjonariuszom. Liczy się więc to, kto komu płaci, a działalności nadzwyczajnej rachunek przepływów nie zna.",
+  "podstawa": "Ustawa o rachunkowości, art. 48b ust. 3",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-048",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Sprawozdania finansowe",
+  "typ": "obliczenia",
+  "tresc": "Dane spółki w tys. zł: przychody 3 000, koszt sprzedanych towarów 1 800, koszty sprzedaży 300, koszty ogólnego zarządu 400, zysk ze sprzedaży maszyny 60, odpis aktualizujący zapasy 20, odsetki od kredytu 90. Wynik z działalności operacyjnej to:",
+  "odpowiedzi": {
+   "A": "1 200 tys. zł",
+   "B": "450 tys. zł",
+   "C": "540 tys. zł",
+   "D": "500 tys. zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Wynik ze sprzedaży (500 tys. zł) powiększa się o pozostałe przychody operacyjne i pomniejsza o pozostałe koszty operacyjne: $500+60-20$. Odsetki to koszt finansowy, więc ich odjęcie daje wynik brutto 450 tys. zł. Kwota 1 200 tys. zł to wynik brutto ze sprzedaży.",
+  "podstawa": "Ustawa o rachunkowości, załącznik nr 1, wariant kalkulacyjny",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-049",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Sprawozdania finansowe",
+  "typ": "teoria",
+  "tresc": "Nienotowana spółka akcyjna jest jednostką małą w rozumieniu ustawy o rachunkowości. Jej roczne sprawozdanie finansowe musi zawierać: I. bilans; II. rachunek zysków i strat; III. informację dodatkową; IV. rachunek przepływów pieniężnych. Prawidłowy zestaw to:",
+  "odpowiedzi": {
+   "A": "I, II",
+   "B": "I, II, III",
+   "C": "I, II, III, IV",
+   "D": "I, II, IV"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Rachunek przepływów i zestawienie zmian w kapitale sporządzają jednostki inne niż mikro i małe. Dawniej decydował obowiązek badania, a spółka akcyjna jest badana, stąd częsta pomyłka. Informacja dodatkowa jest obowiązkowa także dla jednostki małej, choć może być uproszczona.",
+  "podstawa": "Ustawa o rachunkowości, art. 45",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-050",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Sprawozdania finansowe",
+  "typ": "teoria",
+  "tresc": "Które stwierdzenie o rachunku zysków i strat **nie jest** prawdziwe?",
+  "odpowiedzi": {
+   "A": "Wariant kalkulacyjny wykazuje wynik brutto ze sprzedaży",
+   "B": "Wariant porównawczy pokazuje koszty według rodzaju",
+   "C": "O wyborze wariantu decyduje kierownik jednostki",
+   "D": "Wynik netto zależy od tego, czy wybrano wariant porównawczy, czy kalkulacyjny"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Oba warianty różnią się układem kosztów, a wynik netto mają identyczny. W porównawczym różnicę między kosztami poniesionymi a kosztami sprzedaży wyrównuje zmiana stanu produktów. Rozbieżny wynik oznacza zwykle, że ją pominięto.",
+  "podstawa": "Ustawa o rachunkowości, art. 47",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-051",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zagadnienia szczegółowe rachunkowości",
+  "typ": "obliczenia",
+  "tresc": "Kontrakt budowlany ma cenę 8 mln zł. Po wykonaniu 25% prac spółka ustaliła, że łączne koszty wyniosą 8,6 mln zł. Przewidywana strata na całym kontrakcie obciąży wynik bieżącego okresu kwotą:",
+  "odpowiedzi": {
+   "A": "0,60 mln zł",
+   "B": "0,45 mln zł",
+   "C": "0,00 mln zł",
+   "D": "0,15 mln zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Przewidywaną stratę ujmuje się od razu w całości: $8{,}6-8{,}0$. Według stopnia zaawansowania rozkłada się tylko przychody i zysk, dlatego 0,15 mln zł jest błędne. Odłożenie straty do końca umowy naruszałoby zasadę ostrożności.",
+  "podstawa": "Ustawa o rachunkowości, art. 34a ust. 5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-052",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zagadnienia szczegółowe rachunkowości",
+  "typ": "obliczenia",
+  "tresc": "Spółka akcyjna podwyższyła kapitał zakładowy, emitując 1 mln akcji o wartości nominalnej 1,00 zł po 1,30 zł. Koszty emisji wyniosły 420 tys. zł. Należy je ująć tak:",
+  "odpowiedzi": {
+   "A": "120 tys. zł zmniejsza kapitał zapasowy, a 300 tys. zł to koszty finansowe",
+   "B": "420 tys. zł zmniejsza kapitał zapasowy",
+   "C": "420 tys. zł to koszty finansowe",
+   "D": "300 tys. zł zmniejsza kapitał zapasowy, a 120 tys. zł to koszty finansowe"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Koszty emisji zmniejszają kapitał zapasowy tylko do wysokości nadwyżki wartości emisji nad nominałem, czyli $1\\,000\\,000\\cdot0{,}30$ zł. Reszta trafia do kosztów finansowych. Ujęcie całości w jednym miejscu pomija tę kolejność.",
+  "podstawa": "Ustawa o rachunkowości, art. 36 ust. 2b",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-053",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zagadnienia szczegółowe rachunkowości",
+  "typ": "obliczenia",
+  "tresc": "Spółka utworzyła rezerwę na naprawy gwarancyjne 200 tys. zł (kosztem podatkowym będą dopiero wykonane naprawy) i naliczyła 80 tys. zł nieotrzymanych jeszcze odsetek od lokaty. Stawka podatku to 19%. Powstaną:",
+  "odpowiedzi": {
+   "A": "tylko aktywo z podatku odroczonego 53,20 tys. zł",
+   "B": "tylko rezerwa z podatku odroczonego 53,20 tys. zł",
+   "C": "aktywo z podatku odroczonego 15,20 tys. zł i rezerwa 38,00 tys. zł",
+   "D": "aktywo z podatku odroczonego 38,00 tys. zł i rezerwa 15,20 tys. zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Naprawy obniżą podatek w przyszłości, więc dają aktywo, a odsetki go podwyższą, więc dają rezerwę. Zamiana miejscami bierze się z mylenia nazwy pozycji bilansowej (rezerwa na naprawy) z rezerwą na podatek. Obie różnice mają przeciwne skutki, dlatego nie można ich sumować.",
+  "podstawa": "Ustawa o rachunkowości, art. 37",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "rachunkowosc-finansowa-054",
+  "dzial": "Rachunkowość finansowa",
+  "temat": "Zagadnienia szczegółowe rachunkowości",
+  "typ": "obliczenia",
+  "tresc": "Umowa leasingu maszyny trwa 5 lat, a okres jej ekonomicznej użyteczności to 8 lat. Umowa nie przewiduje wykupu ani przeniesienia własności, a zdyskontowane opłaty stanowią 93% wartości rynkowej maszyny z dnia umowy. Według ustawy o rachunkowości jest to leasing:",
+  "odpowiedzi": {
+   "A": "operacyjny, bo okres umowy jest krótszy niż 3/4 okresu użyteczności",
+   "B": "finansowy, bo opłaty przekraczają 90% wartości rynkowej",
+   "C": "operacyjny, bo umowa nie spełnia wszystkich siedmiu warunków",
+   "D": "finansowy, bo okres umowy przekracza połowę okresu użyteczności"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Wystarczy spełnić jeden z siedmiu ustawowych warunków, a zdyskontowane opłaty powyżej 90% wartości są jednym z nich. Warunek okresu wymaga 3/4, czyli 6 lat, więc tu nie jest spełniony, ale to niczego nie zmienia. Próg połowy okresu nie istnieje.",
+  "podstawa": "Ustawa o rachunkowości, art. 3 ust. 4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
  }
 ]

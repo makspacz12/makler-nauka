@@ -280,7 +280,7 @@
   },
   "poprawna": "C",
   "wyjasnienie": "Imienne rachunki do zapisywania instrumentów pochodnych to rachunki derywatów. Rachunek zbiorczy nie pozwala wskazać osób uprawnionych.",
-  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 8a",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 4a",
   "zrodlo": "KNF, egzamin 2024-10-13, pytanie 15",
   "trudnosc": 1,
   "nieaktualne": false
@@ -431,7 +431,7 @@
    "D": "żadne z powyższych"
   },
   "poprawna": "C",
-  "wyjasnienie": "Sesję może odwołać Zarząd Giełdy z ważnych powodów. Nie potrzebuje wniosku członków, a godziny podane w A są niezgodne z regulaminem (8.30-17.05).",
+  "wyjasnienie": "Regulamin pozwala Zarządowi Giełdy odwołać sesję na wniosek co najmniej 5 członków giełdy. Zarząd może to zrobić, ale nie musi, dlatego B odpada. Godziny w A są niezgodne z harmonogramem.",
   "podstawa": "Regulamin Giełdy, sesje giełdowe",
   "zrodlo": "KNF, egzamin 2024-10-13, pytanie 23",
   "trudnosc": 2,
@@ -782,7 +782,7 @@
   "zrodlo": "KNF, egzamin 2024-10-13, pytanie 41",
   "trudnosc": 2,
   "nieaktualne": false,
-  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+  "uwaga": "Dawny podział z systemu UTP na fazę „przed otwarciem” i „otwarcia” (oraz „przed zamknięciem” i „zamknięcia”). W WATS są aukcja otwarcia i aukcja zamknięcia. Obecny podział jest w lekcji o fazach sesji."
  },
  {
   "id": "knf-2024-10-13-042",
@@ -1985,7 +1985,7 @@
   },
   "poprawna": "D",
   "wyjasnienie": "Zapisy na kontach księgi głównej prowadzi się chronologicznie. Układ systematyczny wynika z podziału na konta.",
-  "podstawa": "Ustawa o rachunkowości, art. 15 ust. 1",
+  "podstawa": "Ustawa o rachunkowości, art. 15 ust. 2",
   "zrodlo": "KNF, egzamin 2024-10-13, pytanie 104",
   "trudnosc": 1,
   "nieaktualne": false

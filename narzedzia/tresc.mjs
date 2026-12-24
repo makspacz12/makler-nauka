@@ -45,7 +45,8 @@ export function nowyRenderer(uwagi) {
       if (k < 0) return false;
       if (s[k - 1] === '\\') { k++; continue; }
       if (blok) { if (s[k + 1] !== '$') { k++; continue; } break; }
-      if (/\s/.test(s[k - 1]) || /\d/.test(s[k + 1] ?? '')) return false;
+      // Spacja przed końcowym $ przechodzi tylko wtedy, gdy w środku jest polecenie LaTeX.
+      if ((/\s/.test(s[k - 1]) && !/\\[a-z]/.test(s.slice(p + d, k))) || /\d/.test(s[k + 1] ?? '')) return false;
       break;
     }
     if (k === p + d) return false;
@@ -102,6 +103,20 @@ const czysty = (tokeny) => tokeny.map((t) => {
   return t.type === 'fence' || t.type === 'code_block' ? t.content + ' ' : '';
 }).join('').replace(/\s+/g, ' ').trim();
 
+// Kawałek gotowego HTML między tokenami markdown.
+const wstaw = (content) => ({ type: 'html_block', content, level: 0, map: null, children: null });
+/* "**Zadanie N.** treść", a po niej rozwiązanie: rozwiązanie chowa się pod "Pokaż rozwiązanie". */
+export function schowajRozwiazania(tok) {
+  const w = []; let otwarte = false; let zad = false;
+  const zamknij = () => { if (otwarte) w.push(wstaw('</div></details>\n')); otwarte = false; };
+  for (let i = 0; i < tok.length; i++) {
+    const t = tok[i];
+    if (t.type === 'paragraph_open' && t.level === 0 && /^\*\*Zadanie\s/.test(tok[i + 1].content)) { zamknij(); w.push(t, tok[i + 1], tok[i + 2]); i += 2; zad = true; continue; }
+    if (zad && !otwarte) { w.push(wstaw('<details class="zwin rozw"><summary>Pokaż rozwiązanie</summary><div>\n')); otwarte = true; }
+    w.push(t);
+  }
+  zamknij(); return w;
+}
 function rozdzielNaglowek(tekst) {
   const m = /^\uFEFF?---\r?\n([\s\S]*?)\r?\n---\r?\n?/.exec(tekst);
   if (!m) return [{}, tekst.replace(/^\uFEFF/, '')];
@@ -166,10 +181,11 @@ export function wczytaj(katalog, konf) {
         uzyte.add(id); t.attrSet('id', id);
         const poz = +t.tag[1];
         if (poz <= 2) l.spis.push({ id, tytul: nazwa });
-        sekcje.push({ tytul: nazwa, id, poz, tok: [] }); i += 2; continue;
+        sekcje.push({ tytul: nazwa, id, poz, tok: [], nagl: tok.slice(i, i + 3) }); i += 2; continue;
       }
       sekcje.at(-1).tok.push(t);
     }
+    const calosc = []; let otwarta = false; const zwin = (s, id) => `<details class="zwin"${id ? ` id="${s.id}"` : ''}><summary>${esc(s.tytul.replace(/^(Pomyłka|Błąd)\s+\d+[:.]\s*(.)/, (_, p, z) => z.toUpperCase()))}</summary><div>\n`;
     const kawalki = { esencja: [], pulapki: [] };
     let tryb = null; let wPrzykladzie = false;
     for (const s of sekcje) {
@@ -178,7 +194,11 @@ export function wczytaj(katalog, konf) {
         tryb = ESENCJA.test(n) ? 'esencja' : PULAPKI.test(n) ? 'pulapki' : null;
         wPrzykladzie = PRZYKLAD.test(n);
       }
-      if (tryb) kawalki[tryb].push((s.poz > 2 ? `<h4>${esc(s.tytul)}</h4>` : '') + md.renderer.render(s.tok, md.options, env));
+      const blad = tryb === 'pulapki' && s.poz === 3;
+      if (otwarta && s.poz <= 3) { calosc.push(wstaw('</div></details>\n')); otwarta = false; }
+      if (blad) { calosc.push(wstaw(zwin(s, true))); otwarta = true; } else if (s.nagl) calosc.push(...s.nagl);
+      calosc.push(...(wPrzykladzie ? schowajRozwiazania(s.tok) : s.tok));
+      if (tryb) { const h = md.renderer.render(s.tok, md.options, env); kawalki[tryb].push(blad ? `${zwin(s)}${h}</div></details>` : (s.poz > 2 ? `<h4>${esc(s.tytul)}</h4>` : '') + h); }
       if (!wPrzykladzie && !(s.id && PRZYKLAD.test(n))) {
         for (const t of s.tok) if (t.type === 'wzor_blok') {
           wzory.push({ dzial: d.id, lekcja: l.id, sekcja: s.id, tytul: s.id ? s.tytul : tytul, html: katexBezBledu(md, t, env) });
@@ -188,7 +208,8 @@ export function wczytaj(katalog, konf) {
       if (tx || s.id) szukaj.push({ l: l.id, s: s.id, t: s.id ? s.tytul : tytul, x: tx });
     }
     l.esencja = kawalki.esencja.join(''); l.pulapki = kawalki.pulapki.join('');
-    l.html = md.renderer.render(tok, md.options, env);
+    if (otwarta) calosc.push(wstaw('</div></details>\n'));
+    l.html = md.renderer.render(calosc, md.options, env);
     l.min = Math.max(1, Math.round(cialo.split(/\s+/).length / 180));
     if (/<(?!br|\/?su[bp]|https?:)\/?[a-z][^>]*>/i.test(cialo.replace(/`[^`]*`|\$[^$]*\$/g, ''))) uwagi.push(`${plik}: surowy HTML zostanie pokazany jako zwykły tekst`);
     if (lekcje.some((x) => x.id === l.id)) { uwagi.push(`${plik}: pominięto, powtórzony adres lekcji ${l.id}`); continue; }
@@ -255,7 +276,7 @@ export function wczytaj(katalog, konf) {
   }
   fiszki.push(...zeWzoru.values());
 
-  const analiza = pliki(path.join(katalog, 'analiza'), '.md')
+  const analiza = pliki(path.join(katalog, 'analiza'), '.md').filter((f) => !(konf.analizaUkryta ?? []).includes(f.replace(/\.md$/, '')))
     .sort((a, b) => (b === 'zakres.md') - (a === 'zakres.md') || a.localeCompare(b, 'pl')).map((f) => {
       const plik = `analiza/${f}`; let meta = {}; let cialo;
       const surowy = fs.readFileSync(path.join(katalog, plik), 'utf8');

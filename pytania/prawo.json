@@ -5527,5 +5527,1088 @@
   "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
   "trudnosc": 3,
   "nieaktualne": false
+ },
+ {
+  "id": "prawo-292",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "typ": "obliczenia",
+  "tresc": "Średnia wartość aktywów na jedynym OKI klienta w 2027 r. to 50 000 zł na rachunku bankowym i 90 000 zł w akcjach polskich spółek notowanych na GPW. Stawka wynosi 0,85%. Ile wynosi podatek od wartości aktywów?",
+  "odpowiedzi": {
+   "A": "977,50 zł",
+   "B": "340 zł",
+   "C": "212,50 zł",
+   "D": "1 190 zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Łączne zwolnienie wynosi 100 000 zł, a część bankowa może z niego wykorzystać najwyżej 25 000 zł. Opodatkowane jest 140 000 - 100 000 = 40 000 zł, czyli 340 zł. Wynik 212,50 zł powstaje, gdy zwolnienie 25 000 zł doda się do pełnych 90 000 zł w akcjach, 977,50 zł przy odjęciu samych 25 000 zł, a 1 190 zł bez żadnego zwolnienia.",
+  "podstawa": "ustawa z 3 lipca 2026 r. o osobistych kontach inwestycyjnych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-293",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "typ": "obliczenia",
+  "tresc": "Osoba mieszkająca w Polsce otrzymała z zagranicy dywidendę o równowartości 8 000 zł. Za granicą pobrano od niej 15% podatku, zgodnie z umową o unikaniu podwójnego opodatkowania. Ile podatku trzeba dopłacić w Polsce?",
+  "odpowiedzi": {
+   "A": "1 520 zł",
+   "B": "320 zł",
+   "C": "0 zł",
+   "D": "1 292 zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Polski podatek to 19% z 8 000 zł, czyli 1 520 zł. Odlicza się od niego 1 200 zł zapłacone za granicą i zostaje 320 zł. Kwota 1 520 zł pomija odliczenie, 1 292 zł to błędne 19% od dywidendy netto, a zero wynikałoby z mylnego założenia, że podatek zagraniczny zamyka sprawę.",
+  "podstawa": "art. 30a ust. 1 i 9 ustawy o podatku dochodowym od osób fizycznych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-294",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "typ": "obliczenia",
+  "tresc": "Akcje zagraniczne kupiono za 2 000 euro, a sprzedano za 2 200 euro. Średni kurs NBP z dnia roboczego poprzedzającego zakup wynosił 4,50 zł, a z dnia roboczego poprzedzającego sprzedaż 4,30 zł. Jaki dochód wykazuje się w PIT-38, pomijając prowizje?",
+  "odpowiedzi": {
+   "A": "460 zł",
+   "B": "860 zł",
+   "C": "900 zł",
+   "D": "880 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Każdą kwotę przelicza się po jej własnym kursie: przychód 2 200 × 4,30 = 9 460 zł, koszt 2 000 × 4,50 = 9 000 zł, dochód 460 zł. Pozostałe wyniki powstają z przeliczenia samego zysku 200 euro po jednym kursie: sprzedaży, średnim z obu dat albo zakupu.",
+  "podstawa": "art. 11a i art. 30b ustawy o podatku dochodowym od osób fizycznych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-295",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "typ": "obliczenia",
+  "tresc": "W 2026 r. strata podatkowa inwestora ze sprzedaży akcji wyniosła 8 mln zł, a w 2027 r. dochód ze sprzedaży akcji wyniósł 9 mln zł. Jaką najwyższą część tej straty można odliczyć w rozliczeniu za 2027 r.?",
+  "odpowiedzi": {
+   "A": "4 mln zł",
+   "B": "5 mln zł",
+   "C": "1,6 mln zł",
+   "D": "8 mln zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Podatnik może wybrać jednorazowe odliczenie do 5 mln zł, które jest tu korzystniejsze niż 50% straty, czyli 4 mln zł. Całych 8 mln zł nie wolno odjąć w jednym roku. Kwota 1,6 mln zł to błędny podział straty na pięć równych części.",
+  "podstawa": "art. 9 ust. 3 i 6 ustawy o podatku dochodowym od osób fizycznych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-296",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "typ": "teoria",
+  "tresc": "Osoba fizyczna z zyskiem umorzyła w 2026 r. jednostki uczestnictwa funduszu inwestycyjnego otwartego. Jak rozlicza ten dochód?",
+  "odpowiedzi": {
+   "A": "w PIT-38, ale bez pomniejszania przychodu o koszt nabycia",
+   "B": "samodzielnie w PIT-38, z możliwością odjęcia straty na akcjach",
+   "C": "fundusz pobiera ryczałt 19%, więc zeznania się nie składa",
+   "D": "w zeznaniu według skali, łącznie z wynagrodzeniem"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Umorzenie jednostek należy do dochodów z art. 30b: podatnik składa PIT-38, odejmuje koszt nabycia i może odliczyć stratę z tego samego źródła. Ryczałt pobierany przez płatnika dotyczy m.in. dywidend i odsetek. Zysków kapitałowych nie łączy się z wynagrodzeniem.",
+  "podstawa": "art. 30b ustawy o podatku dochodowym od osób fizycznych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-297",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "typ": "obliczenia",
+  "tresc": "W jednym roku podatnik uzyskał 500 000 zł dochodu z pracy opodatkowanego według skali, 900 000 zł dochodu ze sprzedaży akcji i 400 000 zł dywidend. Ile wynosi danina solidarnościowa, jeżeli pominie się składki na ubezpieczenia społeczne?",
+  "odpowiedzi": {
+   "A": "16 000 zł",
+   "B": "56 000 zł",
+   "C": "32 000 zł",
+   "D": "0 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Podstawą jest nadwyżka ponad 1 mln zł z sumy dochodu z pracy i ze sprzedaży akcji: 400 000 zł, a 4% z tej kwoty to 16 000 zł. Dywidend opodatkowanych ryczałtem się nie dolicza, co odrzuca 32 000 zł. Kwota 56 000 zł to 4% całej sumy bez odjęcia progu, a zero wynikałoby z badania każdego źródła osobno.",
+  "podstawa": "art. 30h ustawy o podatku dochodowym od osób fizycznych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-298",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "typ": "obliczenia",
+  "tresc": "Osoba fizyczna kupiła na giełdzie 10 obligacji o nominale 1 000 zł za łącznie 9 700 zł. Przy wykupie emitent wypłacił nominał i ostatnie odsetki, razem 10 300 zł. Ile wynosi zryczałtowany podatek od tej wypłaty? Ceny nie zawierały narosłych odsetek, a prowizje pomijamy.",
+  "odpowiedzi": {
+   "A": "114 zł",
+   "B": "1 900 zł",
+   "C": "57 zł",
+   "D": "1 957 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Przy wykupie obligacji ze świadczeniami okresowymi dochodem jest różnica między całą otrzymaną kwotą a wydatkiem na nabycie: 10 300 - 9 700 = 600 zł, a podatek to 114 zł. Wynik 57 zł obejmuje same odsetki. Dwie największe kwoty powstają z opodatkowania nominału albo całej wypłaty bez odjęcia ceny zakupu.",
+  "podstawa": "art. 24 ust. 24 i art. 30a ustawy o podatku dochodowym od osób fizycznych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-299",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "typ": "teoria",
+  "tresc": "W odniesieniu do IKE i IKZE nie jest prawdą, że:",
+  "odpowiedzi": {
+   "A": "limit wpłat na IKE jest wyższy niż podstawowy limit wpłat na IKZE",
+   "B": "przy zwrocie środków z IKE przed terminem płaci się podatek od dochodu",
+   "C": "wpłaty na IKE odlicza się od dochodu w zeznaniu rocznym",
+   "D": "wypłata z IKZE po spełnieniu warunków podlega ryczałtowi 10%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Odliczenie wpłat od dochodu przysługuje tylko przy IKZE. W IKE ulga działa na końcu: zysk wypłacony po spełnieniu warunków jest wolny od podatku. Pozostałe zdania są prawdziwe, limity wynoszą odpowiednio 3-krotność i 1,2-krotność przeciętnego prognozowanego wynagrodzenia.",
+  "podstawa": "ustawa z 20 kwietnia 2004 r. o IKE oraz IKZE",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-300",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "typ": "obliczenia",
+  "tresc": "Spółka z o.o. uprawniona do obniżonej stawki CIT miała w roku podatkowym 200 000 zł dochodu z działalności produkcyjnej i 100 000 zł dochodu ze sprzedaży akcji. Ile wynosi podatek za ten rok?",
+  "odpowiedzi": {
+   "A": "47 000 zł",
+   "B": "27 000 zł",
+   "C": "37 000 zł",
+   "D": "57 000 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Stawka 9% działa tylko dla dochodu z działalności: 18 000 zł. Zyski kapitałowe są opodatkowane stawką 19%, czyli 19 000 zł, razem 37 000 zł. Kwota 27 000 zł stosuje 9% do wszystkiego, 57 000 zł stosuje 19% do wszystkiego, a 47 000 zł to zamienione stawki.",
+  "podstawa": "art. 7b i art. 19 ustawy o podatku dochodowym od osób prawnych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-301",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "typ": "teoria",
+  "tresc": "Polska spółka A od 8 miesięcy ma nieprzerwanie 15% akcji polskiej spółki B i dostaje od niej dywidendę. Pozostałe warunki ustawowe są spełnione. Co ze zwolnieniem dywidendy z CIT?",
+  "odpowiedzi": {
+   "A": "przysługuje, jeżeli A utrzyma wymagany pakiet łącznie przez 2 lata",
+   "B": "przysługuje ostatecznie, nawet gdy A sprzeda akcje miesiąc później",
+   "C": "nie przysługuje, bo wymagany pakiet to co najmniej 25% akcji",
+   "D": "nie przysługuje, bo w dniu wypłaty nie minęły jeszcze 2 lata"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Zwolnienie wymaga co najmniej 10% kapitału przez nieprzerwane 2 lata, ale okres ten może upłynąć także po wypłacie. Gdy spółka zejdzie poniżej 10% przed jego końcem, traci zwolnienie i płaci podatek z odsetkami. Próg 25% należy do innych przepisów, np. do definicji beneficjenta rzeczywistego.",
+  "podstawa": "art. 22 ust. 4-4b ustawy o podatku dochodowym od osób prawnych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-302",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "typ": "obliczenia",
+  "tresc": "Osoba prywatna kupiła od znajomego akcje spółki niepublicznej za 50 000 zł, bez udziału firmy inwestycyjnej. Wartość rynkowa tych akcji wynosiła 60 000 zł. Ile wynosi PCC i kto go płaci?",
+  "odpowiedzi": {
+   "A": "kupujący płaci 600 zł",
+   "B": "każda ze stron płaci 300 zł",
+   "C": "sprzedający płaci 600 zł",
+   "D": "kupujący płaci 500 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Podstawą PCC przy sprzedaży praw majątkowych jest wartość rynkowa, a nie cena z umowy, więc 1% daje 600 zł. Podatek ciąży na kupującym. Sprzedający rozlicza osobno ewentualny PIT od zysku.",
+  "podstawa": "art. 4, 6 i 7 ustawy o podatku od czynności cywilnoprawnych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-303",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "typ": "teoria",
+  "tresc": "Rozważ trzy transakcje między osobami prywatnymi: I. sprzedaż obligacji skarbowych bezpośrednio znajomemu; II. sprzedaż akcji za pośrednictwem domu maklerskiego; III. sprzedaż udziałów w spółce z o.o. bezpośrednio znajomemu. Zwolnione z PCC są:",
+  "odpowiedzi": {
+   "A": "II",
+   "B": "I, II",
+   "C": "I, II, III",
+   "D": "I, III"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Ustawa zwalnia sprzedaż obligacji i bonów skarbowych niezależnie od sposobu zawarcia umowy oraz sprzedaż instrumentów finansowych za pośrednictwem firmy inwestycyjnej. Udział w spółce z o.o. nie jest instrumentem finansowym, więc jego sprzedaż podlega stawce 1%.",
+  "podstawa": "art. 9 ustawy o podatku od czynności cywilnoprawnych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-304",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "typ": "teoria",
+  "tresc": "Rezydent chce kupić akcje spółek z siedzibą w: I. Norwegii; II. Stanach Zjednoczonych; III. Chinach. Na równi z państwami Unii Europejskiej Prawo dewizowe traktuje:",
+  "odpowiedzi": {
+   "A": "I, II",
+   "B": "I, II, III",
+   "C": "I",
+   "D": "II, III"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Na równi z Unią traktuje się państwa EOG i OECD. Norwegia należy do obu tych grup, a Stany Zjednoczone do OECD. Chiny nie należą do żadnej, więc pozostają krajem trzecim. Ograniczenie się do samej Norwegii pomija kryterium OECD.",
+  "podstawa": "art. 2 Prawa dewizowego",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-305",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Podatki i dewizy",
+  "typ": "teoria",
+  "tresc": "W odniesieniu do Prawa dewizowego nie jest prawdą, że:",
+  "odpowiedzi": {
+   "A": "prowadzenie kantoru wymaga zezwolenia Komisji Nadzoru Finansowego",
+   "B": "przekaz za granicę powyżej 15 000 euro przechodzi przez uprawniony bank lub instytucję",
+   "C": "zezwolenia ogólnego udziela się w drodze rozporządzenia",
+   "D": "oddział zagranicznego przedsiębiorcy położony w Polsce jest rezydentem"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Działalność kantorowa to działalność regulowana i wymaga wpisu do rejestru, a nie zezwolenia KNF. Pozostałe zdania są zgodne z ustawą. Zezwolenie indywidualne, inaczej niż ogólne, ma formę decyzji Prezesa NBP.",
+  "podstawa": "art. 2, 5, 11 i 25 Prawa dewizowego",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-306",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "typ": "teoria",
+  "tresc": "Spółka kieruje ofertę akcji do 140 osób prywatnych i 25 banków w Polsce oraz do 130 osób prywatnych na Słowacji. Czy z powodu tej oferty potrzebny jest prospekt?",
+  "odpowiedzi": {
+   "A": "tak, bo łącznie oferta trafia do 270 osób prywatnych w dwóch państwach",
+   "B": "nie, bo oferta dla osób prywatnych nigdy nie wymaga prospektu",
+   "C": "tak, bo w Polsce adresatów razem z bankami jest 165",
+   "D": "nie, bo próg bada się osobno w każdym państwie i bez inwestorów kwalifikowanych"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Zwolnienie obejmuje ofertę do mniej niż 150 osób na państwo członkowskie, nie licząc inwestorów kwalifikowanych. W Polsce liczy się 140 osób, na Słowacji 130. Sumowanie obu państw albo doliczanie banków to najczęstsze pomyłki w tym zadaniu.",
+  "podstawa": "art. 1 ust. 4 lit. b rozporządzenia (UE) 2017/1129",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-307",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "typ": "teoria",
+  "tresc": "Prezes spółki wysyła czterem znajomym wiadomość z ceną, liczbą i opisem nowych akcji oraz terminem zapisów. Jak ocenić tę propozycję?",
+  "odpowiedzi": {
+   "A": "to oferta publiczna, która korzysta ze zwolnienia z prospektu",
+   "B": "to reklama, ponieważ wiadomość nie ma formy drukowanego dokumentu",
+   "C": "to oferta publiczna, która wymaga prospektu zatwierdzonego przez KNF",
+   "D": "to oferta prywatna, ponieważ trafia do mniej niż 150 osób"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Oferta publiczna to komunikat w dowolnej formie, który zawiera wystarczające informacje o papierach i warunkach ich nabycia. Definicja nie podaje minimalnej liczby adresatów. Liczba 150 osób rozstrzyga tylko o obowiązku sporządzenia prospektu.",
+  "podstawa": "art. 2 lit. d i art. 1 ust. 4 rozporządzenia (UE) 2017/1129",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-308",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "typ": "obliczenia",
+  "tresc": "Spółka przeprowadziła w ciągu ostatnich 12 miesięcy dwie publiczne oferty takich samych obligacji, o wartości 6 mln i 4,5 mln euro. Teraz planuje trzecią, za 3 mln euro, kierowaną do nieoznaczonego adresata. Jaki dokument jest potrzebny do trzeciej oferty?",
+  "odpowiedzi": {
+   "A": "memorandum, ponieważ średnia wartość oferty to 4,5 mln euro",
+   "B": "memorandum, ponieważ trzecia oferta ma wartość 3 mln euro",
+   "C": "żaden, ponieważ obligacje tej serii zostały już zaoferowane",
+   "D": "prospekt, ponieważ łączna wartość ofert to 13,5 mln euro"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Do progu wlicza się wpływy z ofert takich samych papierów z poprzednich 12 miesięcy. Suma 6 + 4,5 + 3 = 13,5 mln euro przekracza zarówno próg 5 mln euro z grudnia 2026 r., jak i planowany próg 12 mln euro. Ocenianie samej trzeciej transzy to typowy błąd.",
+  "podstawa": "art. 3 rozporządzenia (UE) 2017/1129 i art. 37b ustawy o ofercie publicznej",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-309",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "typ": "obliczenia",
+  "tresc": "Spółka w ciągu jednego roku kieruje kolejne oferty takich samych obligacji, za każdym razem do innych 60 osób prywatnych. Przy której ofercie po raz pierwszy powstaje obowiązek udostępnienia memorandum z powodu łącznej liczby adresatów?",
+  "odpowiedzi": {
+   "A": "przy żadnej, bo każda trafia do mniej niż 150 osób",
+   "B": "przy drugiej",
+   "C": "przy trzeciej",
+   "D": "przy czwartej"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Liczy się łączna liczba adresatów z 12 miesięcy, a obowiązek powstaje po przekroczeniu 149. Po dwóch ofertach jest 120 osób, z trzecią już 180. Badanie każdej oferty osobno pozwalałoby obejść przepis przez dzielenie emisji.",
+  "podstawa": "art. 3 ust. 1a ustawy o ofercie publicznej",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-310",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "typ": "obliczenia",
+  "tresc": "Na GPW notowanych jest 20 000 000 akcji spółki. Osiem miesięcy temu dopuszczono bez prospektu 3 500 000 akcji tożsamych. Przyjmij, że podstawą obliczeń jest 20 000 000 akcji. Ile najwyżej kolejnych akcji tożsamych można teraz dopuścić bez prospektu?",
+  "odpowiedzi": {
+   "A": "499 999",
+   "B": "2 500 000",
+   "C": "2 499 999",
+   "D": "5 999 999"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Akcje dopuszczone bez prospektu w ciągu 12 miesięcy muszą stanowić mniej niż 30%, czyli mniej niż 6 000 000. Po odjęciu 3 500 000 zostaje mniej niż 2 500 000. Równe 2 500 000 dałoby dokładnie 30%, wynik 499 999 stosuje dawny próg 20%, a 5 999 999 pomija wcześniejsze dopuszczenie.",
+  "podstawa": "art. 1 ust. 5 rozporządzenia (UE) 2017/1129",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-311",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "typ": "obliczenia",
+  "tresc": "Inwestor złożył zapis na akcje 11 stycznia 2027 r. Suplement do prospektu opublikowano w czwartek 14 stycznia 2027 r. i nie wydłużono w nim ustawowego terminu. Do kiedy najpóźniej można wycofać zgodę na nabycie akcji?",
+  "odpowiedzi": {
+   "A": "do poniedziałku 18 stycznia",
+   "B": "do czwartku 21 stycznia",
+   "C": "do wtorku 19 stycznia",
+   "D": "do niedzieli 17 stycznia"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Przy prospekcie inwestor ma 3 dni robocze od publikacji suplementu: piątek 15, poniedziałek 18 i wtorek 19 stycznia. Data 17 stycznia liczy dni kalendarzowe, 18 stycznia stosuje 2 dni właściwe dla memorandum, a 21 stycznia 5 dni przeznaczone dla KNF na zatwierdzenie suplementu.",
+  "podstawa": "art. 23 ust. 2 rozporządzenia (UE) 2017/1129",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-312",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "typ": "teoria",
+  "tresc": "W odniesieniu do zatwierdzenia prospektu przez KNF nie jest prawdą, że:",
+  "odpowiedzi": {
+   "A": "potwierdza ono, że cena oferowanych akcji jest godziwa",
+   "B": "poprzedza udostępnienie prospektu inwestorom",
+   "C": "nie przesądza o dopuszczeniu akcji do obrotu giełdowego",
+   "D": "oznacza sprawdzenie kompletności i spójności dokumentu"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "KNF bada, czy prospekt jest kompletny, zrozumiały i spójny. Nie ocenia opłacalności inwestycji ani ceny papierów. O dopuszczeniu do obrotu na rynku regulowanym decyduje spółka prowadząca ten rynek.",
+  "podstawa": "art. 2 lit. r i art. 20 rozporządzenia (UE) 2017/1129",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-313",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "typ": "teoria",
+  "tresc": "KNF zatwierdziła prospekt spółki, która chce notować akcje na rynku podstawowym GPW. Kto podejmuje decyzję o dopuszczeniu akcji do obrotu na tym rynku?",
+  "odpowiedzi": {
+   "A": "walne zgromadzenie emitenta",
+   "B": "Komisja Nadzoru Finansowego",
+   "C": "Krajowy Depozyt Papierów Wartościowych",
+   "D": "spółka prowadząca rynek regulowany"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "KNF zatwierdza dokument, a papier dopuszcza do obrotu GPW jako spółka prowadząca rynek. KDPW rejestruje akcje w depozycie. Uchwała walnego zgromadzenia wyraża tylko wolę spółki i nie zastępuje decyzji giełdy.",
+  "podstawa": "ustawa o ofercie publicznej i Regulamin GPW",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-314",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "typ": "obliczenia",
+  "tresc": "Rok obrotowy spółki przemysłowej jest równy rokowi kalendarzowemu. Do kiedy najpóźniej przekazuje ona raport półroczny za okres do 30 czerwca 2027 r.?",
+  "odpowiedzi": {
+   "A": "do 31 sierpnia 2027 r.",
+   "B": "do 29 sierpnia 2027 r.",
+   "C": "do 31 października 2027 r.",
+   "D": "do 30 września 2027 r."
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Emitent niebędący funduszem przekazuje raport półroczny najpóźniej 3 miesiące od zakończenia półrocza. Data 29 sierpnia wynika z 60 dni przewidzianych dla raportu kwartalnego, 31 sierpnia z 2 miesięcy właściwych dla funduszu, a 31 października z 4 miesięcy dla raportu rocznego.",
+  "podstawa": "rozporządzenie MF z 6 czerwca 2025 r. o informacjach bieżących i okresowych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-315",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "typ": "obliczenia",
+  "tresc": "Kapitał zakładowy spółki publicznej dzieli się na 2 000 000 akcji, a każda daje jeden głos. Na walnym reprezentowanych było 960 000 akcji i za wycofaniem akcji z obrotu oddano 912 000 głosów. Czy uchwała została skutecznie podjęta?",
+  "odpowiedzi": {
+   "A": "nie, bo obecni reprezentowali mniej niż połowę kapitału",
+   "B": "tak, bo wystarcza bezwzględna większość głosów",
+   "C": "nie, bo za uchwałą oddano mniej niż 9/10 głosów",
+   "D": "tak, bo za uchwałą oddano 95% głosów"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Trzeba spełnić dwa warunki naraz: 9/10 głosów i obecność co najmniej połowy kapitału. Większość 912 000 : 960 000 = 95% jest wystarczająca, ale obecność 960 000 : 2 000 000 = 48% już nie. Pominięcie kworum prowadzi do błędnego uznania uchwały za skuteczną.",
+  "podstawa": "art. 91 ustawy o ofercie publicznej",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-316",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "typ": "teoria",
+  "tresc": "Spółka proponuje obligacje 60 wybranym osobom i korzysta ze zwolnienia dla ofert do mniej niż 150 osób. Równocześnie zamieszcza w otwartym serwisie społecznościowym reklamę tych obligacji. Jak to ocenić?",
+  "odpowiedzi": {
+   "A": "reklama staje się legalna po zgłoszeniu jej organizatorowi ASO",
+   "B": "reklama narusza prawo, bo trafia do nieoznaczonego adresata",
+   "C": "reklama jest dozwolona, jeżeli nie podaje oprocentowania",
+   "D": "reklama jest dozwolona, bo propozycję złożono tylko 60 osobom"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Przy tym zwolnieniu także reklama może trafić do mniej niż 150 osób w państwie i nie może być kierowana do nieoznaczonego adresata. Liczba faktycznie złożonych propozycji niczego nie naprawia. Organizator ASO nie zatwierdza reklam takiej oferty.",
+  "podstawa": "art. 53 ustawy o ofercie publicznej",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-317",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "typ": "obliczenia",
+  "tresc": "Suma aktywów spółki notowanej na rynku regulowanym wynosi 400 mln zł. Od jakiej wartości transakcja z podmiotem powiązanym jest istotna w rozumieniu ustawy o ofercie publicznej?",
+  "odpowiedzi": {
+   "A": "gdy przekracza 40 mln zł",
+   "B": "gdy przekracza 4 mln zł",
+   "C": "gdy przekracza 132 mln zł",
+   "D": "gdy przekracza 20 mln zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Transakcja jest istotna, gdy przekracza 5% sumy aktywów, czyli 20 mln zł. Wymaga wtedy co do zasady zgody rady nadzorczej i ujawnienia. Pozostałe kwoty odpowiadają 1%, 10% i 33%, czyli progom, które w tym przepisie nie występują.",
+  "podstawa": "art. 90h i 90i ustawy o ofercie publicznej",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-318",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "typ": "teoria",
+  "tresc": "W odniesieniu do sprawozdania o wynagrodzeniach w spółce notowanej na rynku regulowanym nie jest prawdą, że:",
+  "odpowiedzi": {
+   "A": "podlega ocenie biegłego rewidenta",
+   "B": "jest udostępniane na stronie spółki co najmniej przez 10 lat",
+   "C": "sporządza je zarząd spółki",
+   "D": "walne zgromadzenie opiniuje je uchwałą o charakterze doradczym"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Sprawozdanie sporządza rada nadzorcza, ponieważ dotyczy ono także wynagrodzeń zarządu. Pozostałe zdania są prawdziwe. Negatywna opinia walnego nie unieważnia wypłaconych wynagrodzeń.",
+  "podstawa": "art. 90g ustawy o ofercie publicznej",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-319",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Oferta publiczna i prospekt",
+  "typ": "teoria",
+  "tresc": "Rozważ oferty publiczne: I. obligacji o nominale 100 000 euro sprzedawanych po 97 000 euro; II. akcji, w której każdy inwestor musi zapłacić co najmniej 100 000 euro; III. akcji o wartości 20 mln euro kierowanej do dokładnie 150 osób prywatnych w Polsce. Ze zwolnień z obowiązku prospektu opartych na nominale, kwocie zakupu lub liczbie osób korzystają:",
+  "odpowiedzi": {
+   "A": "I, II",
+   "B": "I, III",
+   "C": "II",
+   "D": "I, II, III"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "W pierwszym przypadku liczy się nominał, więc dyskonto nie szkodzi, a w drugim kwota płacona przez każdego inwestora. Zwolnienie dla małej grupy wymaga mniej niż 150 osób, a zatem najwyżej 149. Oferta do dokładnie 150 osób już go nie spełnia.",
+  "podstawa": "art. 1 ust. 4 lit. b-d rozporządzenia (UE) 2017/1129",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-320",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Giełdy towarowe",
+  "typ": "teoria",
+  "tresc": "Spółka prowadząca giełdę towarową od ponad 6 miesięcy nie prowadzi działalności objętej zezwoleniem. Kto może cofnąć to zezwolenie?",
+  "odpowiedzi": {
+   "A": "minister właściwy do spraw gospodarki na wniosek KNF",
+   "B": "KNF na wniosek ministra właściwego do spraw gospodarki",
+   "C": "Prezes Urzędu Regulacji Energetyki",
+   "D": "KNF samodzielnie, w ramach bieżącego nadzoru"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Zezwolenie wydaje i cofa minister właściwy do spraw gospodarki, a przy cofnięciu działa na wniosek KNF. Komisja sprawuje bieżący nadzór, ale zezwolenia sama nie odbiera. Odwrócenie tych ról to najczęstsza pomyłka w tym temacie.",
+  "podstawa": "art. 24 ustawy o giełdach towarowych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-321",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Giełdy towarowe",
+  "typ": "teoria",
+  "tresc": "Spółka zamierza prowadzić giełdę towarową, na której przedmiotem obrotu będą energia elektryczna i pszenica. Nie planuje prowadzenia rynku regulowanego. Jaki jest najniższy kapitał zakładowy tej spółki?",
+  "odpowiedzi": {
+   "A": "1 000 000 zł",
+   "B": "10 000 000 zł",
+   "C": "3 000 000 zł",
+   "D": "500 000 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Kapitał 1 mln zł wystarcza tylko giełdzie, na której handluje się wyłącznie rzeczami oznaczonymi co do gatunku. Energia elektryczna wyklucza ten wyjątek, więc obowiązuje 3 mln zł. Kwota 10 mln zł dotyczy kapitału własnego spółki prowadzącej także rynek regulowany.",
+  "podstawa": "art. 5 ustawy o giełdach towarowych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-322",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Giełdy towarowe",
+  "typ": "teoria",
+  "tresc": "Rozważ: I. pszenicę określonej klasy; II. prawa majątkowe wynikające ze świadectw efektywności energetycznej; III. uprawnienia do emisji gazów cieplarnianych. Towarami giełdowymi w rozumieniu ustawy o giełdach towarowych mogą być:",
+  "odpowiedzi": {
+   "A": "I, II",
+   "B": "II, III",
+   "C": "I, II, III",
+   "D": "I"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Pszenica jest rzeczą oznaczoną co do gatunku, a prawa ze świadectw efektywności energetycznej ustawa wymienia wprost. Uprawnienia do emisji brzmią podobnie do praw ze świadectw, ale są instrumentem finansowym.",
+  "podstawa": "art. 2 pkt 2 ustawy o giełdach towarowych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-323",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Giełdy towarowe",
+  "typ": "teoria",
+  "tresc": "Kto uchwala regulamin giełdy towarowej?",
+  "odpowiedzi": {
+   "A": "rada nadzorcza spółki prowadzącej giełdę",
+   "B": "minister właściwy do spraw gospodarki",
+   "C": "Komisja Nadzoru Finansowego",
+   "D": "walne zgromadzenie spółki prowadzącej giełdę"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Regulamin giełdy uchwala rada nadzorcza spółki. KNF wyraża zgodę na jego zmiany, lecz go nie uchwala. Walne zgromadzenie zatwierdza regulamin w giełdowej izbie rozrachunkowej, stąd częste pomylenie obu instytucji.",
+  "podstawa": "ustawa o giełdach towarowych, przepisy o regulaminie giełdy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-324",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Giełdy towarowe",
+  "typ": "teoria",
+  "tresc": "Grupa producentów rolnych jest członkiem giełdy towarowej. Jaką transakcję może na niej zawrzeć?",
+  "odpowiedzi": {
+   "A": "zakup energii elektrycznej na własny rachunek",
+   "B": "sprzedaż pszenicy na rachunek sąsiedniej spółdzielni",
+   "C": "sprzedaż pszenicy na własny rachunek",
+   "D": "zakup praw ze świadectw pochodzenia na rachunek klienta"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Grupa producentów rolnych może obracać tylko rzeczami oznaczonymi co do gatunku i tylko na własny rachunek. Działanie na cudzy rachunek jest zadaniem pośredników, np. towarowych domów maklerskich. Energia i prawa majątkowe wykraczają poza jej uprawnienia.",
+  "podstawa": "art. 9 ustawy o giełdach towarowych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-325",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Giełdy towarowe",
+  "typ": "obliczenia",
+  "tresc": "Inwestor ma 18% głosów w towarowym domu maklerskim i chce dokupić akcje dające 3% głosów. Co musi zrobić?",
+  "odpowiedzi": {
+   "A": "uzyskać wcześniej zgodę ministra właściwego do spraw gospodarki",
+   "B": "zawiadomić KNF w ciągu 14 dni po zakupie akcji",
+   "C": "uzyskać wcześniej zgodę KNF, bo przekroczy próg 20%",
+   "D": "nic, bo pierwszy próg wymagający zgody to 25% głosów"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Po zakupie inwestor będzie miał 21% głosów, a zgody KNF wymaga osiągnięcie lub przekroczenie 10, 20, 33 i 50%. Zgoda musi być wcześniejsza, samo zawiadomienie po fakcie nie wystarcza. Minister decyduje o zezwoleniu na giełdę, nie o akcjonariuszach pośrednika.",
+  "podstawa": "art. 48 ustawy o giełdach towarowych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-326",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Giełdy towarowe",
+  "typ": "teoria",
+  "tresc": "Na giełdzie towarowej transakcję zawarł podmiot, który nie należy do kręgu uprawnionych do jej zawierania. Jaki jest skutek?",
+  "odpowiedzi": {
+   "A": "transakcja jest zawieszona do czasu przyjęcia podmiotu na giełdę",
+   "B": "transakcja jest nieważna",
+   "C": "transakcja jest ważna, ale grozi za nią kara pieniężna",
+   "D": "transakcja jest ważna po zatwierdzeniu przez KNF"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Ustawa wprost przewiduje nieważność transakcji zawartej przez osobę nieuprawnioną. Skutek ten nie zależy od decyzji KNF ani od późniejszego uzyskania członkostwa. Inaczej jest np. przy przekroczeniu limitów inwestycyjnych funduszu, które nie unieważnia transakcji.",
+  "podstawa": "art. 9 ust. 10 ustawy o giełdach towarowych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-327",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Giełdy towarowe",
+  "typ": "teoria",
+  "tresc": "W odniesieniu do umowy o świadczenie usług brokerskich zawieranej przez towarowy dom maklerski nie jest prawdą, że:",
+  "odpowiedzi": {
+   "A": "do zleceń stosuje się odpowiednio przepisy o komisie",
+   "B": "dom maklerski zawiera transakcje we własnym imieniu",
+   "C": "dla swojej ważności może być zawarta w formie ustnej",
+   "D": "skutki gospodarcze transakcji ponosi klient"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Umowa wymaga formy pisemnej pod rygorem nieważności, więc ustalenia ustne nie wystarczą. Towarowy dom maklerski działa we własnym imieniu na rachunek klienta. Jest to konstrukcja komisu, dlatego zysk i strata należą do klienta.",
+  "podstawa": "art. 38b ustawy o giełdach towarowych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-328",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Giełdy towarowe",
+  "typ": "teoria",
+  "tresc": "W odniesieniu do giełdy towarowej nie jest prawdą, że:",
+  "odpowiedzi": {
+   "A": "na jedną akcję prowadzącej ją spółki przypada jeden głos",
+   "B": "bieżący nadzór nad nią sprawuje minister właściwy do spraw gospodarki",
+   "C": "może ją prowadzić wyłącznie spółka akcyjna",
+   "D": "przedstawiciel KNF może uczestniczyć w walnych zgromadzeniach prowadzącej ją spółki"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Minister wydaje zezwolenie, ale na co dzień giełdę nadzoruje KNF. Stąd uprawnienie jej przedstawiciela do wstępu do siedziby giełdy i udziału w walnych zgromadzeniach. Zdania o formie prawnej i jednym głosie na akcję są zgodne z ustawą.",
+  "podstawa": "ustawa o giełdach towarowych, przepisy o spółce prowadzącej giełdę i nadzorze",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-329",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Komercjalizacja i prywatyzacja",
+  "typ": "obliczenia",
+  "tresc": "Spółkę powstałą z komercjalizacji wpisano do rejestru przedsiębiorców 3 sierpnia. Który dzień jest dniem komercjalizacji?",
+  "odpowiedzi": {
+   "A": "1 stycznia następnego roku",
+   "B": "3 września",
+   "C": "3 sierpnia",
+   "D": "1 września"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Dniem komercjalizacji jest pierwszy dzień miesiąca następującego po miesiącu wpisu, tutaj 1 września. Sama data wpisu jeszcze nim nie jest. Ustawa nie liczy pełnego miesiąca od wpisu i nie czeka na nowy rok.",
+  "podstawa": "art. 10 ustawy o komercjalizacji i niektórych uprawnieniach pracowników",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-330",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Komercjalizacja i prywatyzacja",
+  "typ": "obliczenia",
+  "tresc": "Skarb Państwa zbył pierwsze akcje spółki 15 maja 2026 r., a uprawniony pracownik otrzymał nieodpłatnie akcje 20 października 2026 r. Pracownik jest członkiem zarządu tej spółki. Do kiedy obowiązuje zakaz sprzedaży jego akcji?",
+  "odpowiedzi": {
+   "A": "do 20 października 2029 r.",
+   "B": "do 15 maja 2029 r.",
+   "C": "do 20 października 2028 r.",
+   "D": "do 15 maja 2028 r."
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Zakaz biegnie od zbycia pierwszych akcji przez Skarb Państwa, a nie od wydania akcji pracownikowi. Dla członka zarządu trwa 3 lata, więc kończy się 15 maja 2029 r. Data 15 maja 2028 r. byłaby właściwa dla pracownika spoza zarządu.",
+  "podstawa": "art. 38 ustawy o komercjalizacji i niektórych uprawnieniach pracowników",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-331",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Komercjalizacja i prywatyzacja",
+  "typ": "obliczenia",
+  "tresc": "Skarb Państwa objął 3 000 000 akcji o nominale 10 zł. Uprawnionych jest 30 pracowników, a średnie miesięczne wynagrodzenie w sektorze przedsiębiorstw przyjęte do obliczeń to 6 000 zł. Przedsiębiorstwo w dniu wykreślenia z rejestru miało zaległości wobec budżetu państwa. Ile akcji najwyżej można wydać pracownikom nieodpłatnie?",
+  "odpowiedzi": {
+   "A": "450 000",
+   "B": "432 000",
+   "C": "774 000",
+   "D": "324 000"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Limit 15% daje 450 000 akcji. Limit wartości to 30 × 18 × 6 000 = 3 240 000 zł, czyli 324 000 akcji po 10 zł, i on rozstrzyga, bo jest niższy. Zaległości wykluczają wyższy limit 24 wynagrodzeń. Właśnie z niego pochodzi wynik 432 000, a 774 000 to błędna suma obu limitów.",
+  "podstawa": "art. 36 ustawy o komercjalizacji i niektórych uprawnieniach pracowników",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-332",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Komercjalizacja i prywatyzacja",
+  "typ": "teoria",
+  "tresc": "Skarb Państwa ma 10% kapitału spółki, której akcji ustawa nie zabrania zbywać, i chce sprzedać wszystkie. Ich wartość rynkowa to 30 mln zł. Czy potrzebna jest zgoda Rady Ministrów?",
+  "odpowiedzi": {
+   "A": "tak, bo zgody wymaga każde zbycie bez wyjątku",
+   "B": "nie, bo wystarcza zgoda KNF na zbycie pakietu",
+   "C": "nie, bo Skarb Państwa ma nie więcej niż 20% kapitału",
+   "D": "tak, bo akcje są warte więcej niż 10 mln zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Zwolnienie ze zgody dotyczy spółek, w których Skarb Państwa ma nie więcej niż 20% kapitału, ale nie działa, gdy wartość rynkowa akcji przekracza 10 mln zł. Trzeba więc zbadać i udział, i wartość. KNF takich zgód nie wydaje.",
+  "podstawa": "art. 11 ustawy o zasadach zarządzania mieniem państwowym",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-333",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Komercjalizacja i prywatyzacja",
+  "typ": "teoria",
+  "tresc": "W odniesieniu do spółki powstałej z komercjalizacji nie jest prawdą, że:",
+  "odpowiedzi": {
+   "A": "pierwsza rada nadzorcza liczy 5 osób, w tym 2 przedstawicieli pracowników",
+   "B": "pracownicy wybierają 2/5 rady nadzorczej także po wejściu do niej innych akcjonariuszy",
+   "C": "dyrektor przedsiębiorstwa zostaje prezesem pierwszego zarządu, chyba że odmówi",
+   "D": "bilans zamknięcia przedsiębiorstwa państwowego staje się bilansem otwarcia spółki"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Proporcja 2/5 obowiązuje tylko wtedy, gdy Skarb Państwa jest jedynym akcjonariuszem. Później pracownicy mają 2, 3 albo 4 miejsca, zależnie od wielkości rady. Pozostałe zdania opisują ustawowe skutki komercjalizacji.",
+  "podstawa": "ustawa o komercjalizacji i niektórych uprawnieniach pracowników, przepisy o organach spółki",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-334",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Komercjalizacja i prywatyzacja",
+  "typ": "teoria",
+  "tresc": "Dyrektor przedsiębiorstwa państwowego chce komercjalizacji, ale rada pracownicza odmawia podpisania wniosku. Czy komercjalizacja jest mimo to możliwa?",
+  "odpowiedzi": {
+   "A": "tak, bo wniosek samego dyrektora zastępuje wniosek wspólny",
+   "B": "tak, jeżeli organ założycielski podejmie ją z własnej inicjatywy",
+   "C": "nie, chyba że zgodę zamiast rady wyrazi sąd rejestrowy",
+   "D": "nie, bo rada pracownicza ma prawo ostatecznego sprzeciwu"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Wniosek o komercjalizację dyrektor i rada pracownicza składają wspólnie, więc sam podpis dyrektora nie wystarcza. Organ założycielski może jednak działać także z własnej inicjatywy. Sprzeciw rady mu tego nie uniemożliwia, a sąd rejestrowy jej nie zastępuje.",
+  "podstawa": "ustawa o komercjalizacji i niektórych uprawnieniach pracowników, przepisy o wszczęciu komercjalizacji",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-335",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "typ": "obliczenia",
+  "tresc": "Klient kupił na GPW akcje w czwartek 18 marca 2027 r. Kiedy standardowo nastąpi rozrachunek tej transakcji?",
+  "odpowiedzi": {
+   "A": "we wtorek 23 marca",
+   "B": "w piątek 19 marca",
+   "C": "w sobotę 20 marca",
+   "D": "w poniedziałek 22 marca"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Rozrachunek transakcji akcjami odbywa się w cyklu T+2, liczonym w dniach roboczych: piątek i poniedziałek. Piątek odpowiadałby cyklowi T+1, który w Unii ma obowiązywać od października 2027 r. Sobota wynika z liczenia dni kalendarzowych, a wtorek z cyklu T+3.",
+  "podstawa": "art. 5 rozporządzenia (UE) nr 909/2014",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-336",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "typ": "obliczenia",
+  "tresc": "Klient miał w domu maklerskim Alfa środki o równowartości 25 000 euro, a w domu maklerskim Beta 8 000 euro. Oba domy upadły, a środki są objęte systemem rekompensat. Jaką łączną rekompensatę otrzyma klient?",
+  "odpowiedzi": {
+   "A": "30 000 euro",
+   "B": "27 600 euro",
+   "C": "20 100 euro",
+   "D": "29 700 euro"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Limity liczy się osobno dla każdego domu maklerskiego. W Alfie ochrona kończy się na 22 000 euro: 3 000 + 90% × 19 000 = 20 100 euro, w Becie 3 000 + 90% × 5 000 = 7 500 euro. Kwota 20 100 euro zakłada jeden limit dla obu domów, 29 700 euro to 90% wszystkich środków, a 30 000 euro pomija redukcję do 90%.",
+  "podstawa": "system rekompensat, art. 132-146 ustawy o obrocie instrumentami finansowymi",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-337",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "typ": "teoria",
+  "tresc": "Upadł dom maklerski. Jego klientami byli: I. gmina; II. osoba fizyczna mająca 3% akcji tego domu; III. główny księgowy tego domu. Systemem rekompensat nie są objęci:",
+  "odpowiedzi": {
+   "A": "II, III",
+   "B": "III",
+   "C": "I, III",
+   "D": "I, II, III"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Ustawa wyłącza jednostki samorządu terytorialnego oraz osoby kierujące domem maklerskim, w tym głównego księgowego. Akcjonariusz traci ochronę dopiero od 5% głosów lub kapitału, więc osoba z 3% jest chroniona. Pominięcie gminy wynika z mylnego przekonania, że samorząd traktuje się jak zwykłego klienta.",
+  "podstawa": "art. 132 ustawy o obrocie instrumentami finansowymi",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-338",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "typ": "obliczenia",
+  "tresc": "Uczestnik rozliczający stał się niewypłacalny, a strata z jego pozycji wynosi 15 mln zł. Jego depozyty zabezpieczające to 10 mln zł, a wpłata do funduszu zabezpieczającego 3 mln zł. Jaka kwota obciąży w następnej kolejności wydzielony kapitał KDPW_CCP?",
+  "odpowiedzi": {
+   "A": "5 mln zł",
+   "B": "15 mln zł",
+   "C": "2 mln zł",
+   "D": "0 zł, bo resztę pokrywają pozostali uczestnicy"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Najpierw zużywa się środki uczestnika, który zawinił: 10 + 3 = 13 mln zł. Brakujące 2 mln zł pokrywa wydzielony kapitał KDPW_CCP, a wpłaty pozostałych uczestników są dopiero następne. Kwota 5 mln zł pomija wpłatę niewypłacalnego uczestnika do funduszu.",
+  "podstawa": "zasady systemu gwarantowania rozliczeń KDPW_CCP, art. 45 rozporządzenia (UE) nr 648/2012",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-339",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "typ": "obliczenia",
+  "tresc": "Dom maklerski kupił jednego dnia 8 000 akcji spółki po 30 zł i sprzedał 5 000 tych samych akcji po 32 zł. Do czego jest zobowiązany lub uprawniony po kompensacji obu transakcji?",
+  "odpowiedzi": {
+   "A": "otrzyma 3 000 akcji i zapłaci 80 000 zł",
+   "B": "otrzyma 3 000 akcji i zapłaci 90 000 zł",
+   "C": "otrzyma 8 000 akcji i zapłaci 240 000 zł",
+   "D": "wyda 3 000 akcji i otrzyma 80 000 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Kompensuje się osobno papiery i pieniądze: 8 000 - 5 000 = 3 000 akcji do otrzymania oraz 240 000 - 160 000 = 80 000 zł do zapłaty. Kwota 90 000 zł powstaje z błędnego pomnożenia salda akcji przez cenę zakupu. Kwota 240 000 zł to samo kupno, bez kompensacji.",
+  "podstawa": "rozliczanie transakcji, art. 45b ustawy o obrocie instrumentami finansowymi",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-340",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "typ": "teoria",
+  "tresc": "Akcjonariusz ma 15% akcji KDPW i zamierza zwiększyć swój udział do 25%. Co go obowiązuje?",
+  "odpowiedzi": {
+   "A": "nic, bo obowiązki zaczynają się po przekroczeniu 40% głosów",
+   "B": "zawiadomienie KNF dopiero po nabyciu akcji, w ciągu 14 dni",
+   "C": "zawiadomienie KNF, która ma 3 miesiące na zgłoszenie sprzeciwu",
+   "D": "uzyskanie zgody rady nadzorczej KDPW w ciągu 2 tygodni"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Przejście z 15% do 25% przekracza próg 20%, a zawiadamia się o samym zamiarze nabycia. Progi zawiadomienia to 10, 20, 33 i 50%. Wartość 40% ogranicza wykonywanie głosów, a dwa tygodnie rady nadzorczej dotyczą odwołania w sprawie uczestnictwa w depozycie.",
+  "podstawa": "przepisy o akcjonariuszach KDPW, art. 46-47 ustawy o obrocie instrumentami finansowymi",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-341",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "typ": "teoria",
+  "tresc": "Spółka emituje obligacje, których nie zamierza wprowadzać na rynek regulowany ani do ASO. Zawarła umowę z agentem emisji. Z jaką chwilą powstają prawa z tych obligacji?",
+  "odpowiedzi": {
+   "A": "z chwilą zapisu w ewidencji prowadzonej przez agenta emisji",
+   "B": "z chwilą podjęcia uchwały o emisji obligacji",
+   "C": "z chwilą zawarcia umowy z agentem emisji",
+   "D": "z chwilą zapłaty ceny emisyjnej na rachunek emitenta"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Prawa powstają z chwilą pierwszego zapisu w ewidencji osób uprawnionych, którą tworzy agent emisji. Wpłata pieniędzy jeszcze nie czyni inwestora obligatariuszem. Uchwała i umowa z agentem to wcześniejsze kroki, przy czym umowę zawiera się przed proponowaniem nabycia.",
+  "podstawa": "art. 7a ustawy o obrocie instrumentami finansowymi",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-342",
+  "dzial": "Zagadnienia prawne",
+  "temat": "KDPW i KDPW_CCP",
+  "typ": "teoria",
+  "tresc": "W odniesieniu do rozliczenia i rozrachunku transakcji nie jest prawdą, że:",
+  "odpowiedzi": {
+   "A": "zasada DvP wiąże wydanie papierów z zapłatą za nie",
+   "B": "rozliczenie poprzedza rozrachunek transakcji",
+   "C": "rozrachunek transakcji z rynku regulowanego należy do zadań KDPW",
+   "D": "rozliczenie to faktyczne przeniesienie papierów na konta uczestników"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Rozliczenie to ustalenie wysokości świadczeń stron i zajmuje się nim KDPW_CCP. Faktyczne przeniesienie papierów i pieniędzy to rozrachunek, który przeprowadza KDPW. W mowie potocznej oba słowa się zamienia, w ustawie mają różne znaczenia.",
+  "podstawa": "art. 45b i 48 ustawy o obrocie instrumentami finansowymi",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-343",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "typ": "obliczenia",
+  "tresc": "Kurs akcji z prawem poboru wynosi 60 zł, a cena emisyjna nowej akcji 45 zł. Do objęcia jednej nowej akcji potrzebne są cztery prawa poboru. Jaki jest teoretyczny kurs akcji po odłączeniu prawa?",
+  "odpowiedzi": {
+   "A": "45,00 zł",
+   "B": "56,25 zł",
+   "C": "57,00 zł",
+   "D": "52,50 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Cztery stare akcje po 60 zł i jedna nowa po 45 zł są warte razem 285 zł, a na jedną z pięciu przypada 57 zł. Wartość prawa to 3 zł. Wynik 56,25 zł powstaje, gdy różnicę 15 zł podzieli się przez 4 zamiast przez 5, a 52,50 zł to zwykła średnia dwóch cen.",
+  "podstawa": "teoretyczna wartość prawa poboru",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-344",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "typ": "teoria",
+  "tresc": "Klient może zarabiać na wzroście ceny miedzi przez certyfikat strukturyzowany wyemitowany przez bank i notowany na giełdzie albo przez kontrakt CFD z platformy internetowej. Jak zakwalifikować te produkty?",
+  "odpowiedzi": {
+   "A": "oba są papierami wartościowymi, bo zależą od tej samej ceny",
+   "B": "żaden nie jest instrumentem finansowym, bo miedź jest towarem",
+   "C": "papierem wartościowym jest certyfikat, a CFD tylko instrumentem finansowym",
+   "D": "papierem wartościowym jest CFD, a certyfikat tylko instrumentem finansowym"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Certyfikat strukturyzowany jest zbywalnym prawem pochodnym powstałym w wyniku emisji, więc jest papierem wartościowym. CFD to umowa między klientem a firmą inwestycyjną. O kwalifikacji decyduje konstrukcja prawna, a nie to, od czego zależy zysk.",
+  "podstawa": "art. 2 i art. 3 pkt 1 ustawy o obrocie instrumentami finansowymi",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-345",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "typ": "obliczenia",
+  "tresc": "Inwestor kupił na giełdzie 200 praw do akcji po 25 zł. Cena emisyjna wynosiła 20 zł. Sąd prawomocnie odmówił wpisu podwyższenia kapitału, a warunki emisji przewidują zwrot wpłat równych cenie emisyjnej. Jaki jest wynik inwestora bez prowizji i odsetek?",
+  "odpowiedzi": {
+   "A": "strata 5 000 zł",
+   "B": "strata 1 000 zł",
+   "C": "strata 4 000 zł",
+   "D": "wynik zerowy"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Prawa do akcji wygasają, a zwrot obejmuje to, co wpłacono spółce: 200 × 20 = 4 000 zł. Inwestor zapłacił na giełdzie 5 000 zł, więc traci 1 000 zł. Wynik zerowy zakładałby zwrot ceny giełdowej, a strata 5 000 zł brak jakiegokolwiek zwrotu.",
+  "podstawa": "art. 3 pkt 29 ustawy o obrocie instrumentami finansowymi",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-346",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "typ": "teoria",
+  "tresc": "W odniesieniu do listów zastawnych nie jest prawdą, że:",
+  "odpowiedzi": {
+   "A": "publiczny list zastawny opiera się na kredytach z udziałem lub gwarancją podmiotów publicznych",
+   "B": "zabezpieczenie wpisane do rejestru przewyższa wartość nominalną listów w obrocie",
+   "C": "uprawniony może w każdej chwili zażądać wykupu przed terminem",
+   "D": "emitować je może wyłącznie bank hipoteczny"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Posiadacz listu zastawnego nie może żądać wykupu przed terminem. Kto chce wyjść wcześniej, musi znaleźć kupca na rynku. Pozostałe zdania są prawdziwe, a suma zabezpieczenia wynosi co najmniej 105% nominału listów w obrocie.",
+  "podstawa": "ustawa o listach zastawnych i bankach hipotecznych",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-347",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "typ": "teoria",
+  "tresc": "Rozważ: I. jednostki uczestnictwa funduszu otwartego; II. uprawnienia do emisji; III. certyfikaty inwestycyjne. Instrumentami finansowymi, które nie są papierami wartościowymi, są:",
+  "odpowiedzi": {
+   "A": "II, III",
+   "B": "I",
+   "C": "I, III",
+   "D": "I, II"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Jednostki uczestnictwa i uprawnienia do emisji ustawa wymienia wśród instrumentów finansowych, ale poza papierami wartościowymi. Certyfikat inwestycyjny jest zbywalny i emitowany przez fundusz zamknięty, dlatego jest papierem wartościowym. Uprawnienia do emisji często pomija się błędnie, bo kojarzą się z ochroną środowiska.",
+  "podstawa": "art. 2 i art. 3 pkt 1 ustawy o obrocie instrumentami finansowymi",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "prawo-348",
+  "dzial": "Zagadnienia prawne",
+  "temat": "Papiery wartościowe i instrumenty finansowe",
+  "typ": "teoria",
+  "tresc": "Piekarnia wystawiła weksel trasowany, w którym poleciła hurtowni zapłacić młynowi 20 000 zł. Hurtownia jeszcze go nie podpisała. Kto w tej chwili odpowiada wekslowo za zapłatę?",
+  "odpowiedzi": {
+   "A": "piekarnia i hurtownia solidarnie",
+   "B": "piekarnia jako wystawca weksla",
+   "C": "hurtownia, bo wskazano ją jako trasata",
+   "D": "młyn jako remitent weksla"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Trasat staje się zobowiązany z weksla dopiero po akcepcie, czyli złożeniu podpisu na wekslu. Do tego czasu za przyjęcie i zapłatę odpowiada wystawca. Młyn jako remitent jest wierzycielem, a nie dłużnikiem.",
+  "podstawa": "art. 9 i 28 Prawa wekslowego",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
  }
 ]

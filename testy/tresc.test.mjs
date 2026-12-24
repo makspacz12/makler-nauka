@@ -67,3 +67,15 @@ test('wzór w podglądzie jest zwykłym tekstem', () => {
   assert.equal(wzorTekstem('\\Delta P/P\\approx -MD\\cdot\\Delta y'), 'Δ P/P≈ -MD·Δ y');
   assert.equal(wzorTekstem('r = \\frac{N-P}{P}\\cdot\\frac{360}{t}'), 'r = (N-P)/P·360/t');
 });
+test('rozwiązania zadań i typowe błędy są zwijane, a ich adresy zostają', () => {
+  const t = zrob({ 'tresci/prawo/01-a.md': '---\ntytul: A\ndzial: prawo\n---\n## Zadania z rozwiązaniem\n\n**Zadanie 1.** Ile?\n\n1. Pięć.\n\n**Zadanie 2.** Od razu **7**.\n\n## Typowe błędy\n\n### Pomyłka 1: zła stopa\n\nOpis.\n\n### Pomyłka 2: brak podatku\n\nOpis 2.\n\n## Do zapamiętania\n\n- x\n' });
+  const h = t.lekcje[0].html;
+  assert.equal((h.match(/<details/g) ?? []).length, 3); assert.equal((h.match(/<\/details>/g) ?? []).length, 3);
+  assert.match(h, /Ile\?<\/p>\s*<details class="zwin rozw"><summary>Pokaż rozwiązanie/);
+  assert.match(h, /id="pomylka-1-zla-stopa"><summary>Zła stopa/);
+  assert.ok(h.lastIndexOf('</details>') < h.indexOf('do-zapamietania'));
+});
+test('wzór ze spacją przed końcowym znakiem dolara też działa', () => {
+  const h = zrob({ 'tresci/x/01.md': lekcja + 'Razem $8 \\cdot 2 = $ **16**, a kwoty $5 i $ 6 zostają.' }).lekcje[0].html;
+  assert.equal((h.match(/class="katex"/g) ?? []).length, 1); assert.match(h, /\$5 i \$ 6/);
+});

@@ -74,8 +74,8 @@
   "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), system animatora rynku",
   "zrodlo": "KNF, egzamin 2023-03-19, pytanie 4",
   "trudnosc": 3,
-  "nieaktualne": false,
-  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+  "nieaktualne": true,
+  "uwaga": "Dawna zasada z systemu UTP. W systemie WATS harmonogram i zlecenia w systemie animatora rynku są inne. Obecny opis jest w lekcjach o fazach sesji i o zleceniach."
  },
  {
   "id": "knf-2023-03-19-005",
@@ -171,8 +171,8 @@
   "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), dogrywka",
   "zrodlo": "KNF, egzamin 2023-03-19, pytanie 9",
   "trudnosc": 3,
-  "nieaktualne": false,
-  "uwaga": "Zleceń PEG i warunku MWW nie ma w systemie WATS. Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+  "nieaktualne": true,
+  "uwaga": "Dawna zasada z systemu UTP: w dogrywce wolno było składać tylko zlecenia LIMIT z kursem zamknięcia. W WATS dozwolone są zlecenia z dowolnym limitem, a transakcje i tak następują po kursie dogrywki. Szczegóły są w lekcji o fazach sesji."
  },
  {
   "id": "knf-2023-03-19-010",
@@ -287,8 +287,8 @@
   "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW) w systemie UTP, warunek WUJ",
   "zrodlo": "KNF, egzamin 2023-03-19, pytanie 15",
   "trudnosc": 3,
-  "nieaktualne": true,
-  "uwaga": "Pytanie nieaktualne: według opisu zmian GPW w systemie WATS minimum dla WUJ to minimalna jednostka transakcyjna."
+  "nieaktualne": false,
+  "uwaga": "Próg 50 000 zł (10 000 EUR) obowiązuje także w systemie WATS."
  },
  {
   "id": "knf-2023-03-19-016",
@@ -307,7 +307,8 @@
   "podstawa": "Ustawa o obrocie instrumentami finansowymi, dopuszczenie do obrotu",
   "zrodlo": "KNF, egzamin 2023-03-19, pytanie 16",
   "trudnosc": 2,
-  "nieaktualne": false
+  "nieaktualne": true,
+  "uwaga": "Pytanie nieaktualne: ustawa z 16 sierpnia 2023 r. skróciła ten termin z 14 do 7 dni. Dziś poprawną odpowiedzią byłoby 7 dni."
  },
  {
   "id": "knf-2023-03-19-017",
@@ -870,8 +871,8 @@
   "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), zlecenia PKC w arkuszu",
   "zrodlo": "KNF, egzamin 2023-03-19, pytanie 45",
   "trudnosc": 3,
-  "nieaktualne": false,
-  "uwaga": "W systemie WATS zlecenie PKC nie czeka w arkuszu w notowaniach ciągłych, więc taka sytuacja może już nie wystąpić. Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+  "nieaktualne": true,
+  "uwaga": "Pytanie nieaktualne: w systemie WATS zlecenie PKC nie czeka w arkuszu w notowaniach ciągłych, więc taka sytuacja już nie wystąpi."
  },
  {
   "id": "knf-2023-03-19-046",
@@ -2084,8 +2085,8 @@
   "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), fazy sesji",
   "zrodlo": "KNF, egzamin 2023-03-19, pytanie 108",
   "trudnosc": 2,
-  "nieaktualne": false,
-  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+  "nieaktualne": true,
+  "uwaga": "Dawna zasada z systemu UTP: w dogrywce wolno było składać tylko zlecenia LIMIT z kursem zamknięcia. W WATS dozwolone są zlecenia z dowolnym limitem, a transakcje i tak następują po kursie dogrywki. Szczegóły są w lekcji o fazach sesji."
  },
  {
   "id": "knf-2023-03-19-109",
@@ -2235,7 +2236,7 @@
   },
   "poprawna": "D",
   "wyjasnienie": "Alternatywne spółki inwestycyjne stosują ustawę bez względu na wielkość przychodów. Progi dotyczą m.in. osób fizycznych i spółek osobowych.",
-  "podstawa": "Ustawa o rachunkowości, art. 2 ust. 1",
+  "podstawa": "Ustawa o rachunkowości, art. 2 ust. 1 i 2b",
   "zrodlo": "KNF, egzamin 2023-03-19, pytanie 116",
   "trudnosc": 2,
   "nieaktualne": false

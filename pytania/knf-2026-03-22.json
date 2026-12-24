@@ -816,7 +816,7 @@
   },
   "poprawna": "B",
   "wyjasnienie": "Na rachunku derywatów zapisuje się instrumenty pochodne dopuszczone do obrotu zorganizowanego. CFD z rynku pozagiełdowego firma prowadzi w osobnej ewidencji.",
-  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 4 i 8a",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 4a",
   "zrodlo": "KNF, egzamin 2026-03-22, pytanie 43",
   "trudnosc": 2,
   "nieaktualne": false
@@ -2097,7 +2097,7 @@
   },
   "poprawna": "B",
   "wyjasnienie": "Roszczenia z obligacji, także okresowe, przedawniają się po 10 latach. Zdanie B podaje 5 lat.",
-  "podstawa": "Ustawa o obligacjach, art. 8",
+  "podstawa": "Ustawa o obligacjach, art. 14",
   "zrodlo": "KNF, egzamin 2026-03-22, pytanie 110",
   "trudnosc": 1,
   "nieaktualne": false
@@ -2212,12 +2212,11 @@
    "D": "może świadczyć nieodpłatnie doradztwo inwestycyjne oraz oferowanie instrumentów finansowych w odniesieniu do jednostek uczestnictwa lub tytułów uczestnictwa instytucji wspólnego inwestowania, w zakresie których podmiot ten posiada zezwolenie na pośredniczenie w przyjmowaniu i przekazywaniu zleceń"
   },
   "poprawna": "D",
-  "wyjasnienie": "Podmiot z samym zezwoleniem na pośrednictwo nie może udzielać nieodpłatnie doradztwa inwestycyjnego ani oferować instrumentów w opisany sposób. To działalność maklerska z osobnymi wymogami.",
-  "podstawa": "Ustawa o funduszach inwestycyjnych, art. 32",
+  "wyjasnienie": "Ustawa pozwala takiemu podmiotowi świadczyć nieodpłatne doradztwo inwestycyjne dotyczące jednostek i tytułów, w których pośredniczy. Nie pozwala natomiast na oferowanie instrumentów finansowych, które jest działalnością maklerską. Zdanie D łączy jedno z drugim i dlatego jest nieprawdziwe.",
+  "podstawa": "Ustawa o funduszach inwestycyjnych, art. 32 ust. 2b",
   "zrodlo": "KNF, egzamin 2026-03-22, pytanie 116",
   "trudnosc": 3,
-  "nieaktualne": false,
-  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+  "nieaktualne": false
  },
  {
   "id": "knf-2026-03-22-117",

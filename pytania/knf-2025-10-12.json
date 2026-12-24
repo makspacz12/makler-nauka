@@ -876,7 +876,7 @@
    "D": "II, IV"
   },
   "poprawna": "B",
-  "wyjasnienie": "Świadectwo blokuje papiery do czasu utraty ważności. Te same papiery można jednak wskazać w kilku świadectwach, jeśli służą różnym celom, np. udziałowi w walnym i dochodzeniu roszczeń.",
+  "wyjasnienie": "Świadectwo blokuje papiery do czasu utraty ważności. Te same papiery można jednak wskazać w kilku świadectwach, jeżeli każde służy innemu celowi. Do udziału w walnym zgromadzeniu świadectwo depozytowe nie służy: potrzebne jest zaświadczenie o prawie uczestnictwa.",
   "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 9-12",
   "zrodlo": "KNF, egzamin 2025-10-12, pytanie 47",
   "trudnosc": 3,
@@ -1164,7 +1164,7 @@
    "D": "indeksowania (ang. indexing)"
   },
   "poprawna": "D",
-  "wyjasnienie": "Podstawowa strategia pasywna to indeksowanie, czyli odwzorowanie indeksu obligacji. Immunizacja należy do strategii dopasowania, a B i C są aktywne.",
+  "wyjasnienie": "Podstawowa strategia pasywna to indeksowanie, czyli odwzorowanie indeksu obligacji. Immunizację KNF traktuje jako osobną grupę strategii, a B i C są aktywne.",
   "podstawa": "Strategie inwestowania w obligacje",
   "zrodlo": "KNF, egzamin 2025-10-12, pytanie 62",
   "trudnosc": 1,
@@ -1223,7 +1223,7 @@
   },
   "poprawna": "D",
   "wyjasnienie": "Zapisów na rachunku derywatów dokonuje się po rozliczeniu, a nie po rozrachunku. Zdanie D zamienia te dwa pojęcia.",
-  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 8a",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 4a",
   "zrodlo": "KNF, egzamin 2025-10-12, pytanie 65",
   "trudnosc": 3,
   "nieaktualne": false
@@ -1801,7 +1801,7 @@
   "zrodlo": "KNF, egzamin 2025-10-12, pytanie 95",
   "trudnosc": 2,
   "nieaktualne": false,
-  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+  "uwaga": "Dawny podział z systemu UTP na fazę „przed otwarciem” i „otwarcia” (oraz „przed zamknięciem” i „zamknięcia”). W WATS są aukcja otwarcia i aukcja zamknięcia. Obecny podział jest w lekcji o fazach sesji."
  },
  {
   "id": "knf-2025-10-12-096",
@@ -2068,7 +2068,7 @@
   "zrodlo": "KNF, egzamin 2025-10-12, pytanie 109",
   "trudnosc": 3,
   "nieaktualne": false,
-  "uwaga": "Zdanie C także budzi wątpliwości: według standardowej teorii futures na indeks ograniczają ryzyko systematyczne, a nie specyficzne. Klucz KNF wskazuje B."
+  "uwaga": "Zdania C i D też budzą wątpliwości. Według standardowej teorii futures na indeks ograniczają ryzyko systematyczne, a nie specyficzne, a arbitraż pokrycia odsetek nie sprowadza się do samego kosztu waluty. Klucz KNF wskazuje B."
  },
  {
   "id": "knf-2025-10-12-110",

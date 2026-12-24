@@ -587,5 +587,347 @@
   "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
   "trudnosc": 2,
   "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-032",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "obliczenia",
+  "tresc": "Osoba bez rachunku w domu maklerskim zleca w jednym tygodniu trzy powiązane ze sobą operacje po 5 000 euro. Czy transakcja okazjonalna wymaga zastosowania środków bezpieczeństwa finansowego?",
+  "odpowiedzi": {
+   "A": "tak, bo suma powiązanych operacji osiąga 15 000 euro",
+   "B": "nie, bo żadna z operacji nie osiąga 15 000 euro",
+   "C": "nie, bo suma musi być wyższa niż 15 000 euro",
+   "D": "tak, ale tylko wobec trzeciej z tych operacji"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Przy transakcji okazjonalnej próg wynosi 15 000 euro lub więcej, a operacje powiązane się sumuje. Tutaj suma jest równa progowi, więc obowiązek powstaje. Zwrot „ponad 15 000 euro\" pochodzi z innego przepisu, o automatycznej informacji dla GIIF.",
+  "podstawa": "art. 35 ust. 1 ustawy o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-033",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "obliczenia",
+  "tresc": "Równowartość 15 000 euro to 63 000 zł. Do domu maklerskiego wpłynęły: I. wpłata gotówki 65 000 zł; II. wpłata gotówki 63 000 zł; III. przelew 200 000 zł z banku krajowego. Żadna z operacji nie budzi podejrzeń. Informację do GIIF z powodu samej kwoty przekazuje się o:",
+  "odpowiedzi": {
+   "A": "I, III",
+   "B": "I, II, III",
+   "C": "I",
+   "D": "I, II"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Obowiązek dotyczy operacji przekraczających równowartość 15 000 euro, więc wpłata dokładnie 63 000 zł go nie uruchamia. Krajowy transfer przychodzący z innej instytucji obowiązanej jest wyłączony. Zostaje wpłata gotówki 65 000 zł.",
+  "podstawa": "art. 72 ustawy o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-034",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "obliczenia",
+  "tresc": "GIIF potwierdził przyjęcie zawiadomienia o podejrzanej transakcji w środę o 12.00, a w czwartek o 9.00 zażądał blokady rachunku. W tym ani w następnym tygodniu nie ma świąt. Do kiedy najdłużej może trwać blokada na podstawie tego żądania?",
+  "odpowiedzi": {
+   "A": "do wtorku następnego tygodnia do 12.00",
+   "B": "do niedzieli tego samego tygodnia do 12.00",
+   "C": "do czwartku tego samego tygodnia do 12.00",
+   "D": "do środy następnego tygodnia do 9.00"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Czas 96 godzin liczy się od potwierdzenia przyjęcia zawiadomienia, czyli od środy od 12.00, i nie wlicza się do niego sobót ani dni ustawowo wolnych od pracy. Do piątku do 12.00 mija 48 godzin, a kolejne 48 kończy się we wtorek o 12.00. Niedziela wynika z pominięcia tej reguły, środa z liczenia od żądania, a czwartek to koniec 24 godzin, przez które czeka sam dom maklerski.",
+  "podstawa": "art. 86 ust. 5 i art. 92 ustawy o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-035",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "obliczenia",
+  "tresc": "Udziały w spółce będącej klientem mają: spółka X 40%, osoba fizyczna B 35% i osoba fizyczna C 25%. Jedynym wspólnikiem spółki X jest osoba fizyczna D. Kto na podstawie samych udziałów jest beneficjentem rzeczywistym klienta?",
+  "odpowiedzi": {
+   "A": "B, C i D",
+   "B": "tylko D",
+   "C": "B i D",
+   "D": "X i B"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Beneficjentem jest osoba fizyczna mająca bezpośrednio lub pośrednio więcej niż 25% udziałów. Kryterium spełnia B z 35% i D, która przez spółkę X kontroluje 40%. Spółka X nie jest osobą fizyczną, a równe 25% osoby C nie wystarcza.",
+  "podstawa": "art. 2 ust. 2 pkt 1 ustawy o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-036",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "obliczenia",
+  "tresc": "Spółkę z o.o. wpisano do Krajowego Rejestru Sądowego w poniedziałek 8 lutego 2027 r. Do kiedy najpóźniej zgłasza dane do Centralnego Rejestru Beneficjentów Rzeczywistych?",
+  "odpowiedzi": {
+   "A": "do piątku 26 lutego",
+   "B": "do poniedziałku 22 lutego",
+   "C": "do poniedziałku 8 marca",
+   "D": "do poniedziałku 15 lutego"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Spółka ma 14 dni od wpisu, ale nie wlicza się sobót i dni ustawowo wolnych od pracy. Czternasty taki dzień po 8 lutego to piątek 26 lutego. Data 22 lutego liczy dni kalendarzowe, 15 lutego stosuje termin 7 dni właściwy dla innej informacji, a 8 marca cały miesiąc.",
+  "podstawa": "art. 60 ustawy o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-037",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "teoria",
+  "tresc": "W odniesieniu do osób zajmujących eksponowane stanowiska polityczne nie jest prawdą, że:",
+  "odpowiedzi": {
+   "A": "wzmożona ostrożność kończy się w dniu opuszczenia stanowiska",
+   "B": "podobne zasady obejmują małżonka takiej osoby",
+   "C": "status ten sam w sobie nie uzasadnia podejrzenia przestępstwa",
+   "D": "instytucja obowiązana ustala źródło majątku takiego klienta"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Po opuszczeniu stanowiska instytucja nadal stosuje środki odpowiednie do ryzyka, co najmniej przez 12 miesięcy. Pozostałe zdania są prawdziwe. Status oznacza wyższe ryzyko i zgodę kadry kierowniczej, a nie zakaz zawarcia umowy.",
+  "podstawa": "art. 46 ustawy o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-038",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "teoria",
+  "tresc": "Pieniądze z przestępstwa są już na rachunkach bankowych. Sprawcy przelewają je na kilka rachunków maklerskich, kupują obligacje, szybko je sprzedają i przesyłają środki między spółkami. Który to etap prania pieniędzy?",
+  "odpowiedzi": {
+   "A": "maskowanie",
+   "B": "integracja",
+   "C": "lokowanie",
+   "D": "finansowanie terroryzmu"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Seria transakcji, która ma zatrzeć pochodzenie pieniędzy, to maskowanie. Lokowanie nastąpiło wcześniej, przy wprowadzeniu gotówki do systemu. Integracja to dopiero powrót środków jako pozornie legalnego majątku, a finansowanie terroryzmu jest odrębnym przestępstwem.",
+  "podstawa": "art. 299 Kodeksu karnego i klasyczny podział prania pieniędzy na etapy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-039",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "teoria",
+  "tresc": "Dom maklerski zawarł umowę o prowadzenie rachunku papierów wartościowych, choć nie zakończył jeszcze weryfikacji tożsamości klienta. Kiedy najpóźniej musi ją zakończyć?",
+  "odpowiedzi": {
+   "A": "przed przekroczeniem obrotów 15 000 euro",
+   "B": "przed przeprowadzeniem pierwszej transakcji na rachunku",
+   "C": "przy najbliższej okresowej ocenie ryzyka klienta",
+   "D": "w ciągu 7 dni od zawarcia umowy"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Ustawa pozwala otworzyć rachunek przed zakończeniem identyfikacji i weryfikacji, ale transakcji bez nich przeprowadzić nie wolno. Termin 7 dni dotyczy informacji o transakcjach ponadprogowych. Próg 15 000 euro odnosi się do transakcji okazjonalnych, a nie do stałej relacji.",
+  "podstawa": "art. 39 ustawy o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-040",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "teoria",
+  "tresc": "Spółka chce otworzyć rachunek maklerski, ale odmawia podania informacji o tym, kto ją kontroluje. Beneficjenta nie da się ustalić w inny sposób. Co robi dom maklerski?",
+  "odpowiedzi": {
+   "A": "otwiera rachunek i ustala limit wpłat do 15 000 euro",
+   "B": "nie otwiera rachunku i wymierza spółce karę pieniężną",
+   "C": "otwiera rachunek po uzyskaniu zgody prokuratora",
+   "D": "nie otwiera rachunku i ocenia, czy zawiadomić GIIF"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Gdy nie można zastosować jednego ze środków bezpieczeństwa finansowego, instytucja nie nawiązuje stosunków gospodarczych. Ocenia też, czy sytuacja uzasadnia zawiadomienie GIIF. Limit kwoty nie zastępuje ustalenia beneficjenta, a dom maklerski nie ma prawa nakładać takich kar.",
+  "podstawa": "art. 41 ustawy o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-041",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "teoria",
+  "tresc": "W odniesieniu do Centralnego Rejestru Beneficjentów Rzeczywistych nie jest prawdą, że:",
+  "odpowiedzi": {
+   "A": "instytucja obowiązana wyjaśnia rozbieżności między rejestrem a swoimi ustaleniami",
+   "B": "spółka publiczna jest zwolniona z obowiązku zgłoszenia do niego danych",
+   "C": "instytucja obowiązana może ustalić beneficjenta wyłącznie na podstawie wpisu",
+   "D": "za brak zgłoszenia danych grozi kara pieniężna do 1 mln zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Rejestr jest tylko pomocą i instytucja nie może polegać wyłącznie na nim. Ma podjąć własne uzasadnione czynności, wyjaśnić rozbieżności, a potwierdzone zgłosić. Pozostałe trzy zdania są zgodne z ustawą.",
+  "podstawa": "art. 37, 58, 61a i 153 ustawy o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-042",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "teoria",
+  "tresc": "Osoba działająca w imieniu domu maklerskiego umyślnie nie zawiadomiła GIIF o okolicznościach wskazujących na podejrzenie prania pieniędzy, choć miała taki obowiązek. Jaka kara grozi jej za ten czyn?",
+  "odpowiedzi": {
+   "A": "pozbawienie wolności od 3 miesięcy do 5 lat",
+   "B": "pozbawienie wolności do 2 lat",
+   "C": "pozbawienie wolności od 6 miesięcy do 8 lat",
+   "D": "wyłącznie grzywna"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Umyślne niedopełnienie obowiązku zawiadomienia jest przestępstwem zagrożonym karą od 3 miesięcy do 5 lat. Sama grzywna grozi przy działaniu nieumyślnym. Kara od 6 miesięcy do 8 lat dotyczy samego prania pieniędzy z Kodeksu karnego.",
+  "podstawa": "art. 156 ustawy o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-043",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Przeciwdziałanie praniu pieniędzy",
+  "typ": "teoria",
+  "tresc": "W odniesieniu do finansowania terroryzmu nie jest prawdą, że:",
+  "odpowiedzi": {
+   "A": "może polegać na przekazywaniu niewielkich kwot",
+   "B": "o jego przestępności decyduje cel przeznaczenia środków",
+   "C": "wykorzystane środki zawsze pochodzą z przestępstwa",
+   "D": "podejrzenie takiego czynu zgłasza się do GIIF"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Pieniądze przeznaczone na terroryzm mogą być w pełni legalne, np. pochodzić z pensji, a przestępny jest cel ich użycia. Tym ten czyn różni się od prania pieniędzy, w którym środki pochodzą z przestępstwa. Mała kwota nie zwalnia z zawiadomienia GIIF.",
+  "podstawa": "art. 165a Kodeksu karnego oraz art. 74 i 86 ustawy o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-044",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Kodeks Dobrej Praktyki Domów Maklerskich",
+  "typ": "teoria",
+  "tresc": "O 10.01 dom maklerski przyjął zlecenie małego klienta, o 10.02 zlecenie dużego funduszu na te same akcje, a o 10.03 sam postanowił kupić je na własny rachunek. W jakiej kolejności powinien działać?",
+  "odpowiedzi": {
+   "A": "fundusz, dom maklerski, mały klient",
+   "B": "mały klient, fundusz, dom maklerski",
+   "C": "fundusz, mały klient, dom maklerski",
+   "D": "dom maklerski, mały klient, fundusz"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Zlecenia wykonuje się w kolejności przyjęcia, a zlecenia własne domu nie mają pierwszeństwa. Wartość zlecenia ani wielkość klienta nie zmieniają kolejności. Kupno na własny rachunek przed klientami oznaczałoby wykorzystanie wiedzy o ich zleceniach.",
+  "podstawa": "Kodeks Dobrej Praktyki Domów Maklerskich, zasady wykonywania zleceń",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-045",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Kodeks Dobrej Praktyki Domów Maklerskich",
+  "typ": "teoria",
+  "tresc": "Które zdanie w reklamie domu maklerskiego jest niedopuszczalne według Kodeksu Dobrej Praktyki Domów Maklerskich?",
+  "odpowiedzi": {
+   "A": "„Inwestowanie w kontrakty może przynieść stratę większą niż wpłata\"",
+   "B": "„Nadzór finansowy potwierdza wysoką jakość naszych usług\"",
+   "C": "„Prowadzimy działalność na podstawie zezwolenia KNF\"",
+   "D": "„Podlegamy Kodeksowi Dobrej Praktyki Domów Maklerskich\""
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Reklama nie może sugerować, że organ nadzoru popiera dom maklerski lub jego usługi. Informacja o posiadanym zezwoleniu jest tylko faktem i nie sugeruje poparcia. Informowanie o podleganiu Kodeksowi oraz o ryzyku instrumentów pochodnych jest wręcz oczekiwane.",
+  "podstawa": "Kodeks Dobrej Praktyki Domów Maklerskich, zasady reklamy",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-046",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Kodeks Dobrej Praktyki Domów Maklerskich",
+  "typ": "teoria",
+  "tresc": "Komisja Etyki chce ukarać członka Izby Domów Maklerskich karą pieniężną i jednocześnie zawiesić jego członkostwo na 9 miesięcy. Czy może to zrobić?",
+  "odpowiedzi": {
+   "A": "tak, ale zawieszenie wymaga wcześniejszej zgody KNF",
+   "B": "nie, bo za jedno naruszenie można nałożyć tylko jedną karę",
+   "C": "tak, bo kary można łączyć, a zawieszenie może trwać do roku",
+   "D": "nie, bo zawieszenie może trwać najwyżej 6 miesięcy"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Kary wolno łączyć, więc sama kombinacja jest dopuszczalna, jednak zawieszenie członkostwa nie może przekroczyć 6 miesięcy. Okres roku pochodzi z innych przepisów, np. o zakazie pełnienia funkcji kierowniczych. KNF nie uczestniczy w postępowaniu Izby.",
+  "podstawa": "Kodeks Dobrej Praktyki Domów Maklerskich, przepisy o karach",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-047",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Kodeks Dobrej Praktyki Domów Maklerskich",
+  "typ": "teoria",
+  "tresc": "Zgodnie z Kodeksem Dobrej Praktyki Domów Maklerskich, w odniesieniu do doradztwa i rekomendacji nie jest prawdą, że:",
+  "odpowiedzi": {
+   "A": "dom maklerski ujawnia zaangażowanie w rekomendowane instrumenty",
+   "B": "makler może na równi z doradcą inwestycyjnym przedstawiać własne rekomendacje",
+   "C": "doradca inwestycyjny oznacza osobistą ocenę jako własną",
+   "D": "nie wolno nakłaniać klienta do transakcji tylko dla prowizji"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Makler przekazuje rekomendacje opracowane lub nabyte przez dom maklerski, w granicach imiennego upoważnienia. Osobistą ocenę, wyraźnie oznaczoną, może przedstawić doradca inwestycyjny. Pozostałe zdania opisują obowiązki zapisane w Kodeksie.",
+  "podstawa": "Kodeks Dobrej Praktyki Domów Maklerskich, zasady doradztwa i rekomendacji",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-048",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Kodeks Dobrej Praktyki Domów Maklerskich",
+  "typ": "obliczenia",
+  "tresc": "Klient ma portfel wart 40 000 zł. Pracownik domu maklerskiego, wyłącznie dla prowizji, namówił go w ciągu miesiąca na 30 transakcji po 40 000 zł. Prowizja wynosi 0,25% od każdej. Jaki był koszt dla klienta i jak ocenia to Kodeks Dobrej Praktyki?",
+  "odpowiedzi": {
+   "A": "3 000 zł, praktyka zakazana",
+   "B": "3 000 zł, praktyka dozwolona za zgodą klienta",
+   "C": "300 zł, praktyka dozwolona przy niskiej prowizji",
+   "D": "100 zł, praktyka zakazana"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Koszt to 30 × 40 000 × 0,25% = 3 000 zł, czyli 7,5% portfela w miesiąc. Kwota 100 zł to prowizja od jednej transakcji, a 300 zł powstaje z przesunięcia przecinka. Nakłanianie do transakcji tylko dla prowizji jest zakazane, a zgoda klienta na zlecenia tego nie zmienia.",
+  "podstawa": "Kodeks Dobrej Praktyki Domów Maklerskich, zasady doradztwa i rekomendacji",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "etyka-i-aml-049",
+  "dzial": "Etyka zawodowa i przeciwdziałanie przestępstwom",
+  "temat": "Kodeks Dobrej Praktyki Domów Maklerskich",
+  "typ": "teoria",
+  "tresc": "O wykładnię Kodeksu Dobrej Praktyki Domów Maklerskich mogą pisemnie wystąpić do Komisji Etyki: I. grupa pięciu członków Izby; II. Rzecznik Sądu Izby; III. pojedynczy klient domu maklerskiego. Prawdziwe są punkty:",
+  "odpowiedzi": {
+   "A": "I, II",
+   "B": "I, II, III",
+   "C": "II, III",
+   "D": "I"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Komisja Etyki dokonuje wykładni z własnej inicjatywy albo na pisemny wniosek co najmniej 5 członków, władz Izby lub Rzecznika Sądu Izby. Klienta nie ma w tym kręgu. Może on natomiast złożyć reklamację, na którą dom maklerski musi odpowiedzieć.",
+  "podstawa": "Kodeks Dobrej Praktyki Domów Maklerskich, przepisy o wykładni",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
  }
 ]

@@ -50,12 +50,11 @@
    "D": "dom maklerski nie może wykorzystywać na własny rachunek środków pieniężnych powierzonych temu domowi przez klientów w związku ze świadczeniem przez nią usług maklerskich"
   },
   "poprawna": "C",
-  "wyjasnienie": "O oprocentowaniu decyduje regulamin lub umowa z klientem, a nie wewnętrzna uchwała rady nadzorczej. Pozostałe zdania opisują ustawową ochronę pieniędzy klientów.",
+  "wyjasnienie": "O oprocentowaniu decyduje umowa z klientem, a nie uchwała rady nadzorczej. Pozostałe zdania opisują ustawową ochronę pieniędzy klientów.",
   "podstawa": "Ustawa o obrocie instrumentami finansowymi, środki pieniężne klientów",
   "zrodlo": "KNF, egzamin 2024-03-17, pytanie 3",
   "trudnosc": 3,
-  "nieaktualne": false,
-  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+  "nieaktualne": false
  },
  {
   "id": "knf-2024-03-17-004",
@@ -208,7 +207,7 @@
   "zrodlo": "KNF, egzamin 2024-03-17, pytanie 11",
   "trudnosc": 2,
   "nieaktualne": false,
-  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+  "uwaga": "Dawny podział z systemu UTP na fazę „przed otwarciem” i „otwarcia” (oraz „przed zamknięciem” i „zamknięcia”). W WATS są aukcja otwarcia i aukcja zamknięcia. Obecny podział jest w lekcji o fazach sesji."
  },
  {
   "id": "knf-2024-03-17-012",
@@ -939,7 +938,7 @@
    "D": "prowadzenie wymiany walutowej, w przypadku gdy jest to związane z udzielaniem pożyczek pieniężnych w celu dokonania transakcji, której przedmiotem jest jeden lub większa liczba instrumentów finansowych, jeżeli transakcja ma być dokonana za pośrednictwem firmy inwestycyjnej udzielającej pożyczki"
   },
   "poprawna": "D",
-  "wyjasnienie": "Wymiana walutowa związana z działalnością maklerską jest czynnością dodatkową, a nie samą działalnością maklerską.",
+  "wyjasnienie": "Wymiana walutowa jest działalnością maklerską, gdy wiąże się z usługami maklerskimi. Tutaj wiąże się z udzielaniem pożyczek na zakup instrumentów, a to czynność z art. 69 ust. 4, która sama nie jest działalnością maklerską.",
   "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 69 ust. 4",
   "zrodlo": "KNF, egzamin 2024-03-17, pytanie 49",
   "trudnosc": 3,
@@ -1331,7 +1330,8 @@
   "podstawa": "Kodeks spółek handlowych, art. 406(1)",
   "zrodlo": "KNF, egzamin 2024-03-17, pytanie 69",
   "trudnosc": 1,
-  "nieaktualne": false
+  "nieaktualne": false,
+  "uwaga": "Zdanie A stanie się nieaktualne 18 lutego 2027 r., gdy zniknie podział akcji na imienne i na okaziciela."
  },
  {
   "id": "knf-2024-03-17-070",
@@ -1736,7 +1736,7 @@
   "zrodlo": "KNF, egzamin 2024-03-17, pytanie 90",
   "trudnosc": 1,
   "nieaktualne": false,
-  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+  "uwaga": "Według obecnego rozporządzenia z 2024 r. zasady audytu wewnętrznego są częścią regulaminu systemu kontroli wewnętrznej (§ 22), a nie osobnego regulaminu audytu."
  },
  {
   "id": "knf-2024-03-17-091",
@@ -1833,7 +1833,7 @@
   "zrodlo": "KNF, egzamin 2024-03-17, pytanie 95",
   "trudnosc": 3,
   "nieaktualne": false,
-  "uwaga": "Według opisu zmian GPW w systemie WATS dogrywka trwa 300 sekund po aukcji zamknięcia. Koniecznie sprawdź aktualny harmonogram. Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+  "uwaga": "Godziny są aktualne także w systemie WATS: dla ETF dogrywka trwa od 17.02 do 17.05, a dla akcji od 17.00 do 17.05."
  },
  {
   "id": "knf-2024-03-17-096",
@@ -1967,7 +1967,7 @@
   },
   "poprawna": "A",
   "wyjasnienie": "Przy wydzieleniu spółka dzielona dalej istnieje, więc może nie zamykać ksiąg.",
-  "podstawa": "Ustawa o rachunkowości, art. 12 ust. 3",
+  "podstawa": "Ustawa o rachunkowości, art. 12 ust. 3a",
   "zrodlo": "KNF, egzamin 2024-03-17, pytanie 102",
   "trudnosc": 2,
   "nieaktualne": false
@@ -2238,8 +2238,8 @@
   "podstawa": "Ustawa o obligacjach, obligacje transformacyjne",
   "zrodlo": "KNF, egzamin 2024-03-17, pytanie 116",
   "trudnosc": 3,
-  "nieaktualne": false,
-  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+  "nieaktualne": true,
+  "uwaga": "Pytanie nieaktualne: przepisy o obligacjach transformacyjnych uchylono (Dz.U. 2025 poz. 1069)."
  },
  {
   "id": "knf-2024-03-17-117",

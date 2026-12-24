@@ -168,7 +168,7 @@
   },
   "poprawna": "B",
   "wyjasnienie": "Akcjonariusz spółki publicznej może mieć osobnych pełnomocników do akcji na różnych rachunkach. Zakaz dwóch pełnomocników z odpowiedzi B jest więc sprzeczny z KSH.",
-  "podstawa": "Kodeks spółek handlowych, art. 411(3) i 412",
+  "podstawa": "Kodeks spółek handlowych, art. 412 § 2 i 6",
   "zrodlo": "KNF, egzamin 2023-10-15, pytanie 9",
   "trudnosc": 2,
   "nieaktualne": false
@@ -325,8 +325,8 @@
   "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), dogrywka",
   "zrodlo": "KNF, egzamin 2023-10-15, pytanie 17",
   "trudnosc": 3,
-  "nieaktualne": false,
-  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+  "nieaktualne": true,
+  "uwaga": "Dawna zasada z systemu UTP: w dogrywce wolno było składać tylko zlecenia LIMIT z kursem zamknięcia. W WATS dozwolone są zlecenia z dowolnym limitem, a transakcje i tak następują po kursie dogrywki. Szczegóły są w lekcji o fazach sesji."
  },
  {
   "id": "knf-2023-10-15-018",
@@ -366,7 +366,7 @@
   "zrodlo": "KNF, egzamin 2023-10-15, pytanie 19",
   "trudnosc": 1,
   "nieaktualne": false,
-  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+  "uwaga": "Dawny podział z systemu UTP na fazę „przed otwarciem” i „otwarcia” (oraz „przed zamknięciem” i „zamknięcia”). W WATS są aukcja otwarcia i aukcja zamknięcia. Obecny podział jest w lekcji o fazach sesji."
  },
  {
   "id": "knf-2023-10-15-020",
@@ -421,7 +421,7 @@
   },
   "poprawna": "A",
   "wyjasnienie": "Na kontach księgi głównej obowiązuje kolejność chronologiczna.",
-  "podstawa": "Ustawa o rachunkowości, art. 15 ust. 1",
+  "podstawa": "Ustawa o rachunkowości, art. 15 ust. 2",
   "zrodlo": "KNF, egzamin 2023-10-15, pytanie 22",
   "trudnosc": 1,
   "nieaktualne": false
@@ -1371,7 +1371,7 @@
   "zrodlo": "KNF, egzamin 2023-10-15, pytanie 71",
   "trudnosc": 3,
   "nieaktualne": false,
-  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+  "uwaga": "Od 18 lutego 2027 r. znika podział akcji na imienne i na okaziciela (Dz.U. 2026 poz. 176). Przed egzaminem sprawdź, czy zdanie I jest jeszcze aktualne."
  },
  {
   "id": "knf-2023-10-15-072",
@@ -1449,8 +1449,8 @@
   "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), system animatora rynku",
   "zrodlo": "KNF, egzamin 2023-10-15, pytanie 75",
   "trudnosc": 3,
-  "nieaktualne": false,
-  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego. Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+  "nieaktualne": true,
+  "uwaga": "Dawna zasada z systemu UTP. W systemie WATS harmonogram i zlecenia w systemie animatora rynku są inne. Obecny opis jest w lekcjach o fazach sesji i o zleceniach."
  },
  {
   "id": "knf-2023-10-15-076",
@@ -1605,8 +1605,8 @@
   "podstawa": "Regulamin Giełdy, system animatora rynku",
   "zrodlo": "KNF, egzamin 2023-10-15, pytanie 83",
   "trudnosc": 3,
-  "nieaktualne": false,
-  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+  "nieaktualne": true,
+  "uwaga": "Dawna zasada z systemu UTP. W systemie WATS harmonogram i zlecenia w systemie animatora rynku są inne. Obecny opis jest w lekcjach o fazach sesji i o zleceniach."
  },
  {
   "id": "knf-2023-10-15-084",
@@ -2160,12 +2160,11 @@
    "D": "brak limitu czasowego do prowadzenia postępowania wyjaśniającego"
   },
   "poprawna": "B",
-  "wyjasnienie": "Klucz wskazuje limit 12 miesięcy od zarządzenia postępowania.",
-  "podstawa": "Ustawa o nadzorze nad rynkiem finansowym, postępowanie wyjaśniające",
+  "wyjasnienie": "Postępowanie wyjaśniające nie może trwać dłużej niż 12 miesięcy od dnia zarządzenia.",
+  "podstawa": "Ustawa o nadzorze nad rynkiem finansowym, art. 18i",
   "zrodlo": "KNF, egzamin 2023-10-15, pytanie 112",
   "trudnosc": 3,
-  "nieaktualne": false,
-  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+  "nieaktualne": false
  },
  {
   "id": "knf-2023-10-15-113",
@@ -2184,8 +2183,8 @@
   "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), dogrywka",
   "zrodlo": "KNF, egzamin 2023-10-15, pytanie 113",
   "trudnosc": 3,
-  "nieaktualne": false,
-  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+  "nieaktualne": true,
+  "uwaga": "Dawna zasada z systemu UTP: w dogrywce wolno było składać tylko zlecenia LIMIT z kursem zamknięcia. W WATS dozwolone są zlecenia z dowolnym limitem, a transakcje i tak następują po kursie dogrywki. Szczegóły są w lekcji o fazach sesji."
  },
  {
   "id": "knf-2023-10-15-114",

@@ -166,7 +166,7 @@
    "D": "nie powstał obowiązek powiadomienia po stronie akcjonariusza X"
   },
   "poprawna": "D",
-  "wyjasnienie": "Udział wzrósł z 29,01% do 30,02%, więc nie przekroczył progu (25% jest już za nim, następny to 33%). Powyżej 10% na rynku oficjalnych notowań liczy się też zmiana o co najmniej 2% głosów, a tu wyniosła 1,01%. Obowiązek nie powstał. Gdyby powstał, termin to 4 dni robocze, a adresatami byliby KNF i spółka.",
+  "wyjasnienie": "Udział wzrósł z 29,01% do 30,02%, więc nie przekroczył progu (25% jest już za nim, następny to 33%). Powyżej 10% na rynku oficjalnych notowań liczy się też zmiana o co najmniej 2% głosów, a tu wyniosła 1,01%. Obowiązek nie powstał. Gdyby powstał, termin przy transakcji na giełdzie to 6 dni sesyjnych od jej zawarcia (w innych przypadkach 4 dni robocze), a adresatami byliby KNF i spółka.",
   "podstawa": "Ustawa o ofercie publicznej, art. 69",
   "zrodlo": "KNF, egzamin 2026-10-11, pytanie 9",
   "trudnosc": 3,
@@ -935,12 +935,11 @@
    "D": "żadne z powyższych"
   },
   "poprawna": "D",
-  "wyjasnienie": "Regulamin wiąże ten wniosek z innym podmiotem niż uczestnik obrotu, emitent czy wystawca, dlatego poprawne jest „żadne z powyższych\".",
-  "podstawa": "Regulamin Giełdy, limity dla członków giełdy",
+  "wyjasnienie": "Zarząd Giełdy może określić te limity sam. Regulamin nie wymaga niczyjego wniosku, więc żaden z podmiotów A, B i C nie pasuje.",
+  "podstawa": "Regulamin Giełdy, § 55",
   "zrodlo": "KNF, egzamin 2026-10-11, pytanie 49",
   "trudnosc": 2,
-  "nieaktualne": false,
-  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+  "nieaktualne": false
  },
  {
   "id": "knf-2026-10-11-050",
@@ -1184,7 +1183,7 @@
   },
   "poprawna": "D",
   "wyjasnienie": "Rejestr akcjonariuszy niepublicznej spółki akcyjnej prowadzi podmiot uprawniony do prowadzenia rachunków papierów wartościowych, na przykład dom maklerski. Spółka go wybiera, ale nie może to być dowolna firma.",
-  "podstawa": "Kodeks spółek handlowych, art. 300(31)",
+  "podstawa": "Kodeks spółek handlowych, art. 328(1) § 2",
   "zrodlo": "KNF, egzamin 2026-10-11, pytanie 62",
   "trudnosc": 2,
   "nieaktualne": false
@@ -1202,7 +1201,7 @@
    "D": "(I, III, IV)"
   },
   "poprawna": "D",
-  "wyjasnienie": "Aktywny jest każdy, kto gra na jakimś poglądzie: na nieefektywność rynku, na zmianę stóp lub na ich brak (np. jazda po krzywej dochodowości). Strategie dopasowania, takie jak immunizacja, są pasywne.",
+  "wyjasnienie": "Aktywny jest każdy, kto gra na jakimś poglądzie: na nieefektywność rynku, na zmianę stóp lub na ich brak (np. jazda po krzywej dochodowości). Strategie dopasowania tworzą osobną grupę i aktywne nie są, więc II odpada.",
   "podstawa": "Strategie inwestowania w obligacje",
   "zrodlo": "KNF, egzamin 2026-10-11, pytanie 63",
   "trudnosc": 2,
@@ -1298,7 +1297,7 @@
   },
   "poprawna": "D",
   "wyjasnienie": "Obligacje Skarbu Państwa podlegają ustawie o finansach publicznych, a nie ustawie o obligacjach. Pozostałe zdania są zgodne z ustawą, w tym 10-letni termin przedawnienia roszczeń.",
-  "podstawa": "Ustawa o obligacjach, art. 1 ust. 2 i art. 8",
+  "podstawa": "Ustawa o obligacjach, art. 3 i 14",
   "zrodlo": "KNF, egzamin 2026-10-11, pytanie 68",
   "trudnosc": 2,
   "nieaktualne": false
@@ -1449,11 +1448,12 @@
    "D": "jeżeli PI danego projektu jest równy 1, to projekt akceptujemy"
   },
   "poprawna": "A",
-  "wyjasnienie": "PI < 1 oznacza ujemne NPV, więc projekt się odrzuca. PI = 1 to NPV równe zero, czyli projekt jest akceptowalny, choć nie tworzy dodatkowej wartości.",
+  "wyjasnienie": "PI < 1 oznacza ujemne NPV, więc projekt się odrzuca. Zdanie A jest na pewno fałszywe. Przy PI = 1 NPV wynosi zero: projekt nie traci wartości, ale jej też nie tworzy.",
   "podstawa": "Indeks zyskowności",
   "zrodlo": "KNF, egzamin 2026-10-11, pytanie 76",
   "trudnosc": 1,
-  "nieaktualne": false
+  "nieaktualne": false,
+  "uwaga": "W teście z 19 marca 2023 r. (pytanie 95) klucz KNF odrzucał projekt z PI = 1. Tutaj zdanie D uznano za prawdziwe, bo szuka się zdania wyraźnie błędnego."
  },
  {
   "id": "knf-2026-10-11-077",
@@ -1719,7 +1719,7 @@
   },
   "poprawna": "B",
   "wyjasnienie": "Kupno lub sprzedaż na rachunek dającego zlecenie to wykonywanie zleceń. Przyjmowanie i przekazywanie zleceń (C) kończy się na podaniu zlecenia dalej, bez zawarcia transakcji.",
-  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 69 ust. 2 pkt 2 i art. 72",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, art. 69 ust. 2 pkt 2 i art. 73",
   "zrodlo": "KNF, egzamin 2026-10-11, pytanie 90",
   "trudnosc": 2,
   "nieaktualne": false

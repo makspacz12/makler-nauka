@@ -306,7 +306,7 @@
   "zrodlo": "KNF, egzamin 2022-10-09, pytanie 16",
   "trudnosc": 1,
   "nieaktualne": false,
-  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+  "uwaga": "Według obecnego rozporządzenia z 2024 r. zasady audytu wewnętrznego są częścią regulaminu systemu kontroli wewnętrznej (§ 22), a nie osobnego regulaminu audytu."
  },
  {
   "id": "knf-2022-10-09-017",
@@ -1249,8 +1249,8 @@
   "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), zlecenia PKC w arkuszu",
   "zrodlo": "KNF, egzamin 2022-10-09, pytanie 65",
   "trudnosc": 3,
-  "nieaktualne": false,
-  "uwaga": "W systemie WATS zlecenie PKC nie czeka w arkuszu w notowaniach ciągłych, więc taka sytuacja może już nie wystąpić. Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+  "nieaktualne": true,
+  "uwaga": "Pytanie nieaktualne: w systemie WATS zlecenie PKC nie czeka w arkuszu w notowaniach ciągłych, więc taka sytuacja już nie wystąpi."
  },
  {
   "id": "knf-2022-10-09-066",
@@ -1912,8 +1912,8 @@
   "podstawa": "Szczegółowe Zasady Obrotu Giełdowego (GPW), dogrywka",
   "zrodlo": "KNF, egzamin 2022-10-09, pytanie 99",
   "trudnosc": 2,
-  "nieaktualne": false,
-  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+  "nieaktualne": true,
+  "uwaga": "Dawna zasada z systemu UTP: w dogrywce wolno było składać tylko zlecenia LIMIT z kursem zamknięcia. W WATS dozwolone są zlecenia z dowolnym limitem, a transakcje i tak następują po kursie dogrywki. Szczegóły są w lekcji o fazach sesji."
  },
  {
   "id": "knf-2022-10-09-100",
@@ -2010,7 +2010,7 @@
   "zrodlo": "KNF, egzamin 2022-10-09, pytanie 104",
   "trudnosc": 1,
   "nieaktualne": false,
-  "uwaga": "Pytanie odnosi się do zasad z okresu systemu UTP. Od 5 października 2026 r. GPW działa w systemie WATS, więc przed egzaminem sprawdź tę regułę w aktualnych Szczegółowych Zasadach Obrotu Giełdowego."
+  "uwaga": "Dawny podział z systemu UTP na fazę „przed otwarciem” i „otwarcia” (oraz „przed zamknięciem” i „zamknięcia”). W WATS są aukcja otwarcia i aukcja zamknięcia. Obecny podział jest w lekcji o fazach sesji."
  },
  {
   "id": "knf-2022-10-09-105",
@@ -2201,7 +2201,8 @@
   "podstawa": "Ustawa o obrocie instrumentami finansowymi, dopuszczenie do obrotu",
   "zrodlo": "KNF, egzamin 2022-10-09, pytanie 114",
   "trudnosc": 2,
-  "nieaktualne": false
+  "nieaktualne": true,
+  "uwaga": "Pytanie nieaktualne: ustawa z 16 sierpnia 2023 r. skróciła ten termin z 14 do 7 dni. Dziś poprawną odpowiedzią byłoby 7 dni."
  },
  {
   "id": "knf-2022-10-09-115",

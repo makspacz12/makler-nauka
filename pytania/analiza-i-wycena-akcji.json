@@ -663,5 +663,119 @@
   "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
   "trudnosc": 2,
   "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-036",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena porównawcza",
+  "typ": "obliczenia",
+  "tresc": "Kurs akcji wynosi 32 zł, a spółka ma 25 mln akcji. Dług to 260 mln zł, gotówka 90 mln zł, udziały mniejszości 30 mln zł, a EBITDA 125 mln zł. Wskaźnik EV/EBITDA wynosi:",
+  "odpowiedzi": {
+   "A": "7,76",
+   "B": "8,00",
+   "C": "6,40",
+   "D": "9,20"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "$EV=800+260-90+30=1\\,000$ mln zł. Wynik 7,76 pomija udziały mniejszości, 6,40 używa samej kapitalizacji, a 9,20 dodaje gotówkę zamiast ją odjąć (i także pomija mniejszości).",
+  "podstawa": "Zakres KNF 6.2.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-037",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena porównawcza",
+  "typ": "obliczenia",
+  "tresc": "Wskaźniki P/E pięciu porównywalnych spółek to 9, 12, 15, 40 i −6 (ta spółka ma stratę). Wyceniana spółka ma zysk 3,00 zł na akcję. Wartość akcji na podstawie poprawnie ustalonej mediany wynosi:",
+  "odpowiedzi": {
+   "A": "40,50 zł",
+   "B": "42,00 zł",
+   "C": "36,00 zł",
+   "D": "57,00 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Ujemne P/E nie ma sensu ekonomicznego, więc się je odrzuca. Mediana z 9, 12, 15 i 40 to średnia dwóch środkowych: 13,5. Kwota 36,00 zł zostawia w grupie wartość −6, a 57,00 zł i 42,00 zł to średnie bez niej i z nią.",
+  "podstawa": "Zakres KNF 6.2.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-038",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena porównawcza",
+  "typ": "obliczenia",
+  "tresc": "Bank ma ROE 16%, wymagana stopa zwrotu z kapitału własnego wynosi 12%, a stałe tempo wzrostu 5%. Uzasadniony wskaźnik P/BV to:",
+  "odpowiedzi": {
+   "A": "1,57",
+   "B": "0,64",
+   "C": "1,33",
+   "D": "2,29"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "$P/BV=(ROE-g)/(r-g)=11/7$. Iloraz ROE i wymaganej stopy (1,33) pomija wzrost, 0,64 odwraca ułamek, a 2,29 odejmuje tempo wzrostu tylko w mianowniku.",
+  "podstawa": "Zakres KNF 6.2.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-039",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena porównawcza",
+  "typ": "teoria",
+  "tresc": "Które stwierdzenie o metodach porównawczych **nie jest** prawdziwe?",
+  "odpowiedzi": {
+   "A": "Wskaźnika P/E nie stosuje się do spółek ze stratą",
+   "B": "Mnożniki z cen przejęć mogą zawierać premię za kontrolę",
+   "C": "Wartość firmy (EV) należy zestawiać z zyskiem netto",
+   "D": "Metody te nazywa się też mnożnikowymi"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "EV należy do wszystkich dawców kapitału, a zysk netto tylko do akcjonariuszy, więc taki iloraz niczego nie mierzy. Z EV zestawia się EBIT, EBITDA lub sprzedaż, a z zyskiem netto cenę akcji albo kapitalizację.",
+  "podstawa": "Zakres KNF 6.2.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-040",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena porównawcza",
+  "typ": "obliczenia",
+  "tresc": "Spółka A ma P/E 16 i oczekiwany wzrost zysku 20% rocznie, a spółka B ma P/E 9 i wzrost 6% rocznie. Według wskaźnika PEG tańsza względem tempa wzrostu jest:",
+  "odpowiedzi": {
+   "A": "B, bo jej PEG to 1,50 wobec 0,80",
+   "B": "żadna, bo PEG obu wynosi 1,00",
+   "C": "B, bo jej P/E jest niższe",
+   "D": "A, bo jej PEG to 0,80 wobec 1,50"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "$PEG=P/E:(g\\cdot100)$, czyli $16/20=0{,}80$ i $9/6=1{,}50$. Niższy PEG oznacza niższą cenę za jednostkę wzrostu. Samo niskie P/E spółki B wynika z jej wolnego wzrostu.",
+  "podstawa": "Zakres KNF 6.2.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "analiza-i-wycena-akcji-041",
+  "dzial": "Analiza finansowa przedsiębiorstw i wycena akcji",
+  "temat": "Wycena porównawcza",
+  "typ": "teoria",
+  "tresc": "Spółki A i B prowadzą taką samą działalność oraz mają jednakowy EBIT i jednakową wartość firmy (EV). Spółka A nie ma długu, a B ma duży dług i wyraźnie niższe P/E. Najtrafniejszy wniosek to:",
+  "odpowiedzi": {
+   "A": "wskaźnik EV/EBIT spółki B jest niższy",
+   "B": "akcje A są przewartościowane",
+   "C": "różnica P/E wynika ze sposobu finansowania",
+   "D": "działalność operacyjna B jest wyceniona taniej"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "EV/EBIT obu spółek jest identyczny, więc rynek tak samo wycenia działalność. P/E zależy od długu, bo odsetki zmniejszają zysk netto, a dług zmniejsza wartość kapitału własnego. Dlatego spółki o różnym zadłużeniu porównuje się mnożnikami EV.",
+  "podstawa": "Zakres KNF 6.2.5",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
  }
 ]

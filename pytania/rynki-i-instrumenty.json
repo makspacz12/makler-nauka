@@ -435,5 +435,518 @@
   "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
   "trudnosc": 1,
   "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-024",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "typ": "obliczenia",
+  "tresc": "W pierwszej ofercie publicznej sprzedano 10 mln akcji po 18 zł: 4 mln akcji nowej emisji i 6 mln akcji należących do założyciela. W następnym miesiącu na giełdzie właściciela zmieniły 3 mln akcji po średnio 21 zł. Spółka (przed kosztami emisji) pozyskała:",
+  "odpowiedzi": {
+   "A": "180 mln zł",
+   "B": "72 mln zł",
+   "C": "135 mln zł",
+   "D": "108 mln zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Spółka dostaje pieniądze tylko za akcje nowej emisji: $4\\cdot18=72$ mln zł. Kwota 180 mln zł to wartość całej oferty, a 108 mln zł to wpływ założyciela. Obrót na rynku wtórnym, doliczony w kwocie 135 mln zł, nie daje spółce nic.",
+  "podstawa": "Zakres KNF 3.1, rynek pierwotny i wtórny",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-025",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "typ": "teoria",
+  "tresc": "Obligacja została wyemitowana na 5 lat, a do jej wykupu pozostało 6 miesięcy. Według podziału opartego na pierwotnym terminie zapadalności jest instrumentem rynku:",
+  "odpowiedzi": {
+   "A": "pieniężnego, bo do wykupu został mniej niż rok",
+   "B": "pieniężnego, ale tylko gdy nie płaci kuponu",
+   "C": "kapitałowego",
+   "D": "instrumentów pochodnych"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Rozstrzyga termin liczony od emisji, a nie czas pozostały do wykupu. Ryzyko ceny takiej obligacji przypomina już papier krótkoterminowy i stąd bierze się mylne zaliczanie jej do rynku pieniężnego. Brak kuponu nie ma tu znaczenia.",
+  "podstawa": "Zakres KNF 3.1, segmenty rynku finansowego",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-026",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "typ": "teoria",
+  "tresc": "Które stwierdzenie o zorganizowanej platformie obrotu (OTF) **nie jest** prawdziwe?",
+  "odpowiedzi": {
+   "A": "Można na niej obracać akcjami",
+   "B": "Zlecenia kojarzy się na zasadzie uznaniowej",
+   "C": "Jest wielostronnym systemem obrotu",
+   "D": "Można na niej obracać instrumentami pochodnymi"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "OTF służy instrumentom nieudziałowym: obligacjom, strukturyzowanym produktom finansowym, uprawnieniom do emisji i instrumentom pochodnym. Akcje notuje się na rynku regulowanym lub w alternatywnym systemie obrotu (MTF). Pomyłka wynika zwykle z podobieństwa skrótów OTF i MTF.",
+  "podstawa": "Zakres KNF 3.1; ustawa o obrocie instrumentami finansowymi, definicja OTF",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-027",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "typ": "obliczenia",
+  "tresc": "W arkuszu po stronie sprzedaży czeka 200 akcji po 40,00 zł, 300 po 40,10 zł i 500 po 40,50 zł. Zlecenie kupna 700 akcji bez limitu ceny zostanie zrealizowane po średniej cenie:",
+  "odpowiedzi": {
+   "A": "40,50 zł",
+   "B": "40,28 zł",
+   "C": "40,20 zł",
+   "D": "40,19 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Zlecenie kupi 200, 300 i jeszcze 200 akcji, a średnią waży się liczbą sztuk. Cena 40,20 zł to zwykła średnia trzech cen, a 40,28 zł uwzględnia cały arkusz, choć ostatnia oferta realizuje się tylko częściowo. 40,50 zł to cena ostatniej, a nie wszystkich transakcji.",
+  "podstawa": "Zakres KNF 3.1, głębokość rynku i wpływ zlecenia na cenę",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-028",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "typ": "teoria",
+  "tresc": "Dane są stwierdzenia o płynności rynku: I. Szerokość rynku ocenia się spreadem między najlepszą ofertą kupna i sprzedaży; II. Głębokość rynku to liczba papierów czekających w arkuszu; III. Odporność to szybkość, z jaką cena wraca po dużym zleceniu; IV. Duża kapitalizacja spółki zapewnia wysoką płynność jej akcji. Prawdziwe są stwierdzenia:",
+  "odpowiedzi": {
+   "A": "I, IV",
+   "B": "I, II, III",
+   "C": "I, II, III, IV",
+   "D": "II, III, IV"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Szerokość, głębokość i odporność to trzy wymiary płynności. Kapitalizacja jej nie gwarantuje: gdy 95% akcji trzyma jeden właściciel, w wolnym obrocie zostaje niewiele i spread może być szeroki.",
+  "podstawa": "Zakres KNF 3.1, płynność rynku",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-029",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "typ": "obliczenia",
+  "tresc": "Transakcję akcjami na GPW zawarto w poniedziałek 9 listopada 2026 r. Środa 11 listopada jest dniem wolnym od pracy. Przy cyklu T+2 rozrachunek nastąpi:",
+  "odpowiedzi": {
+   "A": "w środę 11 listopada",
+   "B": "w czwartek 12 listopada",
+   "C": "we wtorek 10 listopada",
+   "D": "w piątek 13 listopada"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Liczą się dni robocze: wtorek to T+1, a środa odpada, więc T+2 wypada w czwartek. Środa to wynik liczenia dni kalendarzowych, a wtorek odpowiada cyklowi T+1, który w Unii obowiązuje dopiero od 11 października 2027 r.",
+  "podstawa": "Rozrachunek transakcji, cykl T+2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-030",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Rynki finansowe",
+  "typ": "obliczenia",
+  "tresc": "Dom maklerski upadł i nie może wydać klientowi objętemu systemem rekompensat aktywów wartych 15 000 euro. System wypłaci równowartość:",
+  "odpowiedzi": {
+   "A": "13 800 euro",
+   "B": "15 000 euro",
+   "C": "20 100 euro",
+   "D": "13 500 euro"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Pierwsze 3 000 euro zwraca się w całości, a nadwyżkę w 90%: $3\\,000+0{,}9\\cdot12\\,000$. Kwota 13 500 euro to 90% całości, a 20 100 euro to najwyższa możliwa wypłata, osiągana dopiero przy brakach od 22 000 euro.",
+  "podstawa": "Ustawa o obrocie instrumentami finansowymi, system rekompensat",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-031",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Akcje i prawa z akcji",
+  "typ": "obliczenia",
+  "tresc": "Kurs akcji z prawem poboru wynosi 48 zł, cena emisyjna 36 zł, a teoretyczna wartość jednego prawa 2 zł. Spółka ma 15 mln akcji. Ile nowych akcji wyemituje?",
+  "odpowiedzi": {
+   "A": "2,50 mln",
+   "B": "3,00 mln",
+   "C": "1,25 mln",
+   "D": "75,00 mln"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Ze wzoru $2=(48-36)/(n+1)$ wynika $n+1=6$, czyli $n=5$ starych akcji na jedną nową. Dzielenie przez 6 zapomina o odjęciu jedynki, mnożenie przez 5 odwraca proporcję, a dzielenie przez 12 używa samej różnicy cen.",
+  "podstawa": "Zakres KNF 3.1, prawo poboru",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-032",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Akcje i prawa z akcji",
+  "typ": "obliczenia",
+  "tresc": "Akcjonariusz ma 8% akcji spółki, która wyemitowała ich dotąd 5 mln. Spółka emituje 3 mln nowych akcji z wyłączeniem prawa poboru i kieruje je do innego inwestora. Udział akcjonariusza po emisji wyniesie:",
+  "odpowiedzi": {
+   "A": "12,80%",
+   "B": "8,00%",
+   "C": "4,80%",
+   "D": "5,00%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Akcjonariusz nadal ma 400 tys. akcji, ale wszystkich jest już 8 mln, stąd $0{,}4/8=5\\%$. Wynik 4,80% powstaje z pomnożenia przez stosunek nowych akcji do starych, a 12,80% z odwrócenia ułamka. Przed takim rozwodnieniem chroni prawo poboru.",
+  "podstawa": "Zakres KNF 3.1, rozwodnienie",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-033",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Akcje i prawa z akcji",
+  "typ": "obliczenia",
+  "tresc": "Spółka akcyjna jest likwidowana. Majątek sprzedano za 64 mln zł, a długi wobec wierzycieli wynoszą 70 mln zł. Akcjonariusz posiadający 10% w pełni opłaconych akcji:",
+  "odpowiedzi": {
+   "A": "odzyska wartość nominalną akcji przed wierzycielami",
+   "B": "otrzyma 6,4 mln zł, czyli 10% uzyskanej kwoty",
+   "C": "musi dopłacić 0,6 mln zł na rzecz wierzycieli",
+   "D": "nie otrzyma nic, ale też niczego nie dopłaci"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Akcjonariusz jest na końcu kolejki, a cały majątek trafia do wierzycieli. Nie odpowiada za zobowiązania spółki, więc ryzykuje tylko to, co zainwestował. Kwota 0,6 mln zł to 10% niedoboru, którego nikt od niego nie może żądać.",
+  "podstawa": "Zakres KNF 3.1; Kodeks spółek handlowych, art. 301 § 5 i art. 474",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-034",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Akcje i prawa z akcji",
+  "typ": "obliczenia",
+  "tresc": "Zwyczajne walne zgromadzenie spółki publicznej podjęło 20 maja uchwałę o podziale zysku. Najpóźniejszy dzień, na który może wyznaczyć dzień dywidendy, to:",
+  "odpowiedzi": {
+   "A": "25 maja",
+   "B": "20 sierpnia",
+   "C": "20 listopada",
+   "D": "20 czerwca"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Dzień dywidendy może przypaść od 5 dni do 3 miesięcy od podjęcia uchwały. 25 maja to granica najwcześniejsza, a nie najpóźniejsza. Terminy miesiąca i sześciu miesięcy nie wynikają z przepisu.",
+  "podstawa": "Kodeks spółek handlowych, art. 348 § 4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-035",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Akcje i prawa z akcji",
+  "typ": "obliczenia",
+  "tresc": "Spółka wyemitowała 10 mln akcji zwykłych, z których 0,5 mln skupiła i posiada jako akcje własne. Na dywidendę przeznaczono 19 mln zł. Na jedną akcję uprawnioną do dywidendy przypadnie:",
+  "odpowiedzi": {
+   "A": "2,11 zł",
+   "B": "1,81 zł",
+   "C": "2,00 zł",
+   "D": "1,90 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Spółka nie wykonuje praw udziałowych z akcji własnych, więc kwotę dzieli się na 9,5 mln akcji. Wynik 1,90 zł pomija ten fakt, 1,81 zł dodaje akcje własne zamiast je odjąć, a 2,11 zł odejmuje je dwukrotnie.",
+  "podstawa": "Kodeks spółek handlowych, art. 364 § 2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-036",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Akcje i prawa z akcji",
+  "typ": "teoria",
+  "tresc": "Dane są stwierdzenia o prawach do akcji (PDA): I. Po rejestracji podwyższenia kapitału zamieniają się w akcje bez dopłaty; II. Gdy sąd odmówi rejestracji, posiadacz odzyskuje cenę zapłaconą na giełdzie; III. Powstają po przydziale akcji nowej emisji; IV. Jeśli posiadacz nie złoży zapisu na akcje, prawa wygasają. Prawdziwe są stwierdzenia:",
+  "odpowiedzi": {
+   "A": "I, III",
+   "B": "I, III, IV",
+   "C": "II, IV",
+   "D": "I, II, III"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "PDA to pokwitowanie za akcje już opłacone, więc wystarczy poczekać na rejestrację. Przy odmowie spółka zwraca cenę emisyjną, bo tylko tyle dostała. Konieczność zapisu i wygaśnięcie opisują prawo poboru, z którym PDA bywa mylone.",
+  "podstawa": "Zakres KNF 3.1, prawa do akcji",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-037",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Akcje i prawa z akcji",
+  "typ": "obliczenia",
+  "tresc": "Akcje notowane już bez prawa poboru kosztują 35 zł. Cena emisyjna wynosi 20 zł, do objęcia jednej nowej akcji potrzeba 5 praw, a jedno prawo kosztuje na giełdzie 3,20 zł. Pomijając prowizje, inwestor, który chce mieć akcje tej spółki, powinien:",
+  "odpowiedzi": {
+   "A": "kupić prawa, bo akcja kosztuje wtedy 23,20 zł",
+   "B": "kupić prawa, bo akcja kosztuje wtedy 20,00 zł",
+   "C": "kupić akcje wprost, bo przez prawa kosztują 36,00 zł",
+   "D": "wybrać dowolnie, bo oba sposoby kosztują 35,00 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Nowa akcja przez prawa kosztuje $20+5\\cdot3{,}20=36$ zł, czyli więcej niż na giełdzie. Kwota 23,20 zł uwzględnia tylko jedno prawo zamiast pięciu, a 20 zł pomija ich zakup. Koszty byłyby równe przy cenie prawa $(35-20)/5=3$ zł.",
+  "podstawa": "Zakres KNF 3.1, prawo poboru",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-038",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Akcje i prawa z akcji",
+  "typ": "teoria",
+  "tresc": "Spółka przeprowadziła podział akcji (split) w stosunku 1:5. Które stwierdzenie **nie jest** prawdziwe?",
+  "odpowiedzi": {
+   "A": "Liczba akcji wzrosła pięciokrotnie",
+   "B": "Kapitał zakładowy wzrósł pięciokrotnie",
+   "C": "Wartość nominalna jednej akcji spadła pięciokrotnie",
+   "D": "Teoretyczna kapitalizacja spółki się nie zmieniła"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Pięć razy więcej akcji o pięć razy niższym nominale daje ten sam kapitał zakładowy. Split nie przynosi spółce pieniędzy i nie zmienia majątku akcjonariuszy. Zmieniają się tylko wielkości liczone na jedną akcję.",
+  "podstawa": "Zakres KNF 3.1, podział akcji",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-039",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Fundusze i ETF",
+  "typ": "obliczenia",
+  "tresc": "Statut funduszu inwestycyjnego otwartego podnosi limit lokat w papiery jednego podmiotu z 5% do 10% aktywów, przy zachowaniu ustawowego limitu łącznego. Dopuszczalny jest portfel, w którym udziały powyżej 5% to:",
+  "odpowiedzi": {
+   "A": "siedem spółek po 6%",
+   "B": "jedna spółka z udziałem 12%",
+   "C": "pięć spółek po 9%",
+   "D": "cztery spółki po 9,5%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Lokaty przekraczające 5% nie mogą łącznie przekroczyć 40% aktywów: $4\\cdot9{,}5\\%=38\\%$. Pięć spółek po 9% daje 45%, a siedem po 6% daje 42%. Udział 12% przekracza limit dla jednego podmiotu.",
+  "podstawa": "Ustawa o funduszach inwestycyjnych i zarządzaniu AFI, art. 97",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-040",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Fundusze i ETF",
+  "typ": "obliczenia",
+  "tresc": "Klient wpłacił do funduszu 15 000 zł. Opłata za nabycie to 2,5% wpłaty, a wartość jednostki wynosiła 130 zł. Po roku jednostka jest warta 143 zł, a opłaty za umorzenie nie ma. Stopa zwrotu klienta przed podatkiem wynosi:",
+  "odpowiedzi": {
+   "A": "12,82%",
+   "B": "7,50%",
+   "C": "7,25%",
+   "D": "10,00%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Pracuje tylko 97,5% wpłaty: $0{,}975\\cdot143/130-1$. Wynik 10% to stopa samego funduszu, 7,5% powstaje z odjęcia opłaty od stopy zwrotu, a 12,82% z dzielenia przez 0,975 zamiast mnożenia.",
+  "podstawa": "Zakres KNF 3.1, opłaty w funduszach",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-041",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Fundusze i ETF",
+  "typ": "obliczenia",
+  "tresc": "Indeks spadł w pierwszym dniu o 4%, a w drugim wzrósł o 5%. Wynik ETF odwrotnego z dzienną dźwignią −2x (bez kosztów) po dwóch dniach to:",
+  "odpowiedzi": {
+   "A": "−2,80%",
+   "B": "−1,60%",
+   "C": "−2,00%",
+   "D": "1,60%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Mnożnik działa każdego dnia osobno: +8%, a potem −10%, czyli $1{,}08\\cdot0{,}90-1$. Wartość −1,60% mnoży przez −2 wynik indeksu za całe dwa dni, a −2% to zsumowanie stóp dziennych zamiast ich mnożenia.",
+  "podstawa": "Zakres KNF 3.1, ETF lewarowane i odwrotne",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-042",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Fundusze i ETF",
+  "typ": "teoria",
+  "tresc": "Które stwierdzenie o jednostce uczestnictwa funduszu inwestycyjnego otwartego **nie jest** prawdziwe?",
+  "odpowiedzi": {
+   "A": "Uczestnik może ją sprzedać innej osobie na rynku wtórnym",
+   "B": "Podlega dziedziczeniu",
+   "C": "Nie jest papierem wartościowym",
+   "D": "Może być przedmiotem zastawu"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Z funduszu otwartego wychodzi się przez umorzenie, bo jednostki nie można zbyć na rzecz osoby trzeciej. Dziedziczenie i zastaw są dozwolone. Papierem wartościowym, który można odsprzedać, jest certyfikat inwestycyjny funduszu zamkniętego.",
+  "podstawa": "Ustawa o funduszach inwestycyjnych i zarządzaniu AFI, art. 83",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-043",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Fundusze i ETF",
+  "typ": "teoria",
+  "tresc": "Przez pięć kolejnych lat roczna stopa zwrotu ETF była dokładnie o 0,4 punktu procentowego niższa od stopy zwrotu indeksu. Wskaźniki tracking difference i tracking error, liczone z tych rocznych różnic, wynoszą:",
+  "odpowiedzi": {
+   "A": "zero i zero",
+   "B": "−0,4 pkt proc. i zero",
+   "C": "zero i 0,4 pkt proc.",
+   "D": "−0,4 pkt proc. i 0,4 pkt proc."
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Tracking difference to średnia różnica stóp zwrotu, a tracking error to jej zmienność. Stała różnica się nie waha, więc odchylenie jest zerowe. Zamiana tych pojęć to najczęstsza pomyłka.",
+  "podstawa": "Zakres KNF 3.1, jakość odwzorowania indeksu",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-044",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Fundusze i ETF",
+  "typ": "teoria",
+  "tresc": "Jednostka ETF kosztuje na giełdzie 52 zł, a koszyk akcji przypadający na nią jest wart 50 zł. Uprawniony uczestnik, który wykorzystuje tę różnicę:",
+  "odpowiedzi": {
+   "A": "kupuje jednostki na giełdzie, umarza je i sprzedaje otrzymane akcje",
+   "B": "kupuje koszyk akcji, wymienia go na nowe jednostki i sprzedaje je na giełdzie",
+   "C": "sprzedaje krótko koszyk akcji i kupuje jednostki na giełdzie",
+   "D": "umarza swoje jednostki po cenie giełdowej wypłacanej przez fundusz"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "ETF jest za drogi, więc trzeba dostarczyć nowe jednostki. Ich podaż spycha cenę w stronę 50 zł. Zakup i umarzanie jednostek opłaca się w sytuacji odwrotnej, gdy ETF jest tańszy od koszyka, a fundusz rozlicza umorzenia według wartości aktywów, a nie ceny giełdowej.",
+  "podstawa": "Zakres KNF 3.1, tworzenie i umarzanie jednostek ETF",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-045",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Produkty strukturyzowane i warranty",
+  "typ": "obliczenia",
+  "tresc": "Produkt o nominale 1 000 zł ma 100% ochrony kapitału i trwa 4 lata. Stopa roczna wynosi 6%, koszty emitenta 15 zł, a opcja na cały nominał kosztuje 240 zł. Partycypacja w zyskach wyniesie około:",
+  "odpowiedzi": {
+   "A": "19,3%",
+   "B": "80,4%",
+   "C": "86,6%",
+   "D": "91,4%"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Budżet na opcję to $1\\,000-1\\,000/1{,}06^4-15=$ 192,91 zł, a partycypacja to budżet podzielony przez cenę opcji. Wynik 86,6% pomija koszty, 19,3% dzieli budżet przez nominał, a 91,4% odejmuje odsetki zamiast dyskontować.",
+  "podstawa": "Zakres KNF 3.1, produkty z ochroną kapitału",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-046",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Produkty strukturyzowane i warranty",
+  "typ": "obliczenia",
+  "tresc": "Certyfikat turbo short na indeks o wartości 2 500 pkt ma poziom finansowania 2 750 pkt i mnożnik 0,02. Indeks wzrósł o 4%, nie dotykając bariery. Cena certyfikatu zmieniła się o:",
+  "odpowiedzi": {
+   "A": "−40%",
+   "B": "−4%",
+   "C": "+40%",
+   "D": "−60%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Cena spadła z $(2\\,750-2\\,500)\\cdot0{,}02=5$ zł do $(2\\,750-2\\,600)\\cdot0{,}02=3$ zł. Dźwignia wynosi 10, ale w wersji short wzrost indeksu oznacza stratę. 60% to część ceny, która pozostała, a nie strata.",
+  "podstawa": "Zakres KNF 3.1, certyfikaty turbo",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-047",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Produkty strukturyzowane i warranty",
+  "typ": "obliczenia",
+  "tresc": "Certyfikat bonusowy na akcję (jeden certyfikat na jedną akcję, bez górnego limitu) ma barierę 60 zł i poziom bonusu 92 zł. W dniu emisji akcja kosztowała 80 zł, w trakcie trwania certyfikatu spadła na chwilę do 59,50 zł, a w dniu wykupu kosztuje 78 zł. Wypłata wyniesie:",
+  "odpowiedzi": {
+   "A": "92 zł",
+   "B": "78 zł",
+   "C": "80 zł",
+   "D": "60 zł"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Jedno dotknięcie bariery kasuje bonus, nawet jeśli kurs potem wróci. Certyfikat zachowuje się wtedy jak akcja i daje 78 zł. Kwota 92 zł należałaby się, gdyby kurs ani razu nie spadł do 60 zł.",
+  "podstawa": "Zakres KNF 3.1, certyfikaty bonusowe",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-048",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Produkty strukturyzowane i warranty",
+  "typ": "obliczenia",
+  "tresc": "Inwestor kupił po nominale 1 000 zł certyfikat odwrotnie zamienny (reverse convertible) z kuponem 10% i ceną wykonania równą początkowej cenie akcji. W dniu wykupu akcja jest o 25% tańsza niż na początku. Wynik inwestora to:",
+  "odpowiedzi": {
+   "A": "−150 zł",
+   "B": "−250 zł",
+   "C": "−350 zł",
+   "D": "+100 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Inwestor dostaje akcje warte 750 zł i kupon 100 zł, czyli o 150 zł mniej, niż zapłacił. Konstrukcja to obligacja i wystawiona opcja put. Kwota −250 zł pomija kupon, −350 zł odejmuje go zamiast dodać, a +100 zł to wynik przy braku spadku.",
+  "podstawa": "Zakres KNF 3.1, reverse convertible",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-049",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Produkty strukturyzowane i warranty",
+  "typ": "teoria",
+  "tresc": "Które stwierdzenie o certyfikatach z dźwignią **nie jest** prawdziwe?",
+  "odpowiedzi": {
+   "A": "Dźwignia turbo long rośnie, gdy instrument bazowy tanieje i zbliża się do bariery",
+   "B": "Certyfikat turbo long ma stałą dzienną dźwignię",
+   "C": "Certyfikat turbo wygasa po dotknięciu bariery",
+   "D": "Certyfikat faktor traci na wartości, gdy indeks waha się i wraca do punktu wyjścia"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Stałą dzienną dźwignię ma faktor. W certyfikacie turbo dźwignia to wartość instrumentu bazowego podzielona przez cenę certyfikatu, więc zmienia się z każdym ruchem kursu i jest największa blisko bariery.",
+  "podstawa": "Zakres KNF 3.1, certyfikaty turbo i faktor",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "rynki-i-instrumenty-050",
+  "dzial": "Rynki i instrumenty finansowe",
+  "temat": "Produkty strukturyzowane i warranty",
+  "typ": "obliczenia",
+  "tresc": "Spółka ma 8 mln akcji notowanych po 40 zł. Posiadacze warrantów subskrypcyjnych objęli 2 mln akcji po 30 zł. Teoretyczna cena akcji po tej operacji wynosi:",
+  "odpowiedzi": {
+   "A": "35,00 zł",
+   "B": "32,00 zł",
+   "C": "38,00 zł",
+   "D": "40,00 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Do wartości 320 mln zł dochodzi 60 mln zł wpłat, a akcji jest 10 mln, więc $380/10=38$ zł. 40 zł byłoby przy warrancie opcyjnym, który nie tworzy nowych akcji. 35 zł to zwykła średnia obu cen, a 32 zł pomija wpłacone pieniądze.",
+  "podstawa": "Zakres KNF 3.1, warranty subskrypcyjne",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
  }
 ]

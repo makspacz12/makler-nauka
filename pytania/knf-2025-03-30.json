@@ -12,7 +12,7 @@
    "D": "tak, ale pod warunkiem wyrażenia zgody przez Zarząd Giełdy"
   },
   "poprawna": "B",
-  "wyjasnienie": "Animatorem emitenta nie musi być członek giełdy. Inaczej jest z animatorem rynku, który podpisuje umowę z giełdą i działa na niej bezpośrednio.",
+  "wyjasnienie": "Animatorem emitenta nie musi być członek giełdy: wystarczy umowa z emitentem. Podobnie animatorem rynku może być podmiot spoza grona członków, jeżeli działa za pośrednictwem członka giełdy.",
   "podstawa": "Regulamin Giełdy, animatorzy",
   "zrodlo": "KNF, egzamin 2025-03-30, pytanie 1",
   "trudnosc": 2,
@@ -279,12 +279,11 @@
    "D": "zasady oprocentowania środków pieniężnych powierzonych przez klienta firmie inwestycyjnej w związku ze świadczeniem usług maklerskich określa zarząd firmy inwestycyjnej w formie uchwały"
   },
   "poprawna": "D",
-  "wyjasnienie": "Zasady oprocentowania muszą wynikać z regulaminu lub umowy z klientem, a nie z wewnętrznej uchwały zarządu. Pozostałe zdania opisują ustawową ochronę pieniędzy klientów.",
+  "wyjasnienie": "Zasady oprocentowania wynikają z umowy z klientem, a nie z uchwały zarządu. Pozostałe zdania opisują ustawową ochronę pieniędzy klientów.",
   "podstawa": "Ustawa o obrocie instrumentami finansowymi, środki pieniężne klientów",
   "zrodlo": "KNF, egzamin 2025-03-30, pytanie 15",
   "trudnosc": 3,
-  "nieaktualne": false,
-  "uwaga": "Odpowiedź pochodzi z klucza KNF. Uzasadnienia nie potwierdzono w aktualnym tekście aktu, sprawdź je przed egzaminem."
+  "nieaktualne": false
  },
  {
   "id": "knf-2025-03-30-016",
@@ -1160,7 +1159,7 @@
    "D": "straty transferowe"
   },
   "poprawna": "A",
-  "wyjasnienie": "Zyski nadzwyczajne zostały w ustawie tylko dla zakładów ubezpieczeń (i reasekuracji). Zwykłe firmy od 2016 r. ich nie wykazują.",
+  "wyjasnienie": "Zyski nadzwyczajne zostały w ustawie tylko dla wybranych instytucji: zakładów ubezpieczeń i reasekuracji, banków i SKOK. Zwykłe firmy od 2016 r. ich nie wykazują. Opis w pytaniu dotyczy zysków, więc C odpada.",
   "podstawa": "Ustawa o rachunkowości, art. 3 ust. 1 pkt 33",
   "zrodlo": "KNF, egzamin 2025-03-30, pytanie 61",
   "trudnosc": 2,

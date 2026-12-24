@@ -1138,5 +1138,119 @@
   "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
   "trudnosc": 2,
   "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-061",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "BondSpot i rynki pozagiełdowe",
+  "typ": "obliczenia",
+  "tresc": "Obligacja skarbowa o nominale 1 000 zł kosztuje na rynku regulowanym BondSpot 96,20% nominału. Najmniejsza transakcja w notowaniach ciągłych musi objąć co najmniej:",
+  "odpowiedzi": {
+   "A": "1 000 sztuk",
+   "B": "100 sztuk",
+   "C": "10 sztuk",
+   "D": "104 sztuk"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Próg 100 000 zł liczy się od wartości nominalnej: $100\\,000/1\\,000$. Wynik 104 sztuk powstaje z dzielenia przez cenę 962 zł. Zapłata za 100 sztuk może więc być niższa niż 100 000 zł.",
+  "podstawa": "Regulamin obrotu rynku regulowanego BondSpot (od 21.05.2025)",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-062",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "BondSpot i rynki pozagiełdowe",
+  "typ": "obliczenia",
+  "tresc": "Cena odniesienia obligacji na rynku regulowanym BondSpot wynosi 94,00 (w procentach nominału). Dopuszczalny przedział cen zleceń to:",
+  "odpowiedzi": {
+   "A": "od 89,00 do 99,00",
+   "B": "od 79,90 do 108,10",
+   "C": "od 84,00 do 104,00",
+   "D": "od 79,00 do 109,00"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Dopuszczalne odchylenie to 15 punktów procentowych, które się odejmuje i dodaje, bo cena jest już wyrażona w procentach. Przedział „od 79,90 do 108,10” traktuje 15 jako procent ceny odniesienia. Pozostałe przyjmują odchylenie 10 i 5 punktów.",
+  "podstawa": "Regulamin obrotu rynku regulowanego BondSpot (od 21.05.2025)",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-063",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "BondSpot i rynki pozagiełdowe",
+  "typ": "obliczenia",
+  "tresc": "Transakcję na rynku regulowanym BondSpot zawarto o 16.10, a dzień obrotu kończy się o 17.00. Obie strony zgadzają się na jej anulowanie. Wniosek można złożyć najpóźniej do:",
+  "odpowiedzi": {
+   "A": "17.45",
+   "B": "20.00",
+   "C": "19.10",
+   "D": "16.25"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Obowiązuje wcześniejszy z dwóch terminów: 180 minut od zawarcia (19.10) i 45 minut po zakończeniu dnia obrotu (17.45). Godzina 16.25 wynika z 15-minutowego terminu stosowanego na GPW, a 20.00 z liczenia 180 minut od końca dnia.",
+  "podstawa": "Regulamin obrotu rynku regulowanego BondSpot (od 21.05.2025)",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-064",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "BondSpot i rynki pozagiełdowe",
+  "typ": "teoria",
+  "tresc": "Które stwierdzenie o rynkach obligacji i akcji w Polsce **nie jest** prawdziwe?",
+  "odpowiedzi": {
+   "A": "NewConnect jest alternatywnym systemem obrotu",
+   "B": "Catalyst jest w całości rynkiem regulowanym",
+   "C": "Zakaz wykorzystywania informacji poufnych obejmuje także NewConnect",
+   "D": "Treasury BondSpot Poland to hurtowy rynek obligacji skarbowych"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Catalyst łączy rynek regulowany i alternatywny system obrotu (ASO). Rozporządzenie MAR działa również w ASO, więc łagodniejsze wymogi NewConnect nie oznaczają zgody na wykorzystywanie informacji poufnych.",
+  "podstawa": "Zakres KNF 9.2–9.3; rozporządzenie (UE) nr 596/2014 (MAR), art. 2",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-065",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "BondSpot i rynki pozagiełdowe",
+  "typ": "obliczenia",
+  "tresc": "Dealer na Treasury BondSpot Poland kwotuje obligację 98,40 / 98,60. Bank kupuje od niego papiery o nominale 5 mln zł. Zapłaci (bez odsetek narosłych):",
+  "odpowiedzi": {
+   "A": "4 920 000 zł",
+   "B": "5 000 000 zł",
+   "C": "4 930 000 zł",
+   "D": "4 925 000 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Kupujący płaci cenę sprzedaży dealera, czyli wyższą z dwóch: $5\\,000\\,000\\cdot0{,}9860$. Kwotę 4 920 000 zł otrzymałby bank sprzedający papiery, a 4 925 000 zł odpowiada cenie środkowej. Nominał jest tylko podstawą obliczenia.",
+  "podstawa": "Regulamin Treasury BondSpot Poland (1.09.2026)",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "obrot-gieldowy-066",
+  "dzial": "Obrót giełdowy i pozagiełdowy",
+  "temat": "BondSpot i rynki pozagiełdowe",
+  "typ": "teoria",
+  "tresc": "Bank A potrzebuje pieniędzy na tydzień i sprzedaje bankowi B obligacje, zobowiązując się je odkupić. Dane są stwierdzenia: I. Dla banku A jest to transakcja repo; II. Dla banku B jest to transakcja reverse repo; III. Cena odkupu jest zwykle wyższa od ceny sprzedaży o odsetki; IV. Emisja bonów pieniężnych przez NBP dostarczyłaby bankom taką samą płynność. Prawdziwe są stwierdzenia:",
+  "odpowiedzi": {
+   "A": "I, III, IV",
+   "B": "III, IV",
+   "C": "I, II, III",
+   "D": "I, II, III, IV"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Kto sprzedaje papiery i dostaje pieniądze, robi repo, a druga strona reverse repo. Różnica cen to odsetki od pożyczki. Bony pieniężne NBP działają odwrotnie: banki za nie płacą, więc pieniądz znika z rynku na czas trwania bonów.",
+  "podstawa": "Zakres KNF 9.3, rynek pieniężny",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
  }
 ]

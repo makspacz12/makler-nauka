@@ -587,5 +587,309 @@
   "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
   "trudnosc": 3,
   "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-032",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Ryzyka instrumentów dłużnych",
+  "typ": "teoria",
+  "tresc": "Dane są stwierdzenia: I. Przy pozostałych cechach takich samych wyższy kupon oznacza mniejszą wrażliwość ceny obligacji na zmianę stóp; II. Obligacja zerokuponowa trzymana do wykupu nie ma ryzyka reinwestycji; III. Ryzyko, że emitent skorzysta z opcji call, rośnie razem ze stopami procentowymi. Prawdziwe są stwierdzenia:",
+  "odpowiedzi": {
+   "A": "II, III",
+   "B": "I, II, III",
+   "C": "I, III",
+   "D": "I, II"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Wysoki kupon szybciej zwraca pieniądze, więc cena reaguje słabiej. Obligacja zerokuponowa nic nie wypłaca przed wykupem, więc nie ma czego reinwestować. Z opcji call emitent korzysta po spadku stóp, bo może wtedy pożyczyć taniej.",
+  "podstawa": "Zakres KNF 5.1",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-033",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Ryzyka instrumentów dłużnych",
+  "typ": "obliczenia",
+  "tresc": "Obligacja w euro przyniosła 6% w walucie. Kurs EUR/PLN spadł w tym czasie z 4,40 do 4,18. Stopa zwrotu w złotych wynosi:",
+  "odpowiedzi": {
+   "A": "11,30%",
+   "B": "1,00%",
+   "C": "0,70%",
+   "D": "11,58%"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "Mnoży się czynniki: $1{,}06\\cdot4{,}18/4{,}40-1$. Wynik 1% to przybliżenie z dodania 6% i −5%. Wartość 11,58% dzieli kurs początkowy przez końcowy, a 11,30% gubi minus przy zmianie kursu.",
+  "podstawa": "Zakres KNF 5.1, ryzyko kursowe",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-034",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Ryzyka instrumentów dłużnych",
+  "typ": "obliczenia",
+  "tresc": "Portfel obligacji korporacyjnych jest wart 8 mln zł. Prawdopodobieństwo niewypłacalności wynosi 2,5%, a stopa odzysku 35%. Oczekiwana strata kredytowa to:",
+  "odpowiedzi": {
+   "A": "70 000 zł",
+   "B": "200 000 zł",
+   "C": "130 000 zł",
+   "D": "5 200 000 zł"
+  },
+  "poprawna": "C",
+  "wyjasnienie": "$EL=PD\\cdot LGD\\cdot EAD$, a LGD to $1-0{,}35=0{,}65$. Kwota 70 000 zł używa stopy odzysku zamiast LGD, 200 000 zł zakłada brak odzysku, a 5 200 000 zł pomija prawdopodobieństwo.",
+  "podstawa": "Zakres KNF 5.1, ryzyko kredytowe",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-035",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Ryzyka instrumentów dłużnych",
+  "typ": "obliczenia",
+  "tresc": "Roczna zerokuponowa obligacja skarbowa ma rentowność 4%, a korporacyjna o tym samym terminie 7%. W razie niewypłacalności inwestor odzyska 40% obiecanej kwoty. Przy neutralności wobec ryzyka prawdopodobieństwo niewypłacalności wyceniane przez rynek wynosi:",
+  "odpowiedzi": {
+   "A": "7,01%",
+   "B": "3,00%",
+   "C": "2,80%",
+   "D": "4,67%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Warunek to $1{,}07\\,(1-0{,}6\\,PD)=1{,}04$. Wynik 2,80% zakłada zerowy odzysk, 3% to sam spread, a 7,01% dzieli przez stopę odzysku zamiast przez część traconą.",
+  "podstawa": "Zakres KNF 5.1, ryzyko kredytowe",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-036",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Ryzyka instrumentów dłużnych",
+  "typ": "teoria",
+  "tresc": "Klient kupił obligacje o duration 7 lat i sprzeda je za 2 lata. Zaraz po zakupie stopy procentowe trwale wzrosły. W porównaniu z sytuacją bez zmiany stóp klient:",
+  "odpowiedzi": {
+   "A": "straci, bo emitent wykupi obligacje przed terminem",
+   "B": "nie odczuje zmiany, bo oba efekty zawsze się znoszą",
+   "C": "zyska, bo lepsza reinwestycja kuponów przeważy nad spadkiem ceny",
+   "D": "straci, bo spadek ceny przeważy nad lepszą reinwestycją kuponów"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Horyzont (2 lata) jest krótszy od duration (7 lat), więc dominuje ryzyko ceny. Przewaga reinwestycji wystąpiłaby przy horyzoncie dłuższym od duration, a wyrównanie obu efektów przy horyzoncie jej równym. Wcześniejszy wykup grozi po spadku stóp.",
+  "podstawa": "Zakres KNF 5.1, ryzyko stopy procentowej i reinwestycji",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-037",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Ryzyka instrumentów dłużnych",
+  "typ": "obliczenia",
+  "tresc": "Pięcioletnia obligacja spółki z rocznym kuponem 6% jest notowana po nominale. Agencja obniżyła rating i spread kredytowy wzrósł o 1,5 punktu procentowego. Emitent płaci w terminie, a stopy skarbowe się nie zmieniły. Cena obligacji zmieniła się o około:",
+  "odpowiedzi": {
+   "A": "−6,07%",
+   "B": "+6,58%",
+   "C": "−1,50%",
+   "D": "0%, bo emitent płaci w terminie"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Rentowność rośnie z 6% do 7,5%, a cena spada do 93,93 zł za 100 zł nominału. Ryzyko kredytowe to także wzrost spreadu, a nie tylko brak zapłaty. Wartość −1,50% myli zmianę rentowności ze zmianą ceny, a wynik dodatni odpowiada spadkowi spreadu.",
+  "podstawa": "Zakres KNF 5.1, ryzyko spreadu",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-038",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Struktura terminowa stóp procentowych",
+  "typ": "obliczenia",
+  "tresc": "Stopy spot (kapitalizacja roczna) wynoszą 4,5% na 2 lata i 5% na 3 lata. Jednoroczna stopa forward na trzeci rok to:",
+  "odpowiedzi": {
+   "A": "4,75%",
+   "B": "10,78%",
+   "C": "0,48%",
+   "D": "6,01%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Trzy lata po 5% muszą dać tyle co dwa lata po 4,5% i rok po stopie forward: $1{,}05^3/1{,}045^2-1$. Przy rosnącej krzywej forward leży nad stopami spot, więc średnia 4,75% jest błędna. Pozostałe wyniki pomijają potęgi w całości lub w mianowniku.",
+  "podstawa": "Zakres KNF 5.4, stopy forward",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-039",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Struktura terminowa stóp procentowych",
+  "typ": "obliczenia",
+  "tresc": "Stopy krótko-, średnio- i długoterminowe wynosiły 7%, 6% i 5%, a po zmianie wynoszą 6%, 4,5% i 3%. Nachylenie tej malejącej krzywej (różnica między stopą krótką a długą):",
+  "odpowiedzi": {
+   "A": "nie zmieniło się, bo wszystkie stopy spadły",
+   "B": "spadło z 3 do 2 pp.",
+   "C": "spadło o 1,5 pp., czyli o średnią zmianę stóp",
+   "D": "wzrosło z 2 do 3 pp."
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Długie stopy spadły o 2 pp., a krótkie o 1 pp., więc różnica wzrosła z $7-5=2$ do $6-3=3$ pp. Spadek wszystkich stóp nie wystarcza, by uznać ruch za równoległy. Średnia zmiana opisuje poziom krzywej, a nie jej nachylenie.",
+  "podstawa": "Zakres KNF 5.4, zmiany krzywej dochodowości",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-040",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Struktura terminowa stóp procentowych",
+  "typ": "obliczenia",
+  "tresc": "Roczna stopa wynosi 5%, a rynek oczekuje, że za rok będzie wynosić 4%. Premia za płynność na drugi rok to 1,5 pp. Zgodnie z teorią preferencji płynności dwuletnia stopa spot wynosi:",
+  "odpowiedzi": {
+   "A": "3,74%",
+   "B": "4,50%",
+   "C": "6,00%",
+   "D": "5,25%"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Stopa forward to oczekiwana stopa plus premia, czyli 5,5%, a $s_2=\\sqrt{1{,}05\\cdot1{,}055}-1$. Krzywa rośnie, choć rynek oczekuje obniżek. Wynik 4,50% to teoria czystych oczekiwań, 3,74% odejmuje premię, a 6% dodaje całą premię do średniej.",
+  "podstawa": "Zakres KNF 5.4, teoria preferencji płynności",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-041",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Struktura terminowa stóp procentowych",
+  "typ": "teoria",
+  "tresc": "Według której teorii inwestor opuści swój ulubiony segment terminów, jeśli otrzyma za to odpowiednią premię, która może być dodatnia lub ujemna?",
+  "odpowiedzi": {
+   "A": "czystych oczekiwań",
+   "B": "preferowanego habitatu",
+   "C": "segmentacji rynku",
+   "D": "preferencji płynności"
+  },
+  "poprawna": "B",
+  "wyjasnienie": "Habitat to łagodniejsza wersja segmentacji: zmiana segmentu jest możliwa za wynagrodzeniem. W teorii preferencji płynności premia jest dodatnia i rośnie z terminem, w segmentacji inwestorzy nie zmieniają segmentu, a w czystych oczekiwaniach premii nie ma.",
+  "podstawa": "Zakres KNF 5.4, teorie struktury terminowej",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-042",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Struktura terminowa stóp procentowych",
+  "typ": "obliczenia",
+  "tresc": "Stopy spot wynoszą 4% na rok i 4,8% na 2 lata. Inwestor kupuje dwuletnią obligację zerokuponową i sprzedaje ją po roku. Jeśli krzywa się nie zmieni, zarobi:",
+  "odpowiedzi": {
+   "A": "5,61%",
+   "B": "4,00%",
+   "C": "4,80%",
+   "D": "9,83%"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Po roku obligacja jest już papierem rocznym i wycenia się ją stopą 4%: $1{,}048^2/1{,}04-1$. To jazda po krzywej, a wynik równa się stopie forward. 4,80% zarobi rocznie ten, kto trzyma papier do wykupu, a 9,83% to dochód za całe dwa lata.",
+  "podstawa": "Zakres KNF 5.4, jazda po krzywej",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 3,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-043",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Struktura terminowa stóp procentowych",
+  "typ": "teoria",
+  "tresc": "Które stwierdzenie o krzywej rentowności **nie jest** prawdziwe?",
+  "odpowiedzi": {
+   "A": "Gdy krzywa stóp spot rośnie, stopy forward leżą nad nią",
+   "B": "Decyzje banku centralnego najsilniej wpływają na jej krótki koniec",
+   "C": "Jej równoległe przesunięcie nie zmienia nachylenia",
+   "D": "Buduje się ją z obligacji o możliwie różnym ryzyku kredytowym"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Krzywa ma pokazywać wpływ samego terminu, dlatego porównuje się papiery o takim samym ryzyku, najczęściej skarbowe. Zmieszanie obligacji skarbowych z korporacyjnymi dodałoby do niej spread kredytowy.",
+  "podstawa": "Zakres KNF 5.4",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 1,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-044",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "typ": "obliczenia",
+  "tresc": "Obligację o nominale 1 000 zł można zamienić na 32 akcje, których kurs wynosi 29 zł. Zwykła obligacja tego emitenta o takich samych warunkach kosztowałaby 955 zł. Obligacja zamienna nie powinna kosztować mniej niż:",
+  "odpowiedzi": {
+   "A": "1 000 zł",
+   "B": "942 zł",
+   "C": "928 zł",
+   "D": "955 zł"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Dolną granicą jest wyższa z dwóch wartości: konwersji ($32\\cdot29=928$ zł) i zwykłej obligacji (955 zł). Nominał otrzymuje się dopiero przy wykupie, więc nie wyznacza minimum. Uśrednianie obu wartości nie ma uzasadnienia, bo posiadacz wybiera korzystniejszą.",
+  "podstawa": "Zakres KNF 5.3, obligacje zamienne",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-045",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "typ": "teoria",
+  "tresc": "Dane są stwierdzenia: I. Obligacja z opcją call ma zwykle wyższą rentowność niż identyczna obligacja bez tej opcji; II. Prawo wynikające z opcji put przysługuje obligatariuszowi; III. Skorzystanie z opcji put opłaca się, gdy rynkowe stopy procentowe spadną. Prawdziwe są stwierdzenia:",
+  "odpowiedzi": {
+   "A": "I, II",
+   "B": "I, III",
+   "C": "II, III",
+   "D": "I, II, III"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Kto daje prawo drugiej stronie, żąda wynagrodzenia, dlatego opcja call emitenta podnosi rentowność. Opcja put pozwala obligatariuszowi oddać papier i ulokować pieniądze na wyższy procent, więc opłaca się po wzroście stóp. Po ich spadku z opcji korzysta emitent obligacji callable.",
+  "podstawa": "Zakres KNF 5.3, obligacje z opcjami",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-046",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "typ": "obliczenia",
+  "tresc": "Obligacja o nominale 1 000 zł ma nominał indeksowany inflacją i stały kupon realny 1,5% rocznie. Inflacja w pierwszym roku wyniosła 4%. Kupon wypłacony po tym roku to:",
+  "odpowiedzi": {
+   "A": "15,60 zł",
+   "B": "15,00 zł",
+   "C": "55,60 zł",
+   "D": "55,00 zł"
+  },
+  "poprawna": "A",
+  "wyjasnienie": "Nominał rośnie do 1 040 zł, a kupon liczy się od nowej kwoty: $1\\,040\\cdot0{,}015$. Kwota 15 zł pomija indeksację. Pozostałe dwie wypłacałyby inflację od razu w kuponie, a tutaj powiększa ona kwotę wykupu.",
+  "podstawa": "Zakres KNF 5.3, obligacje indeksowane",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
+ },
+ {
+  "id": "instrumenty-dluzne-047",
+  "dzial": "Analiza i wycena instrumentów dłużnych",
+  "temat": "Rodzaje instrumentów dłużnych",
+  "typ": "teoria",
+  "tresc": "Które stwierdzenie dotyczące ustawy o obligacjach **nie jest** prawdziwe?",
+  "odpowiedzi": {
+   "A": "Wierzytelności z obligacji podporządkowanych zaspokaja się w upadłości po pozostałych",
+   "B": "Obligacje przychodowe mogą dawać pierwszeństwo do przychodów z przedsięwzięcia",
+   "C": "Obligacja jest papierem wartościowym emitowanym w serii",
+   "D": "Obligacje wieczyste trzeba wykupić najpóźniej po 5 latach od emisji"
+  },
+  "poprawna": "D",
+  "wyjasnienie": "Obligacje wieczyste nie mają terminu wykupu. Pięć lat to okres, przed którego upływem emitent nie może skorzystać z prawa wykupu przewidzianego w warunkach emisji. Pomyłka polega na zamianie słów „nie wcześniej niż” na „najpóźniej”.",
+  "podstawa": "Ustawa o obligacjach, art. 4, 22, 23, 24 i 75",
+  "zrodlo": "autorskie (nie pochodzi z egzaminu KNF)",
+  "trudnosc": 2,
+  "nieaktualne": false
  }
 ]
